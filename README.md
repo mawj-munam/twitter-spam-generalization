@@ -28,11 +28,11 @@ The study compares eight classical models with two deep models (BERTweet+Meta an
 | `results/earlier_runs/` | Tables from the first submission that the paper still cites (threshold re-selection, feature-cutoff sweep, SHAP importance) |
 
 ## What is not in this repository
+Tweet text and raw account identifiers are **not** redistributed, in accordance with the terms of the source datasets. Account identifiers are replaced by salted hashes. The datasets are not redistributed here; they are available for research use only:
 
-Tweet text and raw account identifiers are **not** redistributed, in accordance with the terms of the source datasets. Account identifiers are replaced by salted hashes. The datasets are available from their authors:
-
-- Cresci-2017 and Cresci Stock 2018: Bot Repository, https://botometer.osome.iu.edu/bot-repository/
-- TwiBot-20: https://github.com/BunsenFeng/TwiBot-20
+- **Cresci Stock 2018** (Cresci et al., ICWSM 2018): download from the Bot Repository, https://botometer.osome.iu.edu/bot-repository/ (notebook 1 downloads it automatically on a first run).
+- **Cresci-2017** (Cresci et al., WWW Companion 2017): the full corpus is provided by its authors on request, http://mib.projects.iit.cnr.it/dataset.html (only a 100-account sample is public there).
+- **TwiBot-20** (Feng et al., CIKM 2021): provided by its authors on request; the instructions are at https://github.com/BunsenFeng/TwiBot-20 (only a small sample file is public there).
 
 ## Reproducing the results
 
