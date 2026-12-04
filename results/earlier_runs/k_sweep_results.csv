@@ -1,0 +1,8 @@
+label,n_cells,mean_AUC,below_chance,mean_dAUC_vs_meta29,mean_AUC[LightGBM (default)],mean_AUC[Random Forest],depth,k,kind,features,p_vs_random
+meta29 (all 29),12,0.5486314464203569,5,0.0,0.5519703750103013,0.5452925178304128,,29,baseline,,
+shared D=11 (k=3),12,0.6069812318886151,0,0.05834978546825798,0.6109972479703595,0.6029652158068707,11.0,3,shared,statuses_per_day|followers_friends_ratio|friends,0.11538461538461539
+shared D=12 (k=4),12,0.6187969175003806,0,0.07016547108002354,0.6268854281571016,0.6107084068436596,12.0,4,shared,account_age|statuses_per_day|followers_friends_ratio|friends,0.038461538461538464
+shared D=13-14 (k=5),12,0.6214153052809416,0,0.0727838588605845,0.6204764088413394,0.6223542017205438,13.0,5,shared,account_age|statuses_per_day|followers_friends_ratio|friends_followers_ratio|friends,0.15384615384615385
+shared D=15 (k=7),12,0.6290793967673803,0,0.08044795034702339,0.6408083325563403,0.6173504609784205,15.0,7,shared,account_age|statuses_per_day|followers_friends_ratio|avg_word_len|friends_followers_ratio|friends|log_followers,0.038461538461538464
+shared D=16 (k=9),12,0.6316848477596547,0,0.08305340133929759,0.6428848288222923,0.620484866697017,16.0,9,shared,account_age|statuses_per_day|followers|followers_friends_ratio|avg_word_len|friends_followers_ratio|friends|log_followers|description_length,0.038461538461538464
+shared D=17 (k=10),12,0.6333069045153487,0,0.08467545809499166,0.6424883513893542,0.6241254576413432,17.0,10,shared,account_age|statuses_per_day|followers|followers_friends_ratio|avg_word_len|friends_followers_ratio|friends|followers_per_day|log_followers|description_length,0.07692307692307693

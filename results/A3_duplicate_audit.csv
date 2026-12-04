@@ -1,0 +1,5 @@
+Dataset,ids_train&val,text_train&val,ids_train&test,text_train&test,ids_val&test,text_val&test,dup_ids_inside_test
+Cresci Stock 2018,0,25,0,21,0,7,0
+Cresci-2017,0,380,0,411,0,116,0
+TwiBot-20,0,20,0,11,0,8,0
+Combined,0,422,0,441,0,125,0

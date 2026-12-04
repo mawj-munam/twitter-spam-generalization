@@ -1,0 +1,7 @@
+Dataset,model,n_train,n_features,fit_seconds,predict_ms_per_1000
+Cresci Stock 2018,"LightGBM (default), class_weight=None",10620,29818,44.72421836853027,49.49842590883554
+Cresci Stock 2018,"LightGBM (default), class_weight=balanced",10620,29818,43.62973976135254,52.30343485453043
+Cresci-2017,"LightGBM (default), class_weight=None",11311,40029,91.96167707443237,50.572897116567994
+Cresci-2017,"LightGBM (default), class_weight=balanced",11311,40029,70.44164943695068,51.64342014253393
+TwiBot-20,"LightGBM (default), class_weight=None",8278,40029,162.26186060905457,86.20857083988916
+TwiBot-20,"LightGBM (default), class_weight=balanced",8278,40029,164.43209624290466,65.76866188597498

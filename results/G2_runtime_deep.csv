@@ -1,0 +1,15 @@
+model,parameters,inference_seconds_per_1000_accounts,device,training_minutes,epochs
+BERTweet+Meta (fused),135650946.0,6.4265514367330105,cuda,,
+BiLSTM-SelfAttn (fused),18598274.0,6.101086899474427,cuda,,
+"BERTweet meta-only, training on Cresci Stock 2018",,,cuda,0.5493299643198649,6.0
+"BERTweet meta-only, training on Cresci-2017",,,cuda,0.5591919382413229,6.0
+"BERTweet meta-only, training on TwiBot-20",,,cuda,0.7089778780937195,6.0
+"BiLSTM meta-only, training on Cresci Stock 2018",,,cuda,1.161302677790324,30.0
+"BiLSTM meta-only, training on Cresci-2017",,,cuda,0.7884887139002482,18.0
+"BiLSTM meta-only, training on TwiBot-20",,,cuda,0.48439936637878417,14.0
+"BiLSTM text-only, training on Cresci Stock 2018",,,cuda,1.8369415283203125,8.0
+"BiLSTM text-only, training on Cresci-2017",,,cuda,3.2875787377357484,14.0
+"BiLSTM text-only, training on TwiBot-20",,,cuda,4.723934499422709,19.0
+"BERTweet text-only, training on Cresci Stock 2018",,,cuda,20.564685066541035,6.0
+"BERTweet text-only, training on Cresci-2017",,,cuda,21.987596845626832,6.0
+"BERTweet text-only, training on TwiBot-20",,,cuda,10.885221910476684,4.0

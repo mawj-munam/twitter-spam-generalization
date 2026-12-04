@@ -1,0 +1,9 @@
+Dataset,Deep,n,F1_base,F1_deep,b_base_only,c_deep_only,McNemar_chi2,McNemar_p,McN_kind,AUC_base,AUC_deep,DeLong_z,DeLong_p,favours
+Cresci Stock 2018,BerTweet+Meta,1328,0.8821,0.8458,104,55,14.491,0.000141,chi2,0.946,0.912,5.907,0.0,ML
+Cresci Stock 2018,DeepBiLSTM-SelfAttn (from scratch),1328,0.8821,0.8752,67,58,0.512,0.474274,chi2,0.946,0.934,2.737,0.006206,ML
+Cresci-2017,BerTweet+Meta,1414,0.9944,0.993,6,3,,0.507812,exact,0.9982,0.9976,0.676,0.498879,ML
+Cresci-2017,DeepBiLSTM-SelfAttn (from scratch),1414,0.9944,0.9935,7,5,,0.774414,exact,0.9982,0.9984,-0.324,0.745733,ML
+TwiBot-20,BerTweet+Meta,1183,0.8638,0.8658,23,26,0.082,0.775097,chi2,0.8863,0.9071,-3.297,0.000977,DL
+TwiBot-20,DeepBiLSTM-SelfAttn (from scratch),1183,0.8638,0.8552,57,35,4.793,0.028568,chi2,0.8863,0.8812,0.595,0.551967,ML
+Combined,BerTweet+Meta,3925,0.9106,0.9048,196,155,4.558,0.032758,chi2,0.9561,0.9497,2.638,0.008338,ML
+Combined,DeepBiLSTM-SelfAttn (from scratch),3925,0.9106,0.898,217,142,15.253,9.4e-05,chi2,0.9561,0.9428,5.44,0.0,ML

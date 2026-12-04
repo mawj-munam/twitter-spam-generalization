@@ -1,0 +1,33 @@
+held_out_family,subset,Model,n,recall_unseen
+fake_followers,fake_followers,LightGBM (default),3202,0.9237976264834479
+fake_followers,fake_followers,Random Forest,3202,0.877264209868832
+fake_followers,fake_followers,LogReg-ElasticNet,3202,0.9569019362898189
+fake_followers,fake_followers,Linear SVM (calibrated),3202,0.9728294815740163
+social_spambots,social_spambots_1,LightGBM (default),991,0.781029263370333
+social_spambots,social_spambots_2,LightGBM (default),3457,0.31848423488573907
+social_spambots,social_spambots_3,LightGBM (default),464,0.04741379310344827
+social_spambots,social_spambots_1,Random Forest,991,0.8193743693239153
+social_spambots,social_spambots_2,Random Forest,3457,0.9846687879664449
+social_spambots,social_spambots_3,Random Forest,464,0.04956896551724138
+social_spambots,social_spambots_1,LogReg-ElasticNet,991,0.5822401614530777
+social_spambots,social_spambots_2,LogReg-ElasticNet,3457,0.9895863465432456
+social_spambots,social_spambots_3,LogReg-ElasticNet,464,0.834051724137931
+social_spambots,social_spambots_1,Linear SVM (calibrated),991,0.5560040363269425
+social_spambots,social_spambots_2,Linear SVM (calibrated),3457,0.9140873589817761
+social_spambots,social_spambots_3,Linear SVM (calibrated),464,0.7241379310344828
+traditional_spambots,traditional_spambots_1,LightGBM (default),1000,0.048
+traditional_spambots,traditional_spambots_2,LightGBM (default),100,0.99
+traditional_spambots,traditional_spambots_3,LightGBM (default),403,0.26054590570719605
+traditional_spambots,traditional_spambots_4,LightGBM (default),1128,0.7331560283687943
+traditional_spambots,traditional_spambots_1,Random Forest,1000,0.914
+traditional_spambots,traditional_spambots_2,Random Forest,100,1.0
+traditional_spambots,traditional_spambots_3,Random Forest,403,0.43424317617866004
+traditional_spambots,traditional_spambots_4,Random Forest,1128,0.7615248226950354
+traditional_spambots,traditional_spambots_1,LogReg-ElasticNet,1000,0.961
+traditional_spambots,traditional_spambots_2,LogReg-ElasticNet,100,0.99
+traditional_spambots,traditional_spambots_3,LogReg-ElasticNet,403,0.369727047146402
+traditional_spambots,traditional_spambots_4,LogReg-ElasticNet,1128,0.9485815602836879
+traditional_spambots,traditional_spambots_1,Linear SVM (calibrated),1000,0.996
+traditional_spambots,traditional_spambots_2,Linear SVM (calibrated),100,0.99
+traditional_spambots,traditional_spambots_3,Linear SVM (calibrated),403,0.5359801488833746
+traditional_spambots,traditional_spambots_4,Linear SVM (calibrated),1128,0.9946808510638298

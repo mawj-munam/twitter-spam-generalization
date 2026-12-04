@@ -1,0 +1,5 @@
+Dataset,n_test,test_with_text_seen_in_train,share,seen_spam,seen_legit,seen_same_label_as_train,empty_text_in_test,median_chars_of_repeated_text,repeated_text_3_words_or_fewer
+Cresci Stock 2018,1328,29,0.021837349397590362,21,8,17,70,5.0,17
+Cresci-2017,1414,555,0.3925035360678925,538,17,551,11,132.0,11
+TwiBot-20,1183,25,0.021132713440405747,10,15,4,14,4.0,21
+Combined,3925,625,0.1592356687898089,563,62,570,87,130.0,64

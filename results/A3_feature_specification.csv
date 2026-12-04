@@ -1,0 +1,31 @@
+feature,formula,classical_col,deep_col,deep_status,constant_in_Cresci Stock 2018,train_median_Cresci Stock 2018,constant_in_Cresci-2017,train_median_Cresci-2017,constant_in_TwiBot-20,train_median_TwiBot-20
+followers,raw follower count,1,,dropped (its log1p version is already a column),False,40.0,False,26.0,False,1939.5
+friends,raw friend (following) count,2,,dropped (its log1p version is already a column),False,53.5,False,246.0,False,723.0
+statuses,raw status (tweet) count,3,,dropped (its log1p version is already a column),False,2527.5,False,64.0,False,3624.0
+account_age,"days from account creation to the benchmark reference date (2018-06-01 Stock, 2017-04-01 Cresci-2017, 2020-09-01 TwiBot-20); minimum 1; 365 if the date is missing",4,6,kept,False,2239.0,False,1522.0,False,2880.0
+followers_friends_ratio,followers / (friends + 1),5,,dropped (near-reciprocal of friends_followers_ratio),False,0.8840552651232263,False,0.1993006993006993,False,1.0622595343165264
+friends_followers_ratio,friends / (followers + 1),6,7,kept,False,0.817926375840831,False,4.002481389578164,False,0.9388176823014089
+statuses_per_day,statuses / account_age,7,8,kept,False,1.2256355649638246,False,0.054270462633451956,False,1.633978114441653
+followers_per_day,followers / account_age,8,,replaced by log_followers_per_day,False,0.021507836913461774,False,0.015508328546812177,False,1.086963097398669
+log_followers,log1p(followers),9,1,kept,False,3.713572066704308,False,3.295836866004329,False,7.570700120914076
+log_friends,log1p(friends),10,2,kept,False,3.998158615898373,False,5.5093883366279774,False,6.584791392385716
+log_statuses,log1p(statuses),11,3,kept,False,7.8353815009683565,False,4.174387269895637,False,8.195609567288775
+screen_name_length,characters in the screen name,12,10,kept,False,11.0,False,12.0,False,11.0
+description_length,characters in the profile description,13,11,kept,False,23.0,False,30.0,False,85.0
+url_count,URLs in the raw text,14,12,kept,False,0.0,False,0.0,False,1.0
+mention_count,@mentions in the raw text,15,13,kept,False,0.0,False,0.0,False,1.0
+hashtag_count,hashtags in the raw text,16,14,kept,False,0.0,False,0.0,False,0.0
+char_count,characters in the raw text,17,15,kept,False,23.0,False,140.0,False,288.0
+word_count,whitespace-separated words in the raw text,18,16,kept,False,4.0,False,23.0,False,43.0
+listed_count,raw listed count,19,,dropped (its log1p version is already a column),False,1.0,False,0.0,False,13.0
+log_listed,log1p(listed_count),20,4,kept,False,0.6931471805599453,False,0.0,False,2.6390573296152584
+favourites_count,raw favourites count,21,,dropped (its log1p version is already a column),False,1631.5,False,0.0,False,1584.5
+log_favourites,log1p(favourites_count),22,5,kept,False,7.397867814247259,False,0.0,False,7.368655044253087
+verified,verified flag (0/1),23,21,kept,False,0.0,True,0.0,False,0.0
+default_profile,default-profile flag (0/1),24,22,kept,False,1.0,True,0.0,False,0.0
+default_profile_image,default-profile-image flag (0/1),25,23,kept,False,0.0,True,0.0,False,0.0
+avg_word_len,mean word length of the text (capped at 20),26,17,kept,False,6.0,False,5.041666666666667,False,5.4375
+uppercase_ratio,share of upper-case characters,27,18,kept,False,0.03896103896103896,False,0.04285714285714286,False,0.05229763700351936
+digit_ratio,share of digit characters,28,19,kept,False,0.0,False,0.0,False,0.00975609756097561
+special_char_ratio,share of characters that are neither alphanumeric nor whitespace,29,20,kept,False,0.03125,False,0.057971014492753624,False,0.054699373100303955
+log_followers_per_day,"log1p(max(followers_per_day, 0))",,9,deep input only,False,,False,,False,

@@ -1,0 +1,5426 @@
+benchmark,account_set,row,label,probability_yes
+Cresci Stock 2018,test,0,1,0.0
+Cresci Stock 2018,test,1,1,0.0
+Cresci Stock 2018,test,2,0,0.0
+Cresci Stock 2018,test,3,0,0.0
+Cresci Stock 2018,test,4,0,0.0
+Cresci Stock 2018,test,5,0,0.0
+Cresci Stock 2018,test,6,0,0.0
+Cresci Stock 2018,test,7,1,0.0
+Cresci Stock 2018,test,8,0,0.0
+Cresci Stock 2018,test,9,0,0.0
+Cresci Stock 2018,test,10,0,0.0
+Cresci Stock 2018,test,11,1,0.0
+Cresci Stock 2018,test,12,0,0.0
+Cresci Stock 2018,test,13,1,0.0
+Cresci Stock 2018,test,14,1,0.0
+Cresci Stock 2018,test,15,0,0.0
+Cresci Stock 2018,test,16,0,0.0
+Cresci Stock 2018,test,17,1,2e-06
+Cresci Stock 2018,test,18,1,0.0
+Cresci Stock 2018,test,19,0,0.0
+Cresci Stock 2018,test,20,1,0.0
+Cresci Stock 2018,test,21,1,0.0
+Cresci Stock 2018,test,22,0,0.0
+Cresci Stock 2018,test,23,1,0.0
+Cresci Stock 2018,test,24,1,2.3e-05
+Cresci Stock 2018,test,25,1,0.0
+Cresci Stock 2018,test,26,1,0.0
+Cresci Stock 2018,test,27,1,0.0
+Cresci Stock 2018,test,28,1,0.0
+Cresci Stock 2018,test,29,0,0.0
+Cresci Stock 2018,test,30,0,0.0
+Cresci Stock 2018,test,31,0,0.0
+Cresci Stock 2018,test,32,0,0.0
+Cresci Stock 2018,test,33,0,0.0
+Cresci Stock 2018,test,34,0,0.0
+Cresci Stock 2018,test,35,0,0.0
+Cresci Stock 2018,test,36,0,0.0
+Cresci Stock 2018,test,37,1,0.0
+Cresci Stock 2018,test,38,0,0.0
+Cresci Stock 2018,test,39,1,0.0
+Cresci Stock 2018,test,40,1,0.0
+Cresci Stock 2018,test,41,1,0.0
+Cresci Stock 2018,test,42,0,0.0
+Cresci Stock 2018,test,43,1,0.0
+Cresci Stock 2018,test,44,0,0.0
+Cresci Stock 2018,test,45,0,0.0
+Cresci Stock 2018,test,46,0,0.0
+Cresci Stock 2018,test,47,1,0.0
+Cresci Stock 2018,test,48,0,0.0
+Cresci Stock 2018,test,49,1,0.0
+Cresci Stock 2018,test,50,1,0.0
+Cresci Stock 2018,test,51,1,0.0
+Cresci Stock 2018,test,52,0,0.0
+Cresci Stock 2018,test,53,0,0.0
+Cresci Stock 2018,test,54,1,0.0
+Cresci Stock 2018,test,55,1,0.0
+Cresci Stock 2018,test,56,1,0.0
+Cresci Stock 2018,test,57,1,0.0
+Cresci Stock 2018,test,58,0,0.0
+Cresci Stock 2018,test,59,0,0.0
+Cresci Stock 2018,test,60,0,0.0
+Cresci Stock 2018,test,61,1,0.0
+Cresci Stock 2018,test,62,0,0.0
+Cresci Stock 2018,test,63,1,0.0
+Cresci Stock 2018,test,64,1,0.0
+Cresci Stock 2018,test,65,1,0.0
+Cresci Stock 2018,test,66,1,0.002473
+Cresci Stock 2018,test,67,0,0.0
+Cresci Stock 2018,test,68,0,0.0
+Cresci Stock 2018,test,69,0,0.0
+Cresci Stock 2018,test,70,1,0.0
+Cresci Stock 2018,test,71,1,0.0
+Cresci Stock 2018,test,72,0,0.0
+Cresci Stock 2018,test,73,0,0.0
+Cresci Stock 2018,test,74,1,0.0
+Cresci Stock 2018,test,75,0,0.0
+Cresci Stock 2018,test,76,1,0.0
+Cresci Stock 2018,test,77,0,0.0
+Cresci Stock 2018,test,78,1,0.0
+Cresci Stock 2018,test,79,1,0.0
+Cresci Stock 2018,test,80,1,0.0
+Cresci Stock 2018,test,81,1,0.0
+Cresci Stock 2018,test,82,1,0.0
+Cresci Stock 2018,test,83,0,0.0
+Cresci Stock 2018,test,84,0,0.0
+Cresci Stock 2018,test,85,0,0.0
+Cresci Stock 2018,test,86,0,0.000123
+Cresci Stock 2018,test,87,1,0.0
+Cresci Stock 2018,test,88,1,0.0
+Cresci Stock 2018,test,89,1,0.0
+Cresci Stock 2018,test,90,0,0.0
+Cresci Stock 2018,test,91,1,0.0
+Cresci Stock 2018,test,92,1,2e-06
+Cresci Stock 2018,test,93,1,0.0
+Cresci Stock 2018,test,94,0,0.0
+Cresci Stock 2018,test,95,0,0.0
+Cresci Stock 2018,test,96,1,0.0
+Cresci Stock 2018,test,97,0,0.0
+Cresci Stock 2018,test,98,0,0.0
+Cresci Stock 2018,test,99,1,0.0
+Cresci Stock 2018,test,100,1,0.0
+Cresci Stock 2018,test,101,0,0.0
+Cresci Stock 2018,test,102,1,0.0
+Cresci Stock 2018,test,103,0,0.0
+Cresci Stock 2018,test,104,1,0.0
+Cresci Stock 2018,test,105,1,0.0
+Cresci Stock 2018,test,106,1,0.0
+Cresci Stock 2018,test,107,1,0.0
+Cresci Stock 2018,test,108,1,0.0
+Cresci Stock 2018,test,109,1,0.0
+Cresci Stock 2018,test,110,0,0.0
+Cresci Stock 2018,test,111,1,0.0
+Cresci Stock 2018,test,112,0,0.0
+Cresci Stock 2018,test,113,0,0.0
+Cresci Stock 2018,test,114,0,0.0
+Cresci Stock 2018,test,115,1,0.0
+Cresci Stock 2018,test,116,1,0.0
+Cresci Stock 2018,test,117,0,0.0
+Cresci Stock 2018,test,118,0,0.0
+Cresci Stock 2018,test,119,0,0.0
+Cresci Stock 2018,test,120,1,0.0
+Cresci Stock 2018,test,121,1,0.0
+Cresci Stock 2018,test,122,1,0.0
+Cresci Stock 2018,test,123,1,0.0
+Cresci Stock 2018,test,124,0,0.0
+Cresci Stock 2018,test,125,0,0.0
+Cresci Stock 2018,test,126,0,0.0
+Cresci Stock 2018,test,127,0,0.0
+Cresci Stock 2018,test,128,1,0.0
+Cresci Stock 2018,test,129,1,0.0
+Cresci Stock 2018,test,130,1,0.0
+Cresci Stock 2018,test,131,0,0.0
+Cresci Stock 2018,test,132,1,0.0
+Cresci Stock 2018,test,133,1,0.0
+Cresci Stock 2018,test,134,1,0.0
+Cresci Stock 2018,test,135,1,0.0
+Cresci Stock 2018,test,136,1,0.0
+Cresci Stock 2018,test,137,0,0.0
+Cresci Stock 2018,test,138,1,0.0
+Cresci Stock 2018,test,139,1,0.0
+Cresci Stock 2018,test,140,0,0.0
+Cresci Stock 2018,test,141,1,0.0
+Cresci Stock 2018,test,142,0,0.0
+Cresci Stock 2018,test,143,1,0.0
+Cresci Stock 2018,test,144,1,0.0
+Cresci Stock 2018,test,145,0,0.0
+Cresci Stock 2018,test,146,1,0.0
+Cresci Stock 2018,test,147,0,0.0
+Cresci Stock 2018,test,148,0,0.0
+Cresci Stock 2018,test,149,0,0.0
+Cresci Stock 2018,test,150,1,0.0
+Cresci Stock 2018,test,151,0,4.5e-05
+Cresci Stock 2018,test,152,1,0.0
+Cresci Stock 2018,test,153,0,0.0
+Cresci Stock 2018,test,154,0,0.0
+Cresci Stock 2018,test,155,1,0.0
+Cresci Stock 2018,test,156,1,0.0
+Cresci Stock 2018,test,157,1,0.0
+Cresci Stock 2018,test,158,0,0.0
+Cresci Stock 2018,test,159,1,0.0
+Cresci Stock 2018,test,160,0,0.0
+Cresci Stock 2018,test,161,1,0.0
+Cresci Stock 2018,test,162,1,0.0
+Cresci Stock 2018,test,163,1,0.0
+Cresci Stock 2018,test,164,1,0.0
+Cresci Stock 2018,test,165,1,0.0
+Cresci Stock 2018,test,166,1,0.0
+Cresci Stock 2018,test,167,1,0.0
+Cresci Stock 2018,test,168,1,0.0
+Cresci Stock 2018,test,169,1,0.0
+Cresci Stock 2018,test,170,0,0.0
+Cresci Stock 2018,test,171,1,0.0
+Cresci Stock 2018,test,172,0,0.0
+Cresci Stock 2018,test,173,0,0.0
+Cresci Stock 2018,test,174,1,0.001134
+Cresci Stock 2018,test,175,1,0.0
+Cresci Stock 2018,test,176,0,0.0
+Cresci Stock 2018,test,177,0,0.0
+Cresci Stock 2018,test,178,1,0.0
+Cresci Stock 2018,test,179,1,0.0
+Cresci Stock 2018,test,180,0,0.0
+Cresci Stock 2018,test,181,0,0.0
+Cresci Stock 2018,test,182,0,0.0
+Cresci Stock 2018,test,183,0,0.0
+Cresci Stock 2018,test,184,0,0.0
+Cresci Stock 2018,test,185,0,0.0
+Cresci Stock 2018,test,186,1,0.0
+Cresci Stock 2018,test,187,1,2e-05
+Cresci Stock 2018,test,188,1,0.0
+Cresci Stock 2018,test,189,1,0.0
+Cresci Stock 2018,test,190,1,0.0
+Cresci Stock 2018,test,191,0,0.0
+Cresci Stock 2018,test,192,1,0.0
+Cresci Stock 2018,test,193,1,0.0
+Cresci Stock 2018,test,194,1,0.0
+Cresci Stock 2018,test,195,1,0.0
+Cresci Stock 2018,test,196,1,0.0
+Cresci Stock 2018,test,197,0,0.0
+Cresci Stock 2018,test,198,0,0.0
+Cresci Stock 2018,test,199,0,0.0
+Cresci Stock 2018,test,200,0,0.0
+Cresci Stock 2018,test,201,0,0.0
+Cresci Stock 2018,test,202,1,0.0
+Cresci Stock 2018,test,203,1,0.0
+Cresci Stock 2018,test,204,0,0.0
+Cresci Stock 2018,test,205,0,0.0
+Cresci Stock 2018,test,206,1,0.0
+Cresci Stock 2018,test,207,1,0.0
+Cresci Stock 2018,test,208,1,0.0
+Cresci Stock 2018,test,209,1,0.0
+Cresci Stock 2018,test,210,1,0.0
+Cresci Stock 2018,test,211,1,0.0
+Cresci Stock 2018,test,212,0,0.0
+Cresci Stock 2018,test,213,0,0.0
+Cresci Stock 2018,test,214,1,0.0
+Cresci Stock 2018,test,215,0,0.0
+Cresci Stock 2018,test,216,1,0.0
+Cresci Stock 2018,test,217,0,0.0
+Cresci Stock 2018,test,218,1,0.0
+Cresci Stock 2018,test,219,1,0.0
+Cresci Stock 2018,test,220,1,0.0
+Cresci Stock 2018,test,221,0,0.0
+Cresci Stock 2018,test,222,1,0.0
+Cresci Stock 2018,test,223,0,0.0
+Cresci Stock 2018,test,224,1,0.0
+Cresci Stock 2018,test,225,1,0.0
+Cresci Stock 2018,test,226,0,0.0
+Cresci Stock 2018,test,227,0,0.0
+Cresci Stock 2018,test,228,1,0.0
+Cresci Stock 2018,test,229,1,0.0
+Cresci Stock 2018,test,230,1,0.0
+Cresci Stock 2018,test,231,1,0.0
+Cresci Stock 2018,test,232,0,0.0
+Cresci Stock 2018,test,233,1,0.0
+Cresci Stock 2018,test,234,0,0.0
+Cresci Stock 2018,test,235,0,0.0
+Cresci Stock 2018,test,236,0,0.0
+Cresci Stock 2018,test,237,0,0.0
+Cresci Stock 2018,test,238,1,0.0
+Cresci Stock 2018,test,239,0,0.0
+Cresci Stock 2018,test,240,0,0.0
+Cresci Stock 2018,test,241,0,0.0
+Cresci Stock 2018,test,242,1,0.0
+Cresci Stock 2018,test,243,0,0.0
+Cresci Stock 2018,test,244,1,0.0
+Cresci Stock 2018,test,245,1,0.0
+Cresci Stock 2018,test,246,1,0.0
+Cresci Stock 2018,test,247,1,0.0
+Cresci Stock 2018,test,248,0,0.0
+Cresci Stock 2018,test,249,0,0.0
+Cresci Stock 2018,test,250,1,0.0
+Cresci Stock 2018,test,251,0,0.0
+Cresci Stock 2018,test,252,1,0.0
+Cresci Stock 2018,test,253,1,0.0
+Cresci Stock 2018,test,254,1,0.0
+Cresci Stock 2018,test,255,0,0.0
+Cresci Stock 2018,test,256,0,0.0
+Cresci Stock 2018,test,257,1,0.0
+Cresci Stock 2018,test,258,1,0.0
+Cresci Stock 2018,test,259,1,0.0
+Cresci Stock 2018,test,260,1,0.0
+Cresci Stock 2018,test,261,1,0.0
+Cresci Stock 2018,test,262,0,0.0
+Cresci Stock 2018,test,263,1,0.0
+Cresci Stock 2018,test,264,0,0.0
+Cresci Stock 2018,test,265,0,0.0
+Cresci Stock 2018,test,266,0,0.0
+Cresci Stock 2018,test,267,0,0.0
+Cresci Stock 2018,test,268,1,0.0
+Cresci Stock 2018,test,269,0,0.0
+Cresci Stock 2018,test,270,1,0.0
+Cresci Stock 2018,test,271,1,0.0
+Cresci Stock 2018,test,272,0,0.0
+Cresci Stock 2018,test,273,1,0.0
+Cresci Stock 2018,test,274,0,0.0
+Cresci Stock 2018,test,275,0,0.0
+Cresci Stock 2018,test,276,1,0.0
+Cresci Stock 2018,test,277,0,0.0
+Cresci Stock 2018,test,278,1,0.0
+Cresci Stock 2018,test,279,0,0.0
+Cresci Stock 2018,test,280,0,0.0
+Cresci Stock 2018,test,281,1,0.0
+Cresci Stock 2018,test,282,0,0.0
+Cresci Stock 2018,test,283,1,0.0
+Cresci Stock 2018,test,284,0,0.0
+Cresci Stock 2018,test,285,1,0.0
+Cresci Stock 2018,test,286,0,0.0
+Cresci Stock 2018,test,287,0,0.0
+Cresci Stock 2018,test,288,1,0.0
+Cresci Stock 2018,test,289,0,0.0
+Cresci Stock 2018,test,290,0,0.0
+Cresci Stock 2018,test,291,1,0.0
+Cresci Stock 2018,test,292,0,0.0
+Cresci Stock 2018,test,293,1,0.0
+Cresci Stock 2018,test,294,1,0.0
+Cresci Stock 2018,test,295,1,0.0
+Cresci Stock 2018,test,296,1,0.0
+Cresci Stock 2018,test,297,1,0.0
+Cresci Stock 2018,test,298,1,0.0
+Cresci Stock 2018,test,299,1,0.0
+Cresci Stock 2018,test,300,1,0.0
+Cresci Stock 2018,test,301,1,0.0
+Cresci Stock 2018,test,302,0,0.0
+Cresci Stock 2018,test,303,0,0.0
+Cresci Stock 2018,test,304,0,0.0
+Cresci Stock 2018,test,305,0,0.0
+Cresci Stock 2018,test,306,1,0.0
+Cresci Stock 2018,test,307,0,0.0
+Cresci Stock 2018,test,308,0,0.0
+Cresci Stock 2018,test,309,1,0.0
+Cresci Stock 2018,test,310,1,0.0
+Cresci Stock 2018,test,311,0,0.0
+Cresci Stock 2018,test,312,1,0.0
+Cresci Stock 2018,test,313,1,0.0
+Cresci Stock 2018,test,314,1,0.0
+Cresci Stock 2018,test,315,0,0.0
+Cresci Stock 2018,test,316,0,0.0
+Cresci Stock 2018,test,317,1,0.0
+Cresci Stock 2018,test,318,0,0.0
+Cresci Stock 2018,test,319,1,0.0
+Cresci Stock 2018,test,320,1,0.0
+Cresci Stock 2018,test,321,0,0.0
+Cresci Stock 2018,test,322,1,0.0
+Cresci Stock 2018,test,323,0,0.0
+Cresci Stock 2018,test,324,1,0.0
+Cresci Stock 2018,test,325,0,0.0
+Cresci Stock 2018,test,326,1,0.0
+Cresci Stock 2018,test,327,0,0.0
+Cresci Stock 2018,test,328,0,0.0
+Cresci Stock 2018,test,329,1,0.0
+Cresci Stock 2018,test,330,1,0.0
+Cresci Stock 2018,test,331,1,0.0
+Cresci Stock 2018,test,332,1,0.0
+Cresci Stock 2018,test,333,0,0.0
+Cresci Stock 2018,test,334,1,0.0
+Cresci Stock 2018,test,335,1,0.0
+Cresci Stock 2018,test,336,1,0.0
+Cresci Stock 2018,test,337,0,0.0
+Cresci Stock 2018,test,338,0,0.0
+Cresci Stock 2018,test,339,0,0.0
+Cresci Stock 2018,test,340,1,0.0
+Cresci Stock 2018,test,341,0,0.0
+Cresci Stock 2018,test,342,0,0.0
+Cresci Stock 2018,test,343,0,0.0
+Cresci Stock 2018,test,344,1,0.0
+Cresci Stock 2018,test,345,0,0.0
+Cresci Stock 2018,test,346,0,0.0
+Cresci Stock 2018,test,347,0,0.0
+Cresci Stock 2018,test,348,0,0.0
+Cresci Stock 2018,test,349,1,0.0
+Cresci Stock 2018,test,350,1,0.0
+Cresci Stock 2018,test,351,1,0.0
+Cresci Stock 2018,test,352,0,0.0
+Cresci Stock 2018,test,353,1,0.0
+Cresci Stock 2018,test,354,1,0.0
+Cresci Stock 2018,test,355,1,0.0
+Cresci Stock 2018,test,356,0,0.0
+Cresci Stock 2018,test,357,1,0.0
+Cresci Stock 2018,test,358,0,0.0
+Cresci Stock 2018,test,359,0,0.0
+Cresci Stock 2018,test,360,0,0.0
+Cresci Stock 2018,test,361,0,0.0
+Cresci Stock 2018,test,362,0,0.0
+Cresci Stock 2018,test,363,0,0.0
+Cresci Stock 2018,test,364,1,0.0
+Cresci Stock 2018,test,365,1,0.0
+Cresci Stock 2018,test,366,1,0.0
+Cresci Stock 2018,test,367,1,0.0
+Cresci Stock 2018,test,368,1,0.0
+Cresci Stock 2018,test,369,0,0.0
+Cresci Stock 2018,test,370,0,0.0
+Cresci Stock 2018,test,371,1,0.0
+Cresci Stock 2018,test,372,1,0.0
+Cresci Stock 2018,test,373,0,0.0
+Cresci Stock 2018,test,374,0,0.0
+Cresci Stock 2018,test,375,1,0.0
+Cresci Stock 2018,test,376,0,0.0
+Cresci Stock 2018,test,377,0,0.0
+Cresci Stock 2018,test,378,0,0.0
+Cresci Stock 2018,test,379,0,0.0
+Cresci Stock 2018,test,380,1,0.0
+Cresci Stock 2018,test,381,1,0.0
+Cresci Stock 2018,test,382,0,0.0
+Cresci Stock 2018,test,383,1,0.0
+Cresci Stock 2018,test,384,0,0.0
+Cresci Stock 2018,test,385,1,0.0
+Cresci Stock 2018,test,386,1,0.0
+Cresci Stock 2018,test,387,0,0.0
+Cresci Stock 2018,test,388,0,0.0
+Cresci Stock 2018,test,389,1,0.0
+Cresci Stock 2018,test,390,1,0.0
+Cresci Stock 2018,test,391,1,0.0
+Cresci Stock 2018,test,392,1,0.0
+Cresci Stock 2018,test,393,1,0.0
+Cresci Stock 2018,test,394,1,0.0
+Cresci Stock 2018,test,395,0,0.0
+Cresci Stock 2018,test,396,0,1e-06
+Cresci Stock 2018,test,397,1,0.0
+Cresci Stock 2018,test,398,0,0.0
+Cresci Stock 2018,test,399,0,0.0
+Cresci Stock 2018,test,400,0,0.0
+Cresci Stock 2018,test,401,1,0.0
+Cresci Stock 2018,test,402,0,0.0
+Cresci Stock 2018,test,403,1,0.0
+Cresci Stock 2018,test,404,0,0.0
+Cresci Stock 2018,test,405,0,0.0
+Cresci Stock 2018,test,406,1,0.0
+Cresci Stock 2018,test,407,0,0.0
+Cresci Stock 2018,test,408,0,0.0
+Cresci Stock 2018,test,409,1,0.0
+Cresci Stock 2018,test,410,1,5e-06
+Cresci Stock 2018,test,411,1,0.0
+Cresci Stock 2018,test,412,1,0.0
+Cresci Stock 2018,test,413,1,0.0
+Cresci Stock 2018,test,414,1,0.0
+Cresci Stock 2018,test,415,1,0.0
+Cresci Stock 2018,test,416,0,0.0
+Cresci Stock 2018,test,417,1,0.0
+Cresci Stock 2018,test,418,0,0.0
+Cresci Stock 2018,test,419,1,0.0
+Cresci Stock 2018,test,420,0,0.0
+Cresci Stock 2018,test,421,0,0.0
+Cresci Stock 2018,test,422,1,0.0
+Cresci Stock 2018,test,423,0,0.0
+Cresci Stock 2018,test,424,1,0.0
+Cresci Stock 2018,test,425,0,0.0
+Cresci Stock 2018,test,426,0,0.0
+Cresci Stock 2018,test,427,1,0.0
+Cresci Stock 2018,test,428,1,0.0
+Cresci Stock 2018,test,429,0,0.0
+Cresci Stock 2018,test,430,1,0.0
+Cresci Stock 2018,test,431,1,0.0
+Cresci Stock 2018,test,432,0,0.0
+Cresci Stock 2018,test,433,1,0.0
+Cresci Stock 2018,test,434,0,0.0
+Cresci Stock 2018,test,435,0,0.0
+Cresci Stock 2018,test,436,1,0.0
+Cresci Stock 2018,test,437,0,0.0
+Cresci Stock 2018,test,438,0,0.0
+Cresci Stock 2018,test,439,0,0.0
+Cresci Stock 2018,test,440,0,0.0
+Cresci Stock 2018,test,441,0,0.0
+Cresci Stock 2018,test,442,0,0.0
+Cresci Stock 2018,test,443,1,0.0
+Cresci Stock 2018,test,444,1,0.0
+Cresci Stock 2018,test,445,0,0.0
+Cresci Stock 2018,test,446,1,0.0
+Cresci Stock 2018,test,447,1,0.0
+Cresci Stock 2018,test,448,1,0.0
+Cresci Stock 2018,test,449,1,0.0
+Cresci Stock 2018,test,450,0,0.0
+Cresci Stock 2018,test,451,0,0.0
+Cresci Stock 2018,test,452,0,0.0
+Cresci Stock 2018,test,453,1,0.0
+Cresci Stock 2018,test,454,1,0.0
+Cresci Stock 2018,test,455,0,0.0
+Cresci Stock 2018,test,456,1,0.0
+Cresci Stock 2018,test,457,0,0.0
+Cresci Stock 2018,test,458,1,0.0
+Cresci Stock 2018,test,459,0,0.0
+Cresci Stock 2018,test,460,0,0.0
+Cresci Stock 2018,test,461,0,0.0
+Cresci Stock 2018,test,462,0,0.0
+Cresci Stock 2018,test,463,1,0.0
+Cresci Stock 2018,test,464,0,0.0
+Cresci Stock 2018,test,465,1,0.0
+Cresci Stock 2018,test,466,0,0.0
+Cresci Stock 2018,test,467,0,0.0
+Cresci Stock 2018,test,468,1,0.0
+Cresci Stock 2018,test,469,1,1e-06
+Cresci Stock 2018,test,470,1,0.0
+Cresci Stock 2018,test,471,1,0.0
+Cresci Stock 2018,test,472,0,0.0
+Cresci Stock 2018,test,473,1,0.0
+Cresci Stock 2018,test,474,1,0.0
+Cresci Stock 2018,test,475,1,0.0
+Cresci Stock 2018,test,476,1,0.0
+Cresci Stock 2018,test,477,0,0.0
+Cresci Stock 2018,test,478,0,0.0
+Cresci Stock 2018,test,479,0,0.0
+Cresci Stock 2018,test,480,1,0.0
+Cresci Stock 2018,test,481,1,0.0
+Cresci Stock 2018,test,482,1,0.0
+Cresci Stock 2018,test,483,0,0.0
+Cresci Stock 2018,test,484,0,0.0
+Cresci Stock 2018,test,485,1,0.0
+Cresci Stock 2018,test,486,0,0.0
+Cresci Stock 2018,test,487,1,0.0
+Cresci Stock 2018,test,488,1,0.0
+Cresci Stock 2018,test,489,0,0.0
+Cresci Stock 2018,test,490,1,0.0
+Cresci Stock 2018,test,491,1,0.0
+Cresci Stock 2018,test,492,1,0.0
+Cresci Stock 2018,test,493,0,0.0
+Cresci Stock 2018,test,494,0,0.0
+Cresci Stock 2018,test,495,0,0.0
+Cresci Stock 2018,test,496,1,0.0
+Cresci Stock 2018,test,497,0,0.0
+Cresci Stock 2018,test,498,1,0.0
+Cresci Stock 2018,test,499,0,0.0
+Cresci Stock 2018,test,500,0,0.0
+Cresci Stock 2018,test,501,1,0.0
+Cresci Stock 2018,test,502,1,0.0
+Cresci Stock 2018,test,503,1,0.0
+Cresci Stock 2018,test,504,1,0.0
+Cresci Stock 2018,test,505,0,0.0
+Cresci Stock 2018,test,506,1,0.0
+Cresci Stock 2018,test,507,1,0.0
+Cresci Stock 2018,test,508,0,0.0
+Cresci Stock 2018,test,509,1,0.000296
+Cresci Stock 2018,test,510,0,0.0
+Cresci Stock 2018,test,511,0,0.0
+Cresci Stock 2018,test,512,0,0.0
+Cresci Stock 2018,test,513,1,0.0
+Cresci Stock 2018,test,514,0,0.0
+Cresci Stock 2018,test,515,1,0.0
+Cresci Stock 2018,test,516,0,0.0
+Cresci Stock 2018,test,517,1,0.0
+Cresci Stock 2018,test,518,0,0.0
+Cresci Stock 2018,test,519,0,0.0
+Cresci Stock 2018,test,520,0,0.0
+Cresci Stock 2018,test,521,0,0.0
+Cresci Stock 2018,test,522,1,0.0
+Cresci Stock 2018,test,523,0,0.0
+Cresci Stock 2018,test,524,1,0.0
+Cresci Stock 2018,test,525,1,0.0
+Cresci Stock 2018,test,526,0,0.0
+Cresci Stock 2018,test,527,1,0.0
+Cresci Stock 2018,test,528,0,0.0
+Cresci Stock 2018,test,529,1,0.0
+Cresci Stock 2018,test,530,0,0.0
+Cresci Stock 2018,test,531,1,0.0
+Cresci Stock 2018,test,532,0,0.0
+Cresci Stock 2018,test,533,0,0.0
+Cresci Stock 2018,test,534,0,0.0
+Cresci Stock 2018,test,535,0,0.0
+Cresci Stock 2018,test,536,0,0.0
+Cresci Stock 2018,test,537,1,0.0
+Cresci Stock 2018,test,538,1,0.0
+Cresci Stock 2018,test,539,1,0.0
+Cresci Stock 2018,test,540,1,0.0
+Cresci Stock 2018,test,541,1,0.0
+Cresci Stock 2018,test,542,0,0.0
+Cresci Stock 2018,test,543,0,0.0
+Cresci Stock 2018,test,544,1,0.0
+Cresci Stock 2018,test,545,0,0.0
+Cresci Stock 2018,test,546,0,0.0
+Cresci Stock 2018,test,547,1,0.0
+Cresci Stock 2018,test,548,0,0.0
+Cresci Stock 2018,test,549,0,0.0
+Cresci Stock 2018,test,550,0,0.0
+Cresci Stock 2018,test,551,1,0.0
+Cresci Stock 2018,test,552,0,0.0
+Cresci Stock 2018,test,553,1,0.0
+Cresci Stock 2018,test,554,0,0.0
+Cresci Stock 2018,test,555,1,0.0
+Cresci Stock 2018,test,556,1,0.0
+Cresci Stock 2018,test,557,1,0.0
+Cresci Stock 2018,test,558,0,0.0
+Cresci Stock 2018,test,559,1,0.0
+Cresci Stock 2018,test,560,0,0.0
+Cresci Stock 2018,test,561,1,0.0
+Cresci Stock 2018,test,562,0,0.0
+Cresci Stock 2018,test,563,0,0.0
+Cresci Stock 2018,test,564,1,0.0
+Cresci Stock 2018,test,565,1,0.0
+Cresci Stock 2018,test,566,1,0.0
+Cresci Stock 2018,test,567,0,0.0
+Cresci Stock 2018,test,568,1,0.0
+Cresci Stock 2018,test,569,0,0.0
+Cresci Stock 2018,test,570,1,1e-06
+Cresci Stock 2018,test,571,1,0.0
+Cresci Stock 2018,test,572,1,0.0
+Cresci Stock 2018,test,573,0,0.0
+Cresci Stock 2018,test,574,1,0.0
+Cresci Stock 2018,test,575,1,0.0
+Cresci Stock 2018,test,576,1,0.0
+Cresci Stock 2018,test,577,1,0.0
+Cresci Stock 2018,test,578,1,0.0
+Cresci Stock 2018,test,579,0,0.0
+Cresci Stock 2018,test,580,1,0.0
+Cresci Stock 2018,test,581,1,0.0
+Cresci Stock 2018,test,582,1,0.0
+Cresci Stock 2018,test,583,1,0.0
+Cresci Stock 2018,test,584,1,0.0
+Cresci Stock 2018,test,585,0,0.0
+Cresci Stock 2018,test,586,1,0.0
+Cresci Stock 2018,test,587,0,0.0
+Cresci Stock 2018,test,588,0,0.0
+Cresci Stock 2018,test,589,0,0.0
+Cresci Stock 2018,test,590,0,0.0
+Cresci Stock 2018,test,591,0,0.0
+Cresci Stock 2018,test,592,0,0.0
+Cresci Stock 2018,test,593,0,0.0
+Cresci Stock 2018,test,594,0,0.0
+Cresci Stock 2018,test,595,0,0.0
+Cresci Stock 2018,test,596,0,0.0
+Cresci Stock 2018,test,597,0,0.0
+Cresci Stock 2018,test,598,1,0.0
+Cresci Stock 2018,test,599,1,0.0
+Cresci Stock 2018,test,600,1,0.0
+Cresci Stock 2018,test,601,1,0.0
+Cresci Stock 2018,test,602,1,0.0
+Cresci Stock 2018,test,603,1,0.0
+Cresci Stock 2018,test,604,1,0.0
+Cresci Stock 2018,test,605,1,0.0
+Cresci Stock 2018,test,606,1,0.0
+Cresci Stock 2018,test,607,1,0.0
+Cresci Stock 2018,test,608,0,0.0
+Cresci Stock 2018,test,609,0,0.0
+Cresci Stock 2018,test,610,1,0.0
+Cresci Stock 2018,test,611,0,1e-06
+Cresci Stock 2018,test,612,0,0.0
+Cresci Stock 2018,test,613,1,0.0
+Cresci Stock 2018,test,614,0,0.0
+Cresci Stock 2018,test,615,1,0.0
+Cresci Stock 2018,test,616,0,0.0
+Cresci Stock 2018,test,617,0,0.0
+Cresci Stock 2018,test,618,1,0.0
+Cresci Stock 2018,test,619,1,0.0
+Cresci Stock 2018,test,620,0,0.0
+Cresci Stock 2018,test,621,1,0.0
+Cresci Stock 2018,test,622,1,0.0
+Cresci Stock 2018,test,623,0,0.0
+Cresci Stock 2018,test,624,1,0.0
+Cresci Stock 2018,test,625,0,0.0
+Cresci Stock 2018,test,626,1,0.0
+Cresci Stock 2018,test,627,1,0.0
+Cresci Stock 2018,test,628,0,0.0
+Cresci Stock 2018,test,629,0,0.0
+Cresci Stock 2018,test,630,0,0.0
+Cresci Stock 2018,test,631,0,0.0
+Cresci Stock 2018,test,632,0,0.0
+Cresci Stock 2018,test,633,1,7e-06
+Cresci Stock 2018,test,634,1,0.0
+Cresci Stock 2018,test,635,0,0.0
+Cresci Stock 2018,test,636,1,0.0
+Cresci Stock 2018,test,637,0,0.0
+Cresci Stock 2018,test,638,0,0.0
+Cresci Stock 2018,test,639,1,0.0
+Cresci Stock 2018,test,640,1,0.0
+Cresci Stock 2018,test,641,1,0.0
+Cresci Stock 2018,test,642,1,0.0
+Cresci Stock 2018,test,643,1,0.0
+Cresci Stock 2018,test,644,1,0.0
+Cresci Stock 2018,test,645,0,0.0
+Cresci Stock 2018,test,646,1,0.0
+Cresci Stock 2018,test,647,1,0.0
+Cresci Stock 2018,test,648,0,0.0
+Cresci Stock 2018,test,649,1,0.0
+Cresci Stock 2018,test,650,1,0.0
+Cresci Stock 2018,test,651,0,0.0
+Cresci Stock 2018,test,652,1,0.0
+Cresci Stock 2018,test,653,1,0.0
+Cresci Stock 2018,test,654,0,0.0
+Cresci Stock 2018,test,655,0,0.0
+Cresci Stock 2018,test,656,1,0.0
+Cresci Stock 2018,test,657,0,0.0
+Cresci Stock 2018,test,658,1,0.0
+Cresci Stock 2018,test,659,1,0.0
+Cresci Stock 2018,test,660,1,0.0
+Cresci Stock 2018,test,661,1,0.0
+Cresci Stock 2018,test,662,0,0.0
+Cresci Stock 2018,test,663,1,0.0
+Cresci Stock 2018,test,664,0,0.0
+Cresci Stock 2018,test,665,0,0.0
+Cresci Stock 2018,test,666,0,0.0
+Cresci Stock 2018,test,667,1,0.0
+Cresci Stock 2018,test,668,1,0.0
+Cresci Stock 2018,test,669,0,0.0
+Cresci Stock 2018,test,670,0,0.0
+Cresci Stock 2018,test,671,1,0.0
+Cresci Stock 2018,test,672,1,0.0
+Cresci Stock 2018,test,673,0,0.0
+Cresci Stock 2018,test,674,0,0.0
+Cresci Stock 2018,test,675,1,0.0
+Cresci Stock 2018,test,676,1,0.0
+Cresci Stock 2018,test,677,0,0.0
+Cresci Stock 2018,test,678,1,0.0
+Cresci Stock 2018,test,679,0,0.0
+Cresci Stock 2018,test,680,1,0.0
+Cresci Stock 2018,test,681,0,0.0
+Cresci Stock 2018,test,682,0,0.0
+Cresci Stock 2018,test,683,1,0.0
+Cresci Stock 2018,test,684,0,0.0
+Cresci Stock 2018,test,685,1,0.0
+Cresci Stock 2018,test,686,1,0.0
+Cresci Stock 2018,test,687,0,0.0
+Cresci Stock 2018,test,688,0,0.0
+Cresci Stock 2018,test,689,1,0.0
+Cresci Stock 2018,test,690,0,0.0
+Cresci Stock 2018,test,691,0,0.0
+Cresci Stock 2018,test,692,1,0.0
+Cresci Stock 2018,test,693,0,0.0
+Cresci Stock 2018,test,694,1,0.0
+Cresci Stock 2018,test,695,1,0.0
+Cresci Stock 2018,test,696,0,0.0
+Cresci Stock 2018,test,697,1,0.0
+Cresci Stock 2018,test,698,1,0.0
+Cresci Stock 2018,test,699,1,0.0
+Cresci Stock 2018,test,700,1,0.0
+Cresci Stock 2018,test,701,0,0.0
+Cresci Stock 2018,test,702,0,0.0
+Cresci Stock 2018,test,703,0,0.0
+Cresci Stock 2018,test,704,1,0.0
+Cresci Stock 2018,test,705,1,0.0
+Cresci Stock 2018,test,706,0,0.0
+Cresci Stock 2018,test,707,1,0.0
+Cresci Stock 2018,test,708,0,0.0
+Cresci Stock 2018,test,709,1,0.0
+Cresci Stock 2018,test,710,0,0.0
+Cresci Stock 2018,test,711,0,0.0
+Cresci Stock 2018,test,712,0,0.0
+Cresci Stock 2018,test,713,1,0.0
+Cresci Stock 2018,test,714,0,0.0
+Cresci Stock 2018,test,715,1,0.0
+Cresci Stock 2018,test,716,0,0.0
+Cresci Stock 2018,test,717,1,0.0
+Cresci Stock 2018,test,718,0,0.0
+Cresci Stock 2018,test,719,0,0.0
+Cresci Stock 2018,test,720,1,0.0
+Cresci Stock 2018,test,721,0,1e-06
+Cresci Stock 2018,test,722,1,0.0
+Cresci Stock 2018,test,723,0,1.0
+Cresci Stock 2018,test,724,1,0.0
+Cresci Stock 2018,test,725,0,0.0
+Cresci Stock 2018,test,726,1,0.0
+Cresci Stock 2018,test,727,1,0.0
+Cresci Stock 2018,test,728,0,0.0
+Cresci Stock 2018,test,729,0,0.0
+Cresci Stock 2018,test,730,1,0.0
+Cresci Stock 2018,test,731,0,0.0
+Cresci Stock 2018,test,732,1,0.0
+Cresci Stock 2018,test,733,0,0.0
+Cresci Stock 2018,test,734,1,0.0
+Cresci Stock 2018,test,735,1,0.0
+Cresci Stock 2018,test,736,1,0.0
+Cresci Stock 2018,test,737,1,0.0
+Cresci Stock 2018,test,738,1,0.0
+Cresci Stock 2018,test,739,1,0.0
+Cresci Stock 2018,test,740,1,0.0
+Cresci Stock 2018,test,741,1,0.0
+Cresci Stock 2018,test,742,0,0.0
+Cresci Stock 2018,test,743,1,0.0
+Cresci Stock 2018,test,744,0,0.0
+Cresci Stock 2018,test,745,0,0.0
+Cresci Stock 2018,test,746,0,0.0
+Cresci Stock 2018,test,747,0,0.0
+Cresci Stock 2018,test,748,1,0.0
+Cresci Stock 2018,test,749,0,0.0
+Cresci Stock 2018,test,750,1,0.0
+Cresci Stock 2018,test,751,1,0.0
+Cresci Stock 2018,test,752,0,0.0
+Cresci Stock 2018,test,753,0,0.0
+Cresci Stock 2018,test,754,1,0.0
+Cresci Stock 2018,test,755,1,0.0
+Cresci Stock 2018,test,756,1,0.0
+Cresci Stock 2018,test,757,1,0.0
+Cresci Stock 2018,test,758,0,0.0
+Cresci Stock 2018,test,759,0,0.0
+Cresci Stock 2018,test,760,1,0.0
+Cresci Stock 2018,test,761,1,0.0
+Cresci Stock 2018,test,762,1,0.0
+Cresci Stock 2018,test,763,0,0.0
+Cresci Stock 2018,test,764,0,0.0
+Cresci Stock 2018,test,765,1,0.0
+Cresci Stock 2018,test,766,0,0.0
+Cresci Stock 2018,test,767,1,0.0
+Cresci Stock 2018,test,768,1,0.0
+Cresci Stock 2018,test,769,1,0.0
+Cresci Stock 2018,test,770,1,0.0
+Cresci Stock 2018,test,771,0,0.0
+Cresci Stock 2018,test,772,1,0.0
+Cresci Stock 2018,test,773,1,0.0
+Cresci Stock 2018,test,774,1,0.0
+Cresci Stock 2018,test,775,0,0.0
+Cresci Stock 2018,test,776,1,0.0
+Cresci Stock 2018,test,777,0,0.0
+Cresci Stock 2018,test,778,1,0.0
+Cresci Stock 2018,test,779,0,0.000106
+Cresci Stock 2018,test,780,0,0.0
+Cresci Stock 2018,test,781,0,0.0
+Cresci Stock 2018,test,782,1,0.0
+Cresci Stock 2018,test,783,0,0.0
+Cresci Stock 2018,test,784,0,0.0
+Cresci Stock 2018,test,785,1,0.0
+Cresci Stock 2018,test,786,0,0.0
+Cresci Stock 2018,test,787,1,0.0
+Cresci Stock 2018,test,788,0,0.0
+Cresci Stock 2018,test,789,1,0.0
+Cresci Stock 2018,test,790,0,0.0
+Cresci Stock 2018,test,791,1,0.0
+Cresci Stock 2018,test,792,1,0.0
+Cresci Stock 2018,test,793,1,0.0
+Cresci Stock 2018,test,794,0,0.0
+Cresci Stock 2018,test,795,1,0.0
+Cresci Stock 2018,test,796,0,0.0
+Cresci Stock 2018,test,797,1,0.0
+Cresci Stock 2018,test,798,0,0.0
+Cresci Stock 2018,test,799,0,0.0
+Cresci Stock 2018,test,800,0,0.0
+Cresci Stock 2018,test,801,0,0.0
+Cresci Stock 2018,test,802,0,0.0
+Cresci Stock 2018,test,803,1,0.0
+Cresci Stock 2018,test,804,1,0.0
+Cresci Stock 2018,test,805,1,0.0
+Cresci Stock 2018,test,806,0,0.0
+Cresci Stock 2018,test,807,0,0.0
+Cresci Stock 2018,test,808,1,0.0
+Cresci Stock 2018,test,809,0,0.0
+Cresci Stock 2018,test,810,1,0.0
+Cresci Stock 2018,test,811,1,0.0
+Cresci Stock 2018,test,812,0,0.0
+Cresci Stock 2018,test,813,1,0.0
+Cresci Stock 2018,test,814,1,0.0
+Cresci Stock 2018,test,815,0,0.0
+Cresci Stock 2018,test,816,1,0.0
+Cresci Stock 2018,test,817,0,0.0
+Cresci Stock 2018,test,818,0,0.0
+Cresci Stock 2018,test,819,0,0.0
+Cresci Stock 2018,test,820,0,0.0
+Cresci Stock 2018,test,821,1,0.0
+Cresci Stock 2018,test,822,1,0.0
+Cresci Stock 2018,test,823,0,0.0
+Cresci Stock 2018,test,824,0,0.0
+Cresci Stock 2018,test,825,1,0.0
+Cresci Stock 2018,test,826,1,0.0
+Cresci Stock 2018,test,827,0,0.0
+Cresci Stock 2018,test,828,0,0.0
+Cresci Stock 2018,test,829,1,0.0
+Cresci Stock 2018,test,830,1,0.0
+Cresci Stock 2018,test,831,1,0.0
+Cresci Stock 2018,test,832,0,0.0
+Cresci Stock 2018,test,833,0,0.0
+Cresci Stock 2018,test,834,1,0.0
+Cresci Stock 2018,test,835,0,0.0
+Cresci Stock 2018,test,836,0,0.0
+Cresci Stock 2018,test,837,1,0.0
+Cresci Stock 2018,test,838,0,0.0
+Cresci Stock 2018,test,839,1,0.0
+Cresci Stock 2018,test,840,0,0.999998
+Cresci Stock 2018,test,841,1,0.0
+Cresci Stock 2018,test,842,0,0.0
+Cresci Stock 2018,test,843,1,0.0
+Cresci Stock 2018,test,844,0,0.0
+Cresci Stock 2018,test,845,0,0.0
+Cresci Stock 2018,test,846,0,0.0
+Cresci Stock 2018,test,847,1,0.0
+Cresci Stock 2018,test,848,1,0.0
+Cresci Stock 2018,test,849,1,0.0
+Cresci Stock 2018,test,850,0,0.0
+Cresci Stock 2018,test,851,1,0.0
+Cresci Stock 2018,test,852,1,0.0
+Cresci Stock 2018,test,853,0,0.0
+Cresci Stock 2018,test,854,1,0.0
+Cresci Stock 2018,test,855,0,0.0
+Cresci Stock 2018,test,856,0,0.0
+Cresci Stock 2018,test,857,1,0.0
+Cresci Stock 2018,test,858,0,0.0
+Cresci Stock 2018,test,859,0,0.0
+Cresci Stock 2018,test,860,0,0.0
+Cresci Stock 2018,test,861,1,0.0
+Cresci Stock 2018,test,862,0,0.0
+Cresci Stock 2018,test,863,1,0.0
+Cresci Stock 2018,test,864,0,0.0
+Cresci Stock 2018,test,865,1,0.0
+Cresci Stock 2018,test,866,1,0.0
+Cresci Stock 2018,test,867,1,0.0
+Cresci Stock 2018,test,868,1,0.0
+Cresci Stock 2018,test,869,0,0.0
+Cresci Stock 2018,test,870,1,0.0
+Cresci Stock 2018,test,871,1,0.0
+Cresci Stock 2018,test,872,0,0.0
+Cresci Stock 2018,test,873,1,0.0
+Cresci Stock 2018,test,874,1,0.0
+Cresci Stock 2018,test,875,0,0.0
+Cresci Stock 2018,test,876,0,0.0
+Cresci Stock 2018,test,877,1,0.0
+Cresci Stock 2018,test,878,1,0.0
+Cresci Stock 2018,test,879,1,0.0
+Cresci Stock 2018,test,880,1,0.0
+Cresci Stock 2018,test,881,1,0.0
+Cresci Stock 2018,test,882,1,0.0
+Cresci Stock 2018,test,883,1,0.0
+Cresci Stock 2018,test,884,1,0.0
+Cresci Stock 2018,test,885,1,0.0
+Cresci Stock 2018,test,886,0,0.0
+Cresci Stock 2018,test,887,0,0.0
+Cresci Stock 2018,test,888,1,0.0
+Cresci Stock 2018,test,889,1,0.0
+Cresci Stock 2018,test,890,1,1e-06
+Cresci Stock 2018,test,891,0,0.0
+Cresci Stock 2018,test,892,0,0.0
+Cresci Stock 2018,test,893,1,0.0
+Cresci Stock 2018,test,894,1,0.0
+Cresci Stock 2018,test,895,0,0.0
+Cresci Stock 2018,test,896,0,0.0
+Cresci Stock 2018,test,897,0,0.0
+Cresci Stock 2018,test,898,0,0.0
+Cresci Stock 2018,test,899,0,0.0
+Cresci Stock 2018,test,900,1,0.0
+Cresci Stock 2018,test,901,1,0.0
+Cresci Stock 2018,test,902,1,0.0
+Cresci Stock 2018,test,903,0,0.0
+Cresci Stock 2018,test,904,1,0.0
+Cresci Stock 2018,test,905,1,0.0
+Cresci Stock 2018,test,906,0,0.0
+Cresci Stock 2018,test,907,1,0.0
+Cresci Stock 2018,test,908,0,0.0
+Cresci Stock 2018,test,909,1,0.0
+Cresci Stock 2018,test,910,0,0.0
+Cresci Stock 2018,test,911,0,0.0
+Cresci Stock 2018,test,912,0,0.0
+Cresci Stock 2018,test,913,1,0.0
+Cresci Stock 2018,test,914,0,0.0
+Cresci Stock 2018,test,915,1,0.0
+Cresci Stock 2018,test,916,1,0.0
+Cresci Stock 2018,test,917,1,0.0
+Cresci Stock 2018,test,918,0,0.0
+Cresci Stock 2018,test,919,1,0.0
+Cresci Stock 2018,test,920,1,0.0
+Cresci Stock 2018,test,921,0,0.0
+Cresci Stock 2018,test,922,1,0.0
+Cresci Stock 2018,test,923,0,0.0
+Cresci Stock 2018,test,924,1,0.0
+Cresci Stock 2018,test,925,0,0.0
+Cresci Stock 2018,test,926,1,0.0
+Cresci Stock 2018,test,927,1,0.0
+Cresci Stock 2018,test,928,0,0.0
+Cresci Stock 2018,test,929,1,0.0
+Cresci Stock 2018,test,930,0,0.0
+Cresci Stock 2018,test,931,1,0.0
+Cresci Stock 2018,test,932,0,0.0
+Cresci Stock 2018,test,933,1,0.0
+Cresci Stock 2018,test,934,0,0.0
+Cresci Stock 2018,test,935,0,0.0
+Cresci Stock 2018,test,936,1,0.0
+Cresci Stock 2018,test,937,1,0.0
+Cresci Stock 2018,test,938,1,0.0
+Cresci Stock 2018,test,939,1,0.0
+Cresci Stock 2018,test,940,1,0.0
+Cresci Stock 2018,test,941,1,0.0
+Cresci Stock 2018,test,942,1,0.0
+Cresci Stock 2018,test,943,0,0.0
+Cresci Stock 2018,test,944,1,0.0
+Cresci Stock 2018,test,945,0,0.0
+Cresci Stock 2018,test,946,0,0.0
+Cresci Stock 2018,test,947,1,0.0
+Cresci Stock 2018,test,948,1,0.0
+Cresci Stock 2018,test,949,0,0.0
+Cresci Stock 2018,test,950,0,0.0
+Cresci Stock 2018,test,951,1,0.0
+Cresci Stock 2018,test,952,1,0.0
+Cresci Stock 2018,test,953,1,0.0
+Cresci Stock 2018,test,954,1,0.0
+Cresci Stock 2018,test,955,0,0.0
+Cresci Stock 2018,test,956,0,0.0
+Cresci Stock 2018,test,957,0,0.0
+Cresci Stock 2018,test,958,0,0.0
+Cresci Stock 2018,test,959,1,0.0
+Cresci Stock 2018,test,960,1,0.0
+Cresci Stock 2018,test,961,1,0.0
+Cresci Stock 2018,test,962,0,0.0
+Cresci Stock 2018,test,963,1,0.0
+Cresci Stock 2018,test,964,1,0.0
+Cresci Stock 2018,test,965,0,0.0
+Cresci Stock 2018,test,966,1,0.0
+Cresci Stock 2018,test,967,0,0.0
+Cresci Stock 2018,test,968,0,0.140336
+Cresci Stock 2018,test,969,1,0.0
+Cresci Stock 2018,test,970,1,0.0
+Cresci Stock 2018,test,971,1,0.0
+Cresci Stock 2018,test,972,1,0.0
+Cresci Stock 2018,test,973,1,0.0
+Cresci Stock 2018,test,974,1,0.0
+Cresci Stock 2018,test,975,0,0.0
+Cresci Stock 2018,test,976,0,0.0
+Cresci Stock 2018,test,977,1,0.0
+Cresci Stock 2018,test,978,1,0.0
+Cresci Stock 2018,test,979,0,0.0
+Cresci Stock 2018,test,980,0,0.0
+Cresci Stock 2018,test,981,0,0.0
+Cresci Stock 2018,test,982,0,0.0
+Cresci Stock 2018,test,983,0,0.0
+Cresci Stock 2018,test,984,0,0.0
+Cresci Stock 2018,test,985,0,0.0
+Cresci Stock 2018,test,986,1,0.0
+Cresci Stock 2018,test,987,1,0.0
+Cresci Stock 2018,test,988,0,0.0
+Cresci Stock 2018,test,989,0,0.0
+Cresci Stock 2018,test,990,0,0.0
+Cresci Stock 2018,test,991,1,0.0
+Cresci Stock 2018,test,992,1,0.0
+Cresci Stock 2018,test,993,0,0.0
+Cresci Stock 2018,test,994,1,0.0
+Cresci Stock 2018,test,995,0,0.0
+Cresci Stock 2018,test,996,0,0.0
+Cresci Stock 2018,test,997,0,0.0
+Cresci Stock 2018,test,998,1,0.0
+Cresci Stock 2018,test,999,1,0.0
+Cresci Stock 2018,test,1000,1,0.0
+Cresci Stock 2018,test,1001,1,0.0
+Cresci Stock 2018,test,1002,1,0.0
+Cresci Stock 2018,test,1003,1,0.0
+Cresci Stock 2018,test,1004,0,0.0
+Cresci Stock 2018,test,1005,0,0.0
+Cresci Stock 2018,test,1006,0,0.0
+Cresci Stock 2018,test,1007,0,0.0
+Cresci Stock 2018,test,1008,0,0.0
+Cresci Stock 2018,test,1009,0,0.0
+Cresci Stock 2018,test,1010,1,0.0
+Cresci Stock 2018,test,1011,1,0.0
+Cresci Stock 2018,test,1012,1,0.0
+Cresci Stock 2018,test,1013,1,0.0
+Cresci Stock 2018,test,1014,0,0.0
+Cresci Stock 2018,test,1015,1,0.0
+Cresci Stock 2018,test,1016,1,0.0
+Cresci Stock 2018,test,1017,0,0.0
+Cresci Stock 2018,test,1018,0,0.0
+Cresci Stock 2018,test,1019,1,0.0
+Cresci Stock 2018,test,1020,0,1e-06
+Cresci Stock 2018,test,1021,1,0.0
+Cresci Stock 2018,test,1022,0,0.0
+Cresci Stock 2018,test,1023,1,0.0
+Cresci Stock 2018,test,1024,1,0.0
+Cresci Stock 2018,test,1025,0,0.0
+Cresci Stock 2018,test,1026,1,0.0
+Cresci Stock 2018,test,1027,0,0.0
+Cresci Stock 2018,test,1028,0,0.0
+Cresci Stock 2018,test,1029,1,0.0
+Cresci Stock 2018,test,1030,0,0.0
+Cresci Stock 2018,test,1031,1,0.0
+Cresci Stock 2018,test,1032,0,0.0
+Cresci Stock 2018,test,1033,1,0.0
+Cresci Stock 2018,test,1034,0,0.0
+Cresci Stock 2018,test,1035,1,0.0
+Cresci Stock 2018,test,1036,1,0.0
+Cresci Stock 2018,test,1037,0,0.0
+Cresci Stock 2018,test,1038,1,0.0
+Cresci Stock 2018,test,1039,1,0.0
+Cresci Stock 2018,test,1040,1,0.0
+Cresci Stock 2018,test,1041,0,0.0
+Cresci Stock 2018,test,1042,1,0.0
+Cresci Stock 2018,test,1043,1,0.0
+Cresci Stock 2018,test,1044,0,0.0
+Cresci Stock 2018,test,1045,0,0.0
+Cresci Stock 2018,test,1046,0,0.0
+Cresci Stock 2018,test,1047,1,0.0
+Cresci Stock 2018,test,1048,1,0.0
+Cresci Stock 2018,test,1049,1,0.0
+Cresci Stock 2018,test,1050,1,0.0
+Cresci Stock 2018,test,1051,1,0.0
+Cresci Stock 2018,test,1052,0,0.0
+Cresci Stock 2018,test,1053,1,0.0
+Cresci Stock 2018,test,1054,1,0.0
+Cresci Stock 2018,test,1055,1,0.0
+Cresci Stock 2018,test,1056,1,0.0
+Cresci Stock 2018,test,1057,1,0.0
+Cresci Stock 2018,test,1058,0,0.0
+Cresci Stock 2018,test,1059,1,0.0
+Cresci Stock 2018,test,1060,1,0.0
+Cresci Stock 2018,test,1061,0,0.0
+Cresci Stock 2018,test,1062,0,0.0
+Cresci Stock 2018,test,1063,1,0.0
+Cresci Stock 2018,test,1064,0,0.0
+Cresci Stock 2018,test,1065,0,0.0
+Cresci Stock 2018,test,1066,0,0.0
+Cresci Stock 2018,test,1067,0,0.0
+Cresci Stock 2018,test,1068,1,0.0
+Cresci Stock 2018,test,1069,1,0.0
+Cresci Stock 2018,test,1070,0,0.0
+Cresci Stock 2018,test,1071,0,7.3e-05
+Cresci Stock 2018,test,1072,0,0.0
+Cresci Stock 2018,test,1073,1,0.0
+Cresci Stock 2018,test,1074,1,0.0
+Cresci Stock 2018,test,1075,0,0.0
+Cresci Stock 2018,test,1076,1,0.0
+Cresci Stock 2018,test,1077,0,0.0
+Cresci Stock 2018,test,1078,1,0.0
+Cresci Stock 2018,test,1079,1,0.0
+Cresci Stock 2018,test,1080,0,0.0
+Cresci Stock 2018,test,1081,1,0.0
+Cresci Stock 2018,test,1082,1,0.0
+Cresci Stock 2018,test,1083,1,0.999998
+Cresci Stock 2018,test,1084,0,0.039639
+Cresci Stock 2018,test,1085,0,0.0
+Cresci Stock 2018,test,1086,1,0.0
+Cresci Stock 2018,test,1087,0,0.0
+Cresci Stock 2018,test,1088,1,0.0
+Cresci Stock 2018,test,1089,1,0.0
+Cresci Stock 2018,test,1090,1,0.0
+Cresci Stock 2018,test,1091,1,0.0
+Cresci Stock 2018,test,1092,0,0.0
+Cresci Stock 2018,test,1093,0,0.0
+Cresci Stock 2018,test,1094,0,0.0
+Cresci Stock 2018,test,1095,0,0.0
+Cresci Stock 2018,test,1096,1,0.0
+Cresci Stock 2018,test,1097,1,0.0
+Cresci Stock 2018,test,1098,1,0.0
+Cresci Stock 2018,test,1099,1,0.0
+Cresci Stock 2018,test,1100,1,0.0
+Cresci Stock 2018,test,1101,0,0.0
+Cresci Stock 2018,test,1102,0,0.0
+Cresci Stock 2018,test,1103,0,0.0
+Cresci Stock 2018,test,1104,1,0.0
+Cresci Stock 2018,test,1105,1,0.0
+Cresci Stock 2018,test,1106,0,0.0
+Cresci Stock 2018,test,1107,0,0.0
+Cresci Stock 2018,test,1108,1,0.0
+Cresci Stock 2018,test,1109,1,0.0
+Cresci Stock 2018,test,1110,1,0.0
+Cresci Stock 2018,test,1111,0,0.0
+Cresci Stock 2018,test,1112,1,0.0
+Cresci Stock 2018,test,1113,1,0.0
+Cresci Stock 2018,test,1114,0,0.0
+Cresci Stock 2018,test,1115,0,0.0
+Cresci Stock 2018,test,1116,0,0.0
+Cresci Stock 2018,test,1117,1,0.0
+Cresci Stock 2018,test,1118,0,0.0
+Cresci Stock 2018,test,1119,1,0.0
+Cresci Stock 2018,test,1120,1,0.0
+Cresci Stock 2018,test,1121,1,0.0
+Cresci Stock 2018,test,1122,1,0.0
+Cresci Stock 2018,test,1123,0,0.0
+Cresci Stock 2018,test,1124,1,0.0
+Cresci Stock 2018,test,1125,1,0.0
+Cresci Stock 2018,test,1126,1,0.0
+Cresci Stock 2018,test,1127,0,0.0
+Cresci Stock 2018,test,1128,0,0.0
+Cresci Stock 2018,test,1129,1,0.0
+Cresci Stock 2018,test,1130,1,0.0
+Cresci Stock 2018,test,1131,0,0.0
+Cresci Stock 2018,test,1132,1,0.0
+Cresci Stock 2018,test,1133,1,0.0
+Cresci Stock 2018,test,1134,0,0.0
+Cresci Stock 2018,test,1135,0,0.0
+Cresci Stock 2018,test,1136,1,0.0
+Cresci Stock 2018,test,1137,0,0.0
+Cresci Stock 2018,test,1138,1,0.0
+Cresci Stock 2018,test,1139,1,0.0
+Cresci Stock 2018,test,1140,1,0.0
+Cresci Stock 2018,test,1141,0,0.0
+Cresci Stock 2018,test,1142,1,0.0
+Cresci Stock 2018,test,1143,0,0.0
+Cresci Stock 2018,test,1144,0,0.0
+Cresci Stock 2018,test,1145,0,0.0
+Cresci Stock 2018,test,1146,0,0.0
+Cresci Stock 2018,test,1147,1,0.0
+Cresci Stock 2018,test,1148,1,0.0
+Cresci Stock 2018,test,1149,1,0.0
+Cresci Stock 2018,test,1150,1,0.0
+Cresci Stock 2018,test,1151,1,0.0
+Cresci Stock 2018,test,1152,1,0.0
+Cresci Stock 2018,test,1153,1,0.0
+Cresci Stock 2018,test,1154,1,0.0
+Cresci Stock 2018,test,1155,0,0.0
+Cresci Stock 2018,test,1156,1,0.0
+Cresci Stock 2018,test,1157,1,0.0
+Cresci Stock 2018,test,1158,0,0.0
+Cresci Stock 2018,test,1159,0,0.0
+Cresci Stock 2018,test,1160,0,0.0
+Cresci Stock 2018,test,1161,1,0.0
+Cresci Stock 2018,test,1162,0,0.0
+Cresci Stock 2018,test,1163,1,0.0
+Cresci Stock 2018,test,1164,0,0.0
+Cresci Stock 2018,test,1165,0,0.0
+Cresci Stock 2018,test,1166,1,0.0
+Cresci Stock 2018,test,1167,1,0.0
+Cresci Stock 2018,test,1168,1,0.0
+Cresci Stock 2018,test,1169,1,0.0
+Cresci Stock 2018,test,1170,0,0.0
+Cresci Stock 2018,test,1171,0,0.0
+Cresci Stock 2018,test,1172,0,0.0
+Cresci Stock 2018,test,1173,1,0.0
+Cresci Stock 2018,test,1174,0,0.0
+Cresci Stock 2018,test,1175,1,0.0
+Cresci Stock 2018,test,1176,0,0.0
+Cresci Stock 2018,test,1177,0,0.0
+Cresci Stock 2018,test,1178,0,0.0
+Cresci Stock 2018,test,1179,1,0.0
+Cresci Stock 2018,test,1180,0,0.0
+Cresci Stock 2018,test,1181,0,0.0
+Cresci Stock 2018,test,1182,0,0.0
+Cresci Stock 2018,test,1183,0,0.0
+Cresci Stock 2018,test,1184,0,0.0
+Cresci Stock 2018,test,1185,0,0.0
+Cresci Stock 2018,test,1186,0,0.0
+Cresci Stock 2018,test,1187,1,0.0
+Cresci Stock 2018,test,1188,0,0.0
+Cresci Stock 2018,test,1189,1,0.0
+Cresci Stock 2018,test,1190,0,0.0
+Cresci Stock 2018,test,1191,1,0.0
+Cresci Stock 2018,test,1192,1,0.0
+Cresci Stock 2018,test,1193,0,0.0
+Cresci Stock 2018,test,1194,0,0.0
+Cresci Stock 2018,test,1195,0,0.0
+Cresci Stock 2018,test,1196,0,5e-06
+Cresci Stock 2018,test,1197,0,0.0
+Cresci Stock 2018,test,1198,1,0.0
+Cresci Stock 2018,test,1199,0,0.0
+Cresci Stock 2018,test,1200,1,0.0
+Cresci Stock 2018,test,1201,1,0.0
+Cresci Stock 2018,test,1202,0,0.0
+Cresci Stock 2018,test,1203,1,0.0
+Cresci Stock 2018,test,1204,0,0.0
+Cresci Stock 2018,test,1205,1,0.0
+Cresci Stock 2018,test,1206,0,0.0
+Cresci Stock 2018,test,1207,1,0.0
+Cresci Stock 2018,test,1208,0,0.0
+Cresci Stock 2018,test,1209,0,0.0
+Cresci Stock 2018,test,1210,1,0.0
+Cresci Stock 2018,test,1211,1,0.0
+Cresci Stock 2018,test,1212,0,0.0
+Cresci Stock 2018,test,1213,1,0.0
+Cresci Stock 2018,test,1214,0,0.0
+Cresci Stock 2018,test,1215,0,0.0
+Cresci Stock 2018,test,1216,1,0.0
+Cresci Stock 2018,test,1217,0,0.0
+Cresci Stock 2018,test,1218,0,0.0
+Cresci Stock 2018,test,1219,1,0.0
+Cresci Stock 2018,test,1220,1,0.0
+Cresci Stock 2018,test,1221,1,0.0
+Cresci Stock 2018,test,1222,0,0.0
+Cresci Stock 2018,test,1223,1,0.0
+Cresci Stock 2018,test,1224,1,0.0
+Cresci Stock 2018,test,1225,0,0.0
+Cresci Stock 2018,test,1226,0,0.0
+Cresci Stock 2018,test,1227,1,0.0
+Cresci Stock 2018,test,1228,1,0.0
+Cresci Stock 2018,test,1229,0,0.0
+Cresci Stock 2018,test,1230,0,0.0
+Cresci Stock 2018,test,1231,1,0.0
+Cresci Stock 2018,test,1232,1,0.0
+Cresci Stock 2018,test,1233,0,0.0
+Cresci Stock 2018,test,1234,1,0.0
+Cresci Stock 2018,test,1235,0,0.0
+Cresci Stock 2018,test,1236,0,0.0
+Cresci Stock 2018,test,1237,1,0.0
+Cresci Stock 2018,test,1238,1,0.0
+Cresci Stock 2018,test,1239,0,0.0
+Cresci Stock 2018,test,1240,1,0.0
+Cresci Stock 2018,test,1241,0,0.0
+Cresci Stock 2018,test,1242,0,0.0
+Cresci Stock 2018,test,1243,1,4.5e-05
+Cresci Stock 2018,test,1244,0,0.0
+Cresci Stock 2018,test,1245,1,0.0
+Cresci Stock 2018,test,1246,1,0.0
+Cresci Stock 2018,test,1247,1,0.0
+Cresci Stock 2018,test,1248,1,0.0
+Cresci Stock 2018,test,1249,1,0.0
+Cresci Stock 2018,test,1250,0,0.0
+Cresci Stock 2018,test,1251,0,0.0
+Cresci Stock 2018,test,1252,1,0.0
+Cresci Stock 2018,test,1253,1,0.0
+Cresci Stock 2018,test,1254,1,0.0
+Cresci Stock 2018,test,1255,1,0.0
+Cresci Stock 2018,test,1256,1,0.0
+Cresci Stock 2018,test,1257,0,0.0
+Cresci Stock 2018,test,1258,1,0.0
+Cresci Stock 2018,test,1259,0,0.0
+Cresci Stock 2018,test,1260,0,0.0
+Cresci Stock 2018,test,1261,0,0.0
+Cresci Stock 2018,test,1262,0,0.0
+Cresci Stock 2018,test,1263,1,0.0
+Cresci Stock 2018,test,1264,1,0.0
+Cresci Stock 2018,test,1265,1,0.0
+Cresci Stock 2018,test,1266,1,0.0
+Cresci Stock 2018,test,1267,1,0.0
+Cresci Stock 2018,test,1268,1,0.0
+Cresci Stock 2018,test,1269,1,0.0
+Cresci Stock 2018,test,1270,1,0.0
+Cresci Stock 2018,test,1271,1,0.0
+Cresci Stock 2018,test,1272,1,0.0
+Cresci Stock 2018,test,1273,0,0.0
+Cresci Stock 2018,test,1274,0,0.0
+Cresci Stock 2018,test,1275,0,0.0
+Cresci Stock 2018,test,1276,1,0.0
+Cresci Stock 2018,test,1277,0,0.0
+Cresci Stock 2018,test,1278,1,0.0
+Cresci Stock 2018,test,1279,1,0.0
+Cresci Stock 2018,test,1280,1,0.0
+Cresci Stock 2018,test,1281,1,0.0
+Cresci Stock 2018,test,1282,0,0.0
+Cresci Stock 2018,test,1283,0,0.0
+Cresci Stock 2018,test,1284,0,0.0
+Cresci Stock 2018,test,1285,0,0.0
+Cresci Stock 2018,test,1286,0,0.0
+Cresci Stock 2018,test,1287,1,0.0
+Cresci Stock 2018,test,1288,0,0.0
+Cresci Stock 2018,test,1289,0,0.0
+Cresci Stock 2018,test,1290,0,0.0
+Cresci Stock 2018,test,1291,0,0.0
+Cresci Stock 2018,test,1292,1,0.0
+Cresci Stock 2018,test,1293,0,0.0
+Cresci Stock 2018,test,1294,0,0.0
+Cresci Stock 2018,test,1295,1,0.0
+Cresci Stock 2018,test,1296,1,0.0
+Cresci Stock 2018,test,1297,0,0.0
+Cresci Stock 2018,test,1298,0,0.0
+Cresci Stock 2018,test,1299,0,0.0
+Cresci Stock 2018,test,1300,0,0.0
+Cresci Stock 2018,test,1301,1,0.0
+Cresci Stock 2018,test,1302,1,0.0
+Cresci Stock 2018,test,1303,1,7.7e-05
+Cresci Stock 2018,test,1304,1,0.0
+Cresci Stock 2018,test,1305,0,0.0
+Cresci Stock 2018,test,1306,1,0.0
+Cresci Stock 2018,test,1307,1,0.0
+Cresci Stock 2018,test,1308,1,0.0
+Cresci Stock 2018,test,1309,0,0.0
+Cresci Stock 2018,test,1310,1,0.0
+Cresci Stock 2018,test,1311,0,0.0
+Cresci Stock 2018,test,1312,1,0.0
+Cresci Stock 2018,test,1313,1,0.0
+Cresci Stock 2018,test,1314,1,0.0
+Cresci Stock 2018,test,1315,1,0.0
+Cresci Stock 2018,test,1316,1,0.0
+Cresci Stock 2018,test,1317,0,0.0
+Cresci Stock 2018,test,1318,1,0.0
+Cresci Stock 2018,test,1319,0,0.0
+Cresci Stock 2018,test,1320,1,0.0
+Cresci Stock 2018,test,1321,0,0.0
+Cresci Stock 2018,test,1322,1,0.0
+Cresci Stock 2018,test,1323,0,0.0
+Cresci Stock 2018,test,1324,1,0.0
+Cresci Stock 2018,test,1325,0,0.0
+Cresci Stock 2018,test,1326,0,0.0
+Cresci Stock 2018,test,1327,1,0.0
+Cresci Stock 2018,val_sample,0,0,0.0
+Cresci Stock 2018,val_sample,1,0,0.0
+Cresci Stock 2018,val_sample,2,1,0.0
+Cresci Stock 2018,val_sample,3,0,0.0
+Cresci Stock 2018,val_sample,4,1,0.0
+Cresci Stock 2018,val_sample,5,1,0.0
+Cresci Stock 2018,val_sample,6,0,0.0
+Cresci Stock 2018,val_sample,7,0,0.0
+Cresci Stock 2018,val_sample,8,1,0.0
+Cresci Stock 2018,val_sample,9,1,0.0
+Cresci Stock 2018,val_sample,10,0,0.0
+Cresci Stock 2018,val_sample,11,1,0.0
+Cresci Stock 2018,val_sample,12,1,0.0
+Cresci Stock 2018,val_sample,13,1,0.0
+Cresci Stock 2018,val_sample,14,1,0.0
+Cresci Stock 2018,val_sample,15,0,0.0
+Cresci Stock 2018,val_sample,16,0,0.0
+Cresci Stock 2018,val_sample,17,1,0.0
+Cresci Stock 2018,val_sample,18,0,0.0
+Cresci Stock 2018,val_sample,19,1,0.0
+Cresci Stock 2018,val_sample,20,0,0.0
+Cresci Stock 2018,val_sample,21,0,0.0
+Cresci Stock 2018,val_sample,22,1,0.0
+Cresci Stock 2018,val_sample,23,0,0.0
+Cresci Stock 2018,val_sample,24,0,0.0
+Cresci Stock 2018,val_sample,25,1,0.0
+Cresci Stock 2018,val_sample,26,1,0.0
+Cresci Stock 2018,val_sample,27,1,0.0
+Cresci Stock 2018,val_sample,28,1,0.0
+Cresci Stock 2018,val_sample,29,0,0.0
+Cresci Stock 2018,val_sample,30,0,0.0
+Cresci Stock 2018,val_sample,31,0,0.0
+Cresci Stock 2018,val_sample,32,0,0.0
+Cresci Stock 2018,val_sample,33,0,0.0
+Cresci Stock 2018,val_sample,34,0,0.0
+Cresci Stock 2018,val_sample,35,0,0.0
+Cresci Stock 2018,val_sample,36,1,0.0
+Cresci Stock 2018,val_sample,37,0,0.0
+Cresci Stock 2018,val_sample,38,1,0.0
+Cresci Stock 2018,val_sample,39,0,0.0
+Cresci Stock 2018,val_sample,40,1,0.0
+Cresci Stock 2018,val_sample,41,0,0.0
+Cresci Stock 2018,val_sample,42,1,0.0
+Cresci Stock 2018,val_sample,43,1,0.0
+Cresci Stock 2018,val_sample,44,1,0.0
+Cresci Stock 2018,val_sample,45,1,0.0
+Cresci Stock 2018,val_sample,46,1,0.0
+Cresci Stock 2018,val_sample,47,0,0.0
+Cresci Stock 2018,val_sample,48,0,0.0
+Cresci Stock 2018,val_sample,49,1,0.0
+Cresci Stock 2018,val_sample,50,1,0.0
+Cresci Stock 2018,val_sample,51,0,0.0
+Cresci Stock 2018,val_sample,52,1,0.0
+Cresci Stock 2018,val_sample,53,1,0.0
+Cresci Stock 2018,val_sample,54,0,0.0
+Cresci Stock 2018,val_sample,55,1,0.0
+Cresci Stock 2018,val_sample,56,0,0.0
+Cresci Stock 2018,val_sample,57,0,0.0
+Cresci Stock 2018,val_sample,58,1,0.0
+Cresci Stock 2018,val_sample,59,1,0.0
+Cresci Stock 2018,val_sample,60,0,0.0
+Cresci Stock 2018,val_sample,61,0,1e-06
+Cresci Stock 2018,val_sample,62,1,0.0
+Cresci Stock 2018,val_sample,63,1,0.0
+Cresci Stock 2018,val_sample,64,1,0.0
+Cresci Stock 2018,val_sample,65,0,0.0
+Cresci Stock 2018,val_sample,66,0,0.0
+Cresci Stock 2018,val_sample,67,1,0.0
+Cresci Stock 2018,val_sample,68,0,0.0
+Cresci Stock 2018,val_sample,69,0,0.0
+Cresci Stock 2018,val_sample,70,0,0.0
+Cresci Stock 2018,val_sample,71,0,0.000197
+Cresci Stock 2018,val_sample,72,0,0.0
+Cresci Stock 2018,val_sample,73,1,0.0
+Cresci Stock 2018,val_sample,74,1,0.0
+Cresci Stock 2018,val_sample,75,0,8e-06
+Cresci Stock 2018,val_sample,76,1,0.0
+Cresci Stock 2018,val_sample,77,0,0.0
+Cresci Stock 2018,val_sample,78,1,0.0
+Cresci Stock 2018,val_sample,79,1,0.0
+Cresci Stock 2018,val_sample,80,1,0.0
+Cresci Stock 2018,val_sample,81,1,0.0
+Cresci Stock 2018,val_sample,82,1,0.0
+Cresci Stock 2018,val_sample,83,0,0.0
+Cresci Stock 2018,val_sample,84,0,0.0
+Cresci Stock 2018,val_sample,85,1,0.0
+Cresci Stock 2018,val_sample,86,1,0.0
+Cresci Stock 2018,val_sample,87,0,0.0
+Cresci Stock 2018,val_sample,88,0,0.0
+Cresci Stock 2018,val_sample,89,0,0.0
+Cresci Stock 2018,val_sample,90,1,0.0
+Cresci Stock 2018,val_sample,91,0,0.0
+Cresci Stock 2018,val_sample,92,1,0.0
+Cresci Stock 2018,val_sample,93,1,0.0
+Cresci Stock 2018,val_sample,94,1,0.0
+Cresci Stock 2018,val_sample,95,0,0.0
+Cresci Stock 2018,val_sample,96,0,0.0
+Cresci Stock 2018,val_sample,97,1,0.0
+Cresci Stock 2018,val_sample,98,1,0.0
+Cresci Stock 2018,val_sample,99,1,0.0
+Cresci Stock 2018,val_sample,100,1,0.0
+Cresci Stock 2018,val_sample,101,0,0.0
+Cresci Stock 2018,val_sample,102,1,0.0
+Cresci Stock 2018,val_sample,103,1,0.0
+Cresci Stock 2018,val_sample,104,0,0.0
+Cresci Stock 2018,val_sample,105,0,0.0
+Cresci Stock 2018,val_sample,106,1,0.0
+Cresci Stock 2018,val_sample,107,0,0.0
+Cresci Stock 2018,val_sample,108,0,0.0
+Cresci Stock 2018,val_sample,109,0,0.0
+Cresci Stock 2018,val_sample,110,0,0.0
+Cresci Stock 2018,val_sample,111,1,0.0
+Cresci Stock 2018,val_sample,112,0,0.0
+Cresci Stock 2018,val_sample,113,0,0.0
+Cresci Stock 2018,val_sample,114,0,0.0
+Cresci Stock 2018,val_sample,115,1,0.0
+Cresci Stock 2018,val_sample,116,0,0.0
+Cresci Stock 2018,val_sample,117,0,0.0
+Cresci Stock 2018,val_sample,118,0,0.0
+Cresci Stock 2018,val_sample,119,0,0.0
+Cresci Stock 2018,val_sample,120,0,0.0
+Cresci Stock 2018,val_sample,121,1,0.0
+Cresci Stock 2018,val_sample,122,1,0.0
+Cresci Stock 2018,val_sample,123,0,0.0
+Cresci Stock 2018,val_sample,124,0,0.0
+Cresci Stock 2018,val_sample,125,1,0.0
+Cresci Stock 2018,val_sample,126,0,0.0
+Cresci Stock 2018,val_sample,127,0,0.0
+Cresci Stock 2018,val_sample,128,1,0.0
+Cresci Stock 2018,val_sample,129,1,0.0
+Cresci Stock 2018,val_sample,130,1,0.0
+Cresci Stock 2018,val_sample,131,1,0.0
+Cresci Stock 2018,val_sample,132,0,0.0
+Cresci Stock 2018,val_sample,133,1,0.0
+Cresci Stock 2018,val_sample,134,1,0.0
+Cresci Stock 2018,val_sample,135,1,0.0
+Cresci Stock 2018,val_sample,136,0,0.0
+Cresci Stock 2018,val_sample,137,1,0.0
+Cresci Stock 2018,val_sample,138,0,0.0
+Cresci Stock 2018,val_sample,139,1,0.0
+Cresci Stock 2018,val_sample,140,0,0.0
+Cresci Stock 2018,val_sample,141,1,0.0
+Cresci Stock 2018,val_sample,142,0,0.0
+Cresci Stock 2018,val_sample,143,0,0.0
+Cresci Stock 2018,val_sample,144,1,0.0
+Cresci Stock 2018,val_sample,145,1,0.056652
+Cresci Stock 2018,val_sample,146,1,0.0
+Cresci Stock 2018,val_sample,147,1,0.0
+Cresci Stock 2018,val_sample,148,0,0.0
+Cresci Stock 2018,val_sample,149,0,0.0
+Cresci Stock 2018,val_sample,150,0,0.0
+Cresci Stock 2018,val_sample,151,1,0.0
+Cresci Stock 2018,val_sample,152,0,0.0
+Cresci Stock 2018,val_sample,153,1,0.0
+Cresci Stock 2018,val_sample,154,0,0.0
+Cresci Stock 2018,val_sample,155,0,0.0
+Cresci Stock 2018,val_sample,156,1,0.0
+Cresci Stock 2018,val_sample,157,0,0.0
+Cresci Stock 2018,val_sample,158,1,0.0
+Cresci Stock 2018,val_sample,159,0,0.0
+Cresci Stock 2018,val_sample,160,1,0.0
+Cresci Stock 2018,val_sample,161,1,0.0
+Cresci Stock 2018,val_sample,162,1,0.0
+Cresci Stock 2018,val_sample,163,0,0.0
+Cresci Stock 2018,val_sample,164,1,0.0
+Cresci Stock 2018,val_sample,165,1,0.0
+Cresci Stock 2018,val_sample,166,0,0.0
+Cresci Stock 2018,val_sample,167,1,0.0
+Cresci Stock 2018,val_sample,168,0,0.0
+Cresci Stock 2018,val_sample,169,1,0.0
+Cresci Stock 2018,val_sample,170,1,0.0
+Cresci Stock 2018,val_sample,171,0,0.0
+Cresci Stock 2018,val_sample,172,0,0.0
+Cresci Stock 2018,val_sample,173,1,0.0
+Cresci Stock 2018,val_sample,174,0,0.0
+Cresci Stock 2018,val_sample,175,0,0.0
+Cresci Stock 2018,val_sample,176,1,0.0
+Cresci Stock 2018,val_sample,177,0,0.0
+Cresci Stock 2018,val_sample,178,1,0.0
+Cresci Stock 2018,val_sample,179,0,0.0
+Cresci Stock 2018,val_sample,180,1,0.0
+Cresci Stock 2018,val_sample,181,1,2e-06
+Cresci Stock 2018,val_sample,182,0,0.0
+Cresci Stock 2018,val_sample,183,1,0.0
+Cresci Stock 2018,val_sample,184,0,0.0
+Cresci Stock 2018,val_sample,185,1,0.0
+Cresci Stock 2018,val_sample,186,1,0.0
+Cresci Stock 2018,val_sample,187,0,0.0
+Cresci Stock 2018,val_sample,188,1,0.0
+Cresci Stock 2018,val_sample,189,1,0.0
+Cresci Stock 2018,val_sample,190,1,0.0
+Cresci Stock 2018,val_sample,191,0,0.0
+Cresci Stock 2018,val_sample,192,0,0.0
+Cresci Stock 2018,val_sample,193,1,0.0
+Cresci Stock 2018,val_sample,194,0,0.0
+Cresci Stock 2018,val_sample,195,1,0.0
+Cresci Stock 2018,val_sample,196,0,0.0
+Cresci Stock 2018,val_sample,197,0,0.0
+Cresci Stock 2018,val_sample,198,1,0.0
+Cresci Stock 2018,val_sample,199,1,0.0
+Cresci Stock 2018,val_sample,200,1,0.0
+Cresci Stock 2018,val_sample,201,0,0.0
+Cresci Stock 2018,val_sample,202,1,0.0
+Cresci Stock 2018,val_sample,203,1,0.0
+Cresci Stock 2018,val_sample,204,0,0.0
+Cresci Stock 2018,val_sample,205,1,0.0
+Cresci Stock 2018,val_sample,206,0,0.0
+Cresci Stock 2018,val_sample,207,0,0.0
+Cresci Stock 2018,val_sample,208,0,0.0
+Cresci Stock 2018,val_sample,209,1,0.0
+Cresci Stock 2018,val_sample,210,1,0.0
+Cresci Stock 2018,val_sample,211,0,0.0
+Cresci Stock 2018,val_sample,212,1,0.0
+Cresci Stock 2018,val_sample,213,0,0.0
+Cresci Stock 2018,val_sample,214,0,0.0
+Cresci Stock 2018,val_sample,215,1,0.0
+Cresci Stock 2018,val_sample,216,0,0.0
+Cresci Stock 2018,val_sample,217,0,0.0
+Cresci Stock 2018,val_sample,218,1,0.0
+Cresci Stock 2018,val_sample,219,1,0.0
+Cresci Stock 2018,val_sample,220,1,0.0
+Cresci Stock 2018,val_sample,221,0,0.0
+Cresci Stock 2018,val_sample,222,1,0.0
+Cresci Stock 2018,val_sample,223,0,0.0
+Cresci Stock 2018,val_sample,224,0,0.0
+Cresci Stock 2018,val_sample,225,1,0.0
+Cresci Stock 2018,val_sample,226,1,0.0
+Cresci Stock 2018,val_sample,227,0,0.0
+Cresci Stock 2018,val_sample,228,0,0.0
+Cresci Stock 2018,val_sample,229,0,0.0
+Cresci Stock 2018,val_sample,230,0,0.0
+Cresci Stock 2018,val_sample,231,0,0.0
+Cresci Stock 2018,val_sample,232,0,0.0
+Cresci Stock 2018,val_sample,233,0,0.0
+Cresci Stock 2018,val_sample,234,0,0.0
+Cresci Stock 2018,val_sample,235,1,0.0
+Cresci Stock 2018,val_sample,236,1,0.0
+Cresci Stock 2018,val_sample,237,0,0.0
+Cresci Stock 2018,val_sample,238,1,0.0
+Cresci Stock 2018,val_sample,239,1,0.0
+Cresci Stock 2018,val_sample,240,0,0.0
+Cresci Stock 2018,val_sample,241,1,0.0
+Cresci Stock 2018,val_sample,242,1,0.0
+Cresci Stock 2018,val_sample,243,1,0.0
+Cresci Stock 2018,val_sample,244,0,0.0
+Cresci Stock 2018,val_sample,245,1,0.0
+Cresci Stock 2018,val_sample,246,1,0.0
+Cresci Stock 2018,val_sample,247,0,0.0
+Cresci Stock 2018,val_sample,248,1,0.0
+Cresci Stock 2018,val_sample,249,0,0.0
+Cresci Stock 2018,val_sample,250,1,0.0
+Cresci Stock 2018,val_sample,251,0,0.0
+Cresci Stock 2018,val_sample,252,1,0.0
+Cresci Stock 2018,val_sample,253,1,0.0
+Cresci Stock 2018,val_sample,254,0,0.0
+Cresci Stock 2018,val_sample,255,1,6e-06
+Cresci Stock 2018,val_sample,256,1,0.0
+Cresci Stock 2018,val_sample,257,1,0.0
+Cresci Stock 2018,val_sample,258,1,0.0
+Cresci Stock 2018,val_sample,259,1,0.0
+Cresci Stock 2018,val_sample,260,1,0.0
+Cresci Stock 2018,val_sample,261,0,0.0
+Cresci Stock 2018,val_sample,262,1,0.0
+Cresci Stock 2018,val_sample,263,1,0.0
+Cresci Stock 2018,val_sample,264,0,0.0
+Cresci Stock 2018,val_sample,265,0,0.0
+Cresci Stock 2018,val_sample,266,0,0.0
+Cresci Stock 2018,val_sample,267,0,0.0
+Cresci Stock 2018,val_sample,268,1,0.0
+Cresci Stock 2018,val_sample,269,1,0.0
+Cresci Stock 2018,val_sample,270,1,0.0
+Cresci Stock 2018,val_sample,271,1,0.0
+Cresci Stock 2018,val_sample,272,0,0.0
+Cresci Stock 2018,val_sample,273,1,0.0
+Cresci Stock 2018,val_sample,274,0,0.0
+Cresci Stock 2018,val_sample,275,0,0.0
+Cresci Stock 2018,val_sample,276,0,0.0
+Cresci Stock 2018,val_sample,277,1,0.0
+Cresci Stock 2018,val_sample,278,1,0.0
+Cresci Stock 2018,val_sample,279,1,0.0
+Cresci Stock 2018,val_sample,280,0,0.0
+Cresci Stock 2018,val_sample,281,1,0.0
+Cresci Stock 2018,val_sample,282,1,0.0
+Cresci Stock 2018,val_sample,283,0,0.0
+Cresci Stock 2018,val_sample,284,0,1e-05
+Cresci Stock 2018,val_sample,285,1,0.0
+Cresci Stock 2018,val_sample,286,0,0.0
+Cresci Stock 2018,val_sample,287,1,0.0
+Cresci Stock 2018,val_sample,288,1,0.0
+Cresci Stock 2018,val_sample,289,0,0.0
+Cresci Stock 2018,val_sample,290,0,0.0
+Cresci Stock 2018,val_sample,291,1,0.0
+Cresci Stock 2018,val_sample,292,1,0.0
+Cresci Stock 2018,val_sample,293,0,0.0
+Cresci Stock 2018,val_sample,294,0,0.0
+Cresci Stock 2018,val_sample,295,1,0.0
+Cresci Stock 2018,val_sample,296,1,0.0
+Cresci Stock 2018,val_sample,297,0,0.0
+Cresci Stock 2018,val_sample,298,1,0.0
+Cresci Stock 2018,val_sample,299,0,0.0
+Cresci Stock 2018,val_sample,300,1,0.0
+Cresci Stock 2018,val_sample,301,1,0.0
+Cresci Stock 2018,val_sample,302,0,0.0
+Cresci Stock 2018,val_sample,303,1,0.0
+Cresci Stock 2018,val_sample,304,0,0.0
+Cresci Stock 2018,val_sample,305,0,0.0
+Cresci Stock 2018,val_sample,306,0,0.0
+Cresci Stock 2018,val_sample,307,1,0.0
+Cresci Stock 2018,val_sample,308,0,0.0
+Cresci Stock 2018,val_sample,309,1,0.0
+Cresci Stock 2018,val_sample,310,1,0.0
+Cresci Stock 2018,val_sample,311,1,0.0
+Cresci Stock 2018,val_sample,312,1,0.0
+Cresci Stock 2018,val_sample,313,1,0.0
+Cresci Stock 2018,val_sample,314,1,0.0
+Cresci Stock 2018,val_sample,315,0,0.000911
+Cresci Stock 2018,val_sample,316,1,0.0
+Cresci Stock 2018,val_sample,317,1,0.0
+Cresci Stock 2018,val_sample,318,0,0.0
+Cresci Stock 2018,val_sample,319,1,0.0
+Cresci Stock 2018,val_sample,320,1,0.0
+Cresci Stock 2018,val_sample,321,0,0.0
+Cresci Stock 2018,val_sample,322,0,0.0
+Cresci Stock 2018,val_sample,323,0,0.008062
+Cresci Stock 2018,val_sample,324,1,0.0
+Cresci Stock 2018,val_sample,325,0,0.0
+Cresci Stock 2018,val_sample,326,0,0.0
+Cresci Stock 2018,val_sample,327,0,0.0
+Cresci Stock 2018,val_sample,328,1,0.0
+Cresci Stock 2018,val_sample,329,1,0.0
+Cresci Stock 2018,val_sample,330,0,0.0
+Cresci Stock 2018,val_sample,331,1,0.0
+Cresci Stock 2018,val_sample,332,0,0.0
+Cresci Stock 2018,val_sample,333,1,0.0
+Cresci Stock 2018,val_sample,334,0,0.0
+Cresci Stock 2018,val_sample,335,0,0.0
+Cresci Stock 2018,val_sample,336,1,0.0
+Cresci Stock 2018,val_sample,337,1,0.0
+Cresci Stock 2018,val_sample,338,1,0.0
+Cresci Stock 2018,val_sample,339,1,0.0
+Cresci Stock 2018,val_sample,340,0,0.0
+Cresci Stock 2018,val_sample,341,1,0.0
+Cresci Stock 2018,val_sample,342,1,0.0
+Cresci Stock 2018,val_sample,343,0,0.0
+Cresci Stock 2018,val_sample,344,1,0.0
+Cresci Stock 2018,val_sample,345,1,0.0
+Cresci Stock 2018,val_sample,346,1,0.0
+Cresci Stock 2018,val_sample,347,1,0.0
+Cresci Stock 2018,val_sample,348,1,0.0
+Cresci Stock 2018,val_sample,349,0,0.0
+Cresci Stock 2018,val_sample,350,1,0.0
+Cresci Stock 2018,val_sample,351,1,0.0
+Cresci Stock 2018,val_sample,352,1,0.0
+Cresci Stock 2018,val_sample,353,0,0.0
+Cresci Stock 2018,val_sample,354,1,0.0
+Cresci Stock 2018,val_sample,355,1,0.0
+Cresci Stock 2018,val_sample,356,1,0.0
+Cresci Stock 2018,val_sample,357,0,0.0
+Cresci Stock 2018,val_sample,358,1,0.0
+Cresci Stock 2018,val_sample,359,0,0.0
+Cresci Stock 2018,val_sample,360,0,0.0
+Cresci Stock 2018,val_sample,361,1,0.0
+Cresci Stock 2018,val_sample,362,1,0.0
+Cresci Stock 2018,val_sample,363,0,0.0
+Cresci Stock 2018,val_sample,364,1,0.0
+Cresci Stock 2018,val_sample,365,0,0.0
+Cresci Stock 2018,val_sample,366,1,0.0
+Cresci Stock 2018,val_sample,367,1,0.0
+Cresci Stock 2018,val_sample,368,0,0.0
+Cresci Stock 2018,val_sample,369,0,0.0
+Cresci Stock 2018,val_sample,370,1,0.0
+Cresci Stock 2018,val_sample,371,1,0.0
+Cresci Stock 2018,val_sample,372,1,0.0
+Cresci Stock 2018,val_sample,373,1,0.0
+Cresci Stock 2018,val_sample,374,1,0.0
+Cresci Stock 2018,val_sample,375,0,0.0
+Cresci Stock 2018,val_sample,376,1,0.0
+Cresci Stock 2018,val_sample,377,1,0.0
+Cresci Stock 2018,val_sample,378,0,0.0
+Cresci Stock 2018,val_sample,379,1,0.0
+Cresci Stock 2018,val_sample,380,1,0.0
+Cresci Stock 2018,val_sample,381,1,0.0
+Cresci Stock 2018,val_sample,382,0,0.0
+Cresci Stock 2018,val_sample,383,0,0.0
+Cresci Stock 2018,val_sample,384,0,0.0
+Cresci Stock 2018,val_sample,385,1,0.0
+Cresci Stock 2018,val_sample,386,1,0.0
+Cresci Stock 2018,val_sample,387,1,0.0
+Cresci Stock 2018,val_sample,388,1,0.0
+Cresci Stock 2018,val_sample,389,1,0.0
+Cresci Stock 2018,val_sample,390,1,0.0
+Cresci Stock 2018,val_sample,391,0,0.0
+Cresci Stock 2018,val_sample,392,1,0.0
+Cresci Stock 2018,val_sample,393,0,0.0
+Cresci Stock 2018,val_sample,394,0,0.0
+Cresci Stock 2018,val_sample,395,1,0.0
+Cresci Stock 2018,val_sample,396,0,0.0
+Cresci Stock 2018,val_sample,397,0,0.0
+Cresci Stock 2018,val_sample,398,0,0.0
+Cresci Stock 2018,val_sample,399,1,0.0
+Cresci Stock 2018,val_sample,400,0,0.0
+Cresci Stock 2018,val_sample,401,1,0.0
+Cresci Stock 2018,val_sample,402,0,0.0
+Cresci Stock 2018,val_sample,403,0,0.0
+Cresci Stock 2018,val_sample,404,1,0.0
+Cresci Stock 2018,val_sample,405,1,0.0
+Cresci Stock 2018,val_sample,406,1,0.0
+Cresci Stock 2018,val_sample,407,1,0.0
+Cresci Stock 2018,val_sample,408,1,0.0
+Cresci Stock 2018,val_sample,409,1,0.0
+Cresci Stock 2018,val_sample,410,1,0.0
+Cresci Stock 2018,val_sample,411,1,0.0
+Cresci Stock 2018,val_sample,412,0,0.0
+Cresci Stock 2018,val_sample,413,0,0.0
+Cresci Stock 2018,val_sample,414,0,0.0
+Cresci Stock 2018,val_sample,415,1,0.0
+Cresci Stock 2018,val_sample,416,1,0.0
+Cresci Stock 2018,val_sample,417,1,0.0
+Cresci Stock 2018,val_sample,418,0,0.0
+Cresci Stock 2018,val_sample,419,0,0.0
+Cresci Stock 2018,val_sample,420,0,0.0
+Cresci Stock 2018,val_sample,421,1,0.0
+Cresci Stock 2018,val_sample,422,1,0.0
+Cresci Stock 2018,val_sample,423,1,0.0
+Cresci Stock 2018,val_sample,424,0,0.0
+Cresci Stock 2018,val_sample,425,0,0.0
+Cresci Stock 2018,val_sample,426,1,0.0
+Cresci Stock 2018,val_sample,427,0,0.0
+Cresci Stock 2018,val_sample,428,0,0.0
+Cresci Stock 2018,val_sample,429,0,0.0
+Cresci Stock 2018,val_sample,430,0,0.0
+Cresci Stock 2018,val_sample,431,0,0.0
+Cresci Stock 2018,val_sample,432,1,0.0
+Cresci Stock 2018,val_sample,433,1,0.0
+Cresci Stock 2018,val_sample,434,1,0.0
+Cresci Stock 2018,val_sample,435,1,0.0
+Cresci Stock 2018,val_sample,436,1,0.0
+Cresci Stock 2018,val_sample,437,1,0.0
+Cresci Stock 2018,val_sample,438,0,0.0
+Cresci Stock 2018,val_sample,439,1,0.0
+Cresci Stock 2018,val_sample,440,0,0.0
+Cresci Stock 2018,val_sample,441,1,0.0
+Cresci Stock 2018,val_sample,442,1,0.0
+Cresci Stock 2018,val_sample,443,1,0.0
+Cresci Stock 2018,val_sample,444,0,0.0
+Cresci Stock 2018,val_sample,445,1,0.0
+Cresci Stock 2018,val_sample,446,1,0.0
+Cresci Stock 2018,val_sample,447,0,0.0
+Cresci Stock 2018,val_sample,448,0,0.0
+Cresci Stock 2018,val_sample,449,1,0.0
+Cresci Stock 2018,val_sample,450,1,0.0
+Cresci Stock 2018,val_sample,451,1,0.0
+Cresci Stock 2018,val_sample,452,1,0.0
+Cresci Stock 2018,val_sample,453,0,0.0
+Cresci Stock 2018,val_sample,454,1,0.0
+Cresci Stock 2018,val_sample,455,1,0.0
+Cresci Stock 2018,val_sample,456,0,0.0
+Cresci Stock 2018,val_sample,457,0,0.0
+Cresci Stock 2018,val_sample,458,0,0.0
+Cresci Stock 2018,val_sample,459,0,0.0
+Cresci Stock 2018,val_sample,460,1,0.0
+Cresci Stock 2018,val_sample,461,0,0.0
+Cresci Stock 2018,val_sample,462,0,0.0
+Cresci Stock 2018,val_sample,463,0,0.0
+Cresci Stock 2018,val_sample,464,1,0.0
+Cresci Stock 2018,val_sample,465,0,0.0
+Cresci Stock 2018,val_sample,466,1,0.0
+Cresci Stock 2018,val_sample,467,0,0.0
+Cresci Stock 2018,val_sample,468,1,0.0
+Cresci Stock 2018,val_sample,469,0,0.0
+Cresci Stock 2018,val_sample,470,1,0.0
+Cresci Stock 2018,val_sample,471,0,0.0
+Cresci Stock 2018,val_sample,472,1,0.0
+Cresci Stock 2018,val_sample,473,0,0.0
+Cresci Stock 2018,val_sample,474,1,0.0
+Cresci Stock 2018,val_sample,475,1,0.0
+Cresci Stock 2018,val_sample,476,0,0.0
+Cresci Stock 2018,val_sample,477,0,0.0
+Cresci Stock 2018,val_sample,478,1,0.0
+Cresci Stock 2018,val_sample,479,0,0.0
+Cresci Stock 2018,val_sample,480,1,0.0
+Cresci Stock 2018,val_sample,481,0,0.0
+Cresci Stock 2018,val_sample,482,0,0.0
+Cresci Stock 2018,val_sample,483,0,0.0
+Cresci Stock 2018,val_sample,484,0,6e-06
+Cresci Stock 2018,val_sample,485,1,0.0
+Cresci Stock 2018,val_sample,486,1,0.0
+Cresci Stock 2018,val_sample,487,0,0.0
+Cresci Stock 2018,val_sample,488,0,0.0
+Cresci Stock 2018,val_sample,489,0,0.0
+Cresci Stock 2018,val_sample,490,0,0.0
+Cresci Stock 2018,val_sample,491,0,0.0
+Cresci Stock 2018,val_sample,492,1,0.0
+Cresci Stock 2018,val_sample,493,0,0.0
+Cresci Stock 2018,val_sample,494,1,0.0
+Cresci Stock 2018,val_sample,495,1,0.0
+Cresci Stock 2018,val_sample,496,1,0.0
+Cresci Stock 2018,val_sample,497,1,0.0
+Cresci Stock 2018,val_sample,498,1,0.0
+Cresci Stock 2018,val_sample,499,0,0.0
+Cresci-2017,test,0,0,0.0
+Cresci-2017,test,1,1,0.0
+Cresci-2017,test,2,0,0.0
+Cresci-2017,test,3,1,0.0
+Cresci-2017,test,4,1,0.0
+Cresci-2017,test,5,1,0.0
+Cresci-2017,test,6,0,0.0
+Cresci-2017,test,7,0,0.0
+Cresci-2017,test,8,1,0.0
+Cresci-2017,test,9,1,0.0
+Cresci-2017,test,10,1,0.0
+Cresci-2017,test,11,1,0.0
+Cresci-2017,test,12,1,0.0
+Cresci-2017,test,13,0,0.0
+Cresci-2017,test,14,0,0.0
+Cresci-2017,test,15,1,0.0
+Cresci-2017,test,16,1,0.0
+Cresci-2017,test,17,1,0.0
+Cresci-2017,test,18,1,0.0
+Cresci-2017,test,19,1,0.0
+Cresci-2017,test,20,0,0.0
+Cresci-2017,test,21,1,0.0
+Cresci-2017,test,22,0,0.0
+Cresci-2017,test,23,0,0.0
+Cresci-2017,test,24,0,0.0
+Cresci-2017,test,25,0,0.0
+Cresci-2017,test,26,1,0.0
+Cresci-2017,test,27,1,0.0
+Cresci-2017,test,28,1,0.0
+Cresci-2017,test,29,1,0.0
+Cresci-2017,test,30,1,0.0
+Cresci-2017,test,31,0,0.0
+Cresci-2017,test,32,1,0.0
+Cresci-2017,test,33,1,0.0
+Cresci-2017,test,34,0,0.0
+Cresci-2017,test,35,1,0.0
+Cresci-2017,test,36,1,0.0
+Cresci-2017,test,37,1,0.0
+Cresci-2017,test,38,1,0.0
+Cresci-2017,test,39,0,0.0
+Cresci-2017,test,40,0,0.0
+Cresci-2017,test,41,1,0.0
+Cresci-2017,test,42,1,0.0
+Cresci-2017,test,43,1,0.0
+Cresci-2017,test,44,1,0.0
+Cresci-2017,test,45,0,0.0
+Cresci-2017,test,46,1,0.0
+Cresci-2017,test,47,1,0.0
+Cresci-2017,test,48,1,0.0
+Cresci-2017,test,49,1,0.0
+Cresci-2017,test,50,1,0.0
+Cresci-2017,test,51,0,0.0
+Cresci-2017,test,52,1,0.003594
+Cresci-2017,test,53,0,0.0
+Cresci-2017,test,54,1,0.0
+Cresci-2017,test,55,1,0.0
+Cresci-2017,test,56,0,0.0
+Cresci-2017,test,57,1,0.0
+Cresci-2017,test,58,1,0.0
+Cresci-2017,test,59,1,0.0
+Cresci-2017,test,60,1,0.0
+Cresci-2017,test,61,0,0.0
+Cresci-2017,test,62,1,0.0
+Cresci-2017,test,63,1,0.0
+Cresci-2017,test,64,1,0.0
+Cresci-2017,test,65,0,0.0
+Cresci-2017,test,66,1,0.0
+Cresci-2017,test,67,0,0.0
+Cresci-2017,test,68,1,0.0
+Cresci-2017,test,69,0,0.0
+Cresci-2017,test,70,0,0.0
+Cresci-2017,test,71,1,0.0
+Cresci-2017,test,72,1,0.0
+Cresci-2017,test,73,0,0.0
+Cresci-2017,test,74,1,7e-06
+Cresci-2017,test,75,1,0.0
+Cresci-2017,test,76,0,0.0
+Cresci-2017,test,77,1,0.0
+Cresci-2017,test,78,1,0.0
+Cresci-2017,test,79,1,0.0
+Cresci-2017,test,80,1,0.0
+Cresci-2017,test,81,1,0.0
+Cresci-2017,test,82,1,0.0
+Cresci-2017,test,83,1,0.0
+Cresci-2017,test,84,0,0.0
+Cresci-2017,test,85,1,0.0
+Cresci-2017,test,86,1,0.0
+Cresci-2017,test,87,1,0.0
+Cresci-2017,test,88,1,0.0
+Cresci-2017,test,89,1,0.0
+Cresci-2017,test,90,1,0.0
+Cresci-2017,test,91,1,0.0
+Cresci-2017,test,92,1,0.0
+Cresci-2017,test,93,1,0.0
+Cresci-2017,test,94,0,0.0
+Cresci-2017,test,95,1,0.0
+Cresci-2017,test,96,1,0.0
+Cresci-2017,test,97,1,0.0
+Cresci-2017,test,98,0,3e-06
+Cresci-2017,test,99,1,0.0
+Cresci-2017,test,100,1,0.0
+Cresci-2017,test,101,1,0.00018
+Cresci-2017,test,102,0,0.0
+Cresci-2017,test,103,1,0.0
+Cresci-2017,test,104,0,0.0
+Cresci-2017,test,105,0,0.0
+Cresci-2017,test,106,1,0.0
+Cresci-2017,test,107,1,0.0
+Cresci-2017,test,108,1,0.0
+Cresci-2017,test,109,1,0.0
+Cresci-2017,test,110,0,0.0
+Cresci-2017,test,111,1,0.0
+Cresci-2017,test,112,1,0.0
+Cresci-2017,test,113,0,0.0
+Cresci-2017,test,114,0,0.0
+Cresci-2017,test,115,0,0.0
+Cresci-2017,test,116,1,0.0
+Cresci-2017,test,117,1,0.0
+Cresci-2017,test,118,1,3.6e-05
+Cresci-2017,test,119,1,0.0
+Cresci-2017,test,120,1,0.0
+Cresci-2017,test,121,1,0.999809
+Cresci-2017,test,122,1,0.999998
+Cresci-2017,test,123,0,0.0
+Cresci-2017,test,124,1,0.0
+Cresci-2017,test,125,1,0.0
+Cresci-2017,test,126,1,0.0
+Cresci-2017,test,127,0,0.0
+Cresci-2017,test,128,0,0.0
+Cresci-2017,test,129,0,0.0
+Cresci-2017,test,130,1,0.0
+Cresci-2017,test,131,1,0.0
+Cresci-2017,test,132,1,0.0
+Cresci-2017,test,133,1,1e-06
+Cresci-2017,test,134,0,0.0
+Cresci-2017,test,135,1,0.0
+Cresci-2017,test,136,1,0.0
+Cresci-2017,test,137,0,0.0
+Cresci-2017,test,138,1,0.0
+Cresci-2017,test,139,0,0.0
+Cresci-2017,test,140,1,0.0
+Cresci-2017,test,141,1,0.0
+Cresci-2017,test,142,1,0.0
+Cresci-2017,test,143,1,0.0
+Cresci-2017,test,144,1,0.0
+Cresci-2017,test,145,1,0.0
+Cresci-2017,test,146,1,0.0
+Cresci-2017,test,147,0,0.0
+Cresci-2017,test,148,0,0.0
+Cresci-2017,test,149,0,0.0
+Cresci-2017,test,150,1,0.0
+Cresci-2017,test,151,0,0.0
+Cresci-2017,test,152,1,0.0
+Cresci-2017,test,153,1,0.0
+Cresci-2017,test,154,1,0.0
+Cresci-2017,test,155,1,0.0
+Cresci-2017,test,156,1,0.0
+Cresci-2017,test,157,1,1e-06
+Cresci-2017,test,158,0,0.0
+Cresci-2017,test,159,1,0.0
+Cresci-2017,test,160,1,0.0
+Cresci-2017,test,161,1,0.0
+Cresci-2017,test,162,1,0.0
+Cresci-2017,test,163,1,0.0
+Cresci-2017,test,164,1,0.0
+Cresci-2017,test,165,1,0.0
+Cresci-2017,test,166,0,0.0
+Cresci-2017,test,167,1,0.0
+Cresci-2017,test,168,1,0.0
+Cresci-2017,test,169,1,0.0
+Cresci-2017,test,170,1,0.0
+Cresci-2017,test,171,1,0.0
+Cresci-2017,test,172,1,0.0
+Cresci-2017,test,173,1,0.0
+Cresci-2017,test,174,1,0.0
+Cresci-2017,test,175,1,0.0
+Cresci-2017,test,176,1,0.0
+Cresci-2017,test,177,1,0.0
+Cresci-2017,test,178,1,0.000231
+Cresci-2017,test,179,1,0.0
+Cresci-2017,test,180,0,0.0
+Cresci-2017,test,181,0,0.0
+Cresci-2017,test,182,1,0.0
+Cresci-2017,test,183,0,0.0
+Cresci-2017,test,184,1,0.0
+Cresci-2017,test,185,1,0.000123
+Cresci-2017,test,186,0,0.0
+Cresci-2017,test,187,1,0.0
+Cresci-2017,test,188,0,0.0
+Cresci-2017,test,189,1,0.0
+Cresci-2017,test,190,1,0.0
+Cresci-2017,test,191,1,0.0
+Cresci-2017,test,192,0,0.0
+Cresci-2017,test,193,1,0.0
+Cresci-2017,test,194,1,0.0
+Cresci-2017,test,195,1,0.0
+Cresci-2017,test,196,1,0.0
+Cresci-2017,test,197,1,0.0
+Cresci-2017,test,198,1,0.0
+Cresci-2017,test,199,1,0.0
+Cresci-2017,test,200,0,0.0
+Cresci-2017,test,201,1,0.0
+Cresci-2017,test,202,1,0.0
+Cresci-2017,test,203,1,0.0
+Cresci-2017,test,204,1,0.014064
+Cresci-2017,test,205,0,0.0
+Cresci-2017,test,206,0,0.0
+Cresci-2017,test,207,0,0.0
+Cresci-2017,test,208,1,0.0
+Cresci-2017,test,209,1,0.0
+Cresci-2017,test,210,1,0.0
+Cresci-2017,test,211,1,0.0
+Cresci-2017,test,212,1,0.0
+Cresci-2017,test,213,1,0.000335
+Cresci-2017,test,214,1,0.0
+Cresci-2017,test,215,1,0.0
+Cresci-2017,test,216,0,0.0
+Cresci-2017,test,217,1,0.0
+Cresci-2017,test,218,1,0.000804
+Cresci-2017,test,219,1,0.0
+Cresci-2017,test,220,1,0.0
+Cresci-2017,test,221,0,0.0
+Cresci-2017,test,222,1,0.106691
+Cresci-2017,test,223,0,0.0
+Cresci-2017,test,224,1,0.0
+Cresci-2017,test,225,1,1e-06
+Cresci-2017,test,226,1,0.0
+Cresci-2017,test,227,1,0.0
+Cresci-2017,test,228,0,0.0
+Cresci-2017,test,229,1,0.0
+Cresci-2017,test,230,1,0.0
+Cresci-2017,test,231,1,0.0
+Cresci-2017,test,232,1,0.0
+Cresci-2017,test,233,1,0.0
+Cresci-2017,test,234,0,0.0
+Cresci-2017,test,235,1,0.0
+Cresci-2017,test,236,1,0.0
+Cresci-2017,test,237,1,0.0
+Cresci-2017,test,238,1,0.020332
+Cresci-2017,test,239,1,0.0
+Cresci-2017,test,240,1,0.0
+Cresci-2017,test,241,1,0.0
+Cresci-2017,test,242,1,0.0
+Cresci-2017,test,243,1,0.0
+Cresci-2017,test,244,0,0.0
+Cresci-2017,test,245,1,0.0
+Cresci-2017,test,246,1,0.0
+Cresci-2017,test,247,1,0.000404
+Cresci-2017,test,248,1,0.0
+Cresci-2017,test,249,1,0.0
+Cresci-2017,test,250,1,0.0
+Cresci-2017,test,251,1,0.0
+Cresci-2017,test,252,1,0.0
+Cresci-2017,test,253,0,0.0
+Cresci-2017,test,254,1,0.0
+Cresci-2017,test,255,1,0.0
+Cresci-2017,test,256,1,0.0
+Cresci-2017,test,257,1,0.0
+Cresci-2017,test,258,0,0.0
+Cresci-2017,test,259,1,0.0
+Cresci-2017,test,260,1,0.0
+Cresci-2017,test,261,1,0.0
+Cresci-2017,test,262,1,0.0
+Cresci-2017,test,263,0,0.0
+Cresci-2017,test,264,1,0.0
+Cresci-2017,test,265,1,0.0
+Cresci-2017,test,266,1,0.0
+Cresci-2017,test,267,1,0.0
+Cresci-2017,test,268,1,0.0
+Cresci-2017,test,269,1,0.0
+Cresci-2017,test,270,1,0.0
+Cresci-2017,test,271,1,0.0
+Cresci-2017,test,272,1,0.0
+Cresci-2017,test,273,1,0.0
+Cresci-2017,test,274,1,0.0
+Cresci-2017,test,275,1,0.0
+Cresci-2017,test,276,1,0.0
+Cresci-2017,test,277,1,0.0
+Cresci-2017,test,278,1,0.0
+Cresci-2017,test,279,1,0.0
+Cresci-2017,test,280,0,0.0
+Cresci-2017,test,281,1,0.0
+Cresci-2017,test,282,1,0.0
+Cresci-2017,test,283,1,0.0
+Cresci-2017,test,284,1,0.0
+Cresci-2017,test,285,1,0.0
+Cresci-2017,test,286,1,0.0
+Cresci-2017,test,287,1,0.0
+Cresci-2017,test,288,0,0.0
+Cresci-2017,test,289,1,0.0
+Cresci-2017,test,290,1,0.0
+Cresci-2017,test,291,1,0.0
+Cresci-2017,test,292,0,0.0
+Cresci-2017,test,293,1,0.0
+Cresci-2017,test,294,1,0.0
+Cresci-2017,test,295,1,0.0
+Cresci-2017,test,296,1,0.0
+Cresci-2017,test,297,1,0.0
+Cresci-2017,test,298,1,0.0
+Cresci-2017,test,299,1,0.0
+Cresci-2017,test,300,1,0.0
+Cresci-2017,test,301,1,0.0
+Cresci-2017,test,302,1,0.0
+Cresci-2017,test,303,1,0.0
+Cresci-2017,test,304,1,0.0
+Cresci-2017,test,305,1,0.0
+Cresci-2017,test,306,1,0.0
+Cresci-2017,test,307,0,0.0
+Cresci-2017,test,308,1,0.0
+Cresci-2017,test,309,1,0.001701
+Cresci-2017,test,310,0,0.0
+Cresci-2017,test,311,0,0.0
+Cresci-2017,test,312,1,0.0
+Cresci-2017,test,313,0,0.0
+Cresci-2017,test,314,1,0.0
+Cresci-2017,test,315,1,0.0
+Cresci-2017,test,316,1,0.0
+Cresci-2017,test,317,1,0.0
+Cresci-2017,test,318,1,0.0
+Cresci-2017,test,319,1,0.0
+Cresci-2017,test,320,1,0.0
+Cresci-2017,test,321,1,0.0
+Cresci-2017,test,322,1,0.0
+Cresci-2017,test,323,0,0.0
+Cresci-2017,test,324,1,0.0
+Cresci-2017,test,325,1,0.0
+Cresci-2017,test,326,1,0.0
+Cresci-2017,test,327,1,1.7e-05
+Cresci-2017,test,328,0,0.0
+Cresci-2017,test,329,1,0.0
+Cresci-2017,test,330,1,0.0
+Cresci-2017,test,331,1,0.0
+Cresci-2017,test,332,1,0.0
+Cresci-2017,test,333,1,6.6e-05
+Cresci-2017,test,334,1,0.0
+Cresci-2017,test,335,1,0.0
+Cresci-2017,test,336,0,0.0
+Cresci-2017,test,337,1,0.0
+Cresci-2017,test,338,0,0.0
+Cresci-2017,test,339,1,0.0
+Cresci-2017,test,340,1,0.0
+Cresci-2017,test,341,1,0.0
+Cresci-2017,test,342,1,0.0
+Cresci-2017,test,343,1,0.0
+Cresci-2017,test,344,1,0.0
+Cresci-2017,test,345,1,0.0
+Cresci-2017,test,346,1,0.0
+Cresci-2017,test,347,1,0.0
+Cresci-2017,test,348,0,0.0
+Cresci-2017,test,349,1,0.0
+Cresci-2017,test,350,1,0.0
+Cresci-2017,test,351,0,0.0
+Cresci-2017,test,352,0,0.0
+Cresci-2017,test,353,1,0.0
+Cresci-2017,test,354,1,1e-06
+Cresci-2017,test,355,0,0.0
+Cresci-2017,test,356,1,0.0
+Cresci-2017,test,357,1,0.0
+Cresci-2017,test,358,1,0.0
+Cresci-2017,test,359,1,0.0
+Cresci-2017,test,360,1,0.0
+Cresci-2017,test,361,1,0.0
+Cresci-2017,test,362,1,0.0
+Cresci-2017,test,363,1,0.0
+Cresci-2017,test,364,0,0.0
+Cresci-2017,test,365,1,0.0
+Cresci-2017,test,366,1,0.0
+Cresci-2017,test,367,1,0.0
+Cresci-2017,test,368,1,0.0
+Cresci-2017,test,369,1,0.0
+Cresci-2017,test,370,1,0.0
+Cresci-2017,test,371,1,0.0
+Cresci-2017,test,372,1,6e-06
+Cresci-2017,test,373,1,0.0
+Cresci-2017,test,374,1,0.0
+Cresci-2017,test,375,0,0.0
+Cresci-2017,test,376,1,0.0
+Cresci-2017,test,377,1,0.0
+Cresci-2017,test,378,1,0.0
+Cresci-2017,test,379,1,0.201813
+Cresci-2017,test,380,1,0.0
+Cresci-2017,test,381,1,0.0
+Cresci-2017,test,382,1,0.0
+Cresci-2017,test,383,1,0.0
+Cresci-2017,test,384,1,0.0
+Cresci-2017,test,385,1,0.0
+Cresci-2017,test,386,1,0.0
+Cresci-2017,test,387,0,0.0
+Cresci-2017,test,388,1,0.0
+Cresci-2017,test,389,0,0.0
+Cresci-2017,test,390,0,0.0
+Cresci-2017,test,391,1,0.0
+Cresci-2017,test,392,1,0.0
+Cresci-2017,test,393,1,0.0
+Cresci-2017,test,394,0,0.0
+Cresci-2017,test,395,1,0.0
+Cresci-2017,test,396,1,0.0
+Cresci-2017,test,397,1,0.0
+Cresci-2017,test,398,1,0.0
+Cresci-2017,test,399,1,0.0
+Cresci-2017,test,400,0,0.0
+Cresci-2017,test,401,1,0.928409
+Cresci-2017,test,402,1,0.0
+Cresci-2017,test,403,1,0.0
+Cresci-2017,test,404,1,0.0
+Cresci-2017,test,405,1,0.0
+Cresci-2017,test,406,1,0.0
+Cresci-2017,test,407,1,1.7e-05
+Cresci-2017,test,408,1,0.0
+Cresci-2017,test,409,1,0.0
+Cresci-2017,test,410,1,0.0
+Cresci-2017,test,411,0,0.0
+Cresci-2017,test,412,1,0.0
+Cresci-2017,test,413,1,0.0
+Cresci-2017,test,414,1,0.0
+Cresci-2017,test,415,1,0.0
+Cresci-2017,test,416,1,0.0
+Cresci-2017,test,417,1,0.0
+Cresci-2017,test,418,1,0.0
+Cresci-2017,test,419,0,0.0
+Cresci-2017,test,420,0,0.0
+Cresci-2017,test,421,1,0.0
+Cresci-2017,test,422,0,0.0
+Cresci-2017,test,423,0,0.0
+Cresci-2017,test,424,1,0.0
+Cresci-2017,test,425,1,0.0
+Cresci-2017,test,426,1,0.0
+Cresci-2017,test,427,0,0.0
+Cresci-2017,test,428,1,0.0
+Cresci-2017,test,429,1,0.0
+Cresci-2017,test,430,0,0.0
+Cresci-2017,test,431,1,0.0
+Cresci-2017,test,432,1,0.0
+Cresci-2017,test,433,1,0.0
+Cresci-2017,test,434,1,0.008062
+Cresci-2017,test,435,0,0.0
+Cresci-2017,test,436,0,0.0
+Cresci-2017,test,437,1,0.0
+Cresci-2017,test,438,1,0.0
+Cresci-2017,test,439,1,0.0
+Cresci-2017,test,440,1,0.0
+Cresci-2017,test,441,1,0.0
+Cresci-2017,test,442,1,0.003824
+Cresci-2017,test,443,1,0.0
+Cresci-2017,test,444,0,0.0
+Cresci-2017,test,445,1,0.0
+Cresci-2017,test,446,1,0.0
+Cresci-2017,test,447,1,0.0
+Cresci-2017,test,448,1,0.0
+Cresci-2017,test,449,1,0.0
+Cresci-2017,test,450,1,0.0
+Cresci-2017,test,451,1,0.0
+Cresci-2017,test,452,1,0.0
+Cresci-2017,test,453,1,0.0
+Cresci-2017,test,454,1,0.0
+Cresci-2017,test,455,1,0.0
+Cresci-2017,test,456,1,0.0
+Cresci-2017,test,457,1,0.0
+Cresci-2017,test,458,1,0.0
+Cresci-2017,test,459,1,0.0
+Cresci-2017,test,460,1,0.0
+Cresci-2017,test,461,1,0.0
+Cresci-2017,test,462,1,0.0
+Cresci-2017,test,463,1,0.0
+Cresci-2017,test,464,1,0.0
+Cresci-2017,test,465,0,0.0
+Cresci-2017,test,466,1,0.0
+Cresci-2017,test,467,1,0.0
+Cresci-2017,test,468,1,0.0
+Cresci-2017,test,469,1,0.0
+Cresci-2017,test,470,1,0.0
+Cresci-2017,test,471,1,0.0
+Cresci-2017,test,472,1,0.0
+Cresci-2017,test,473,1,0.0
+Cresci-2017,test,474,1,0.0
+Cresci-2017,test,475,1,0.0
+Cresci-2017,test,476,1,0.0
+Cresci-2017,test,477,1,0.0
+Cresci-2017,test,478,0,0.0
+Cresci-2017,test,479,1,0.0
+Cresci-2017,test,480,1,0.0
+Cresci-2017,test,481,1,0.0
+Cresci-2017,test,482,1,0.0
+Cresci-2017,test,483,0,0.0
+Cresci-2017,test,484,1,0.0
+Cresci-2017,test,485,1,0.0
+Cresci-2017,test,486,1,0.0
+Cresci-2017,test,487,1,0.0
+Cresci-2017,test,488,1,0.0
+Cresci-2017,test,489,1,0.0
+Cresci-2017,test,490,1,0.0
+Cresci-2017,test,491,0,0.0
+Cresci-2017,test,492,0,0.0
+Cresci-2017,test,493,1,0.0
+Cresci-2017,test,494,0,0.0
+Cresci-2017,test,495,0,0.0
+Cresci-2017,test,496,1,0.0
+Cresci-2017,test,497,0,0.0
+Cresci-2017,test,498,1,0.0
+Cresci-2017,test,499,1,0.0
+Cresci-2017,test,500,1,0.0
+Cresci-2017,test,501,1,0.0
+Cresci-2017,test,502,1,0.0
+Cresci-2017,test,503,1,0.0
+Cresci-2017,test,504,1,0.0
+Cresci-2017,test,505,1,0.0
+Cresci-2017,test,506,1,0.0
+Cresci-2017,test,507,0,0.0
+Cresci-2017,test,508,1,0.0
+Cresci-2017,test,509,1,0.0
+Cresci-2017,test,510,1,0.0
+Cresci-2017,test,511,1,8e-05
+Cresci-2017,test,512,1,0.0
+Cresci-2017,test,513,1,0.0
+Cresci-2017,test,514,0,0.0
+Cresci-2017,test,515,1,0.0
+Cresci-2017,test,516,1,0.0
+Cresci-2017,test,517,1,0.0
+Cresci-2017,test,518,1,0.0
+Cresci-2017,test,519,1,0.0
+Cresci-2017,test,520,0,0.0
+Cresci-2017,test,521,0,0.0
+Cresci-2017,test,522,1,0.0
+Cresci-2017,test,523,0,0.0
+Cresci-2017,test,524,1,0.0
+Cresci-2017,test,525,0,0.0
+Cresci-2017,test,526,1,0.0
+Cresci-2017,test,527,1,0.0
+Cresci-2017,test,528,1,0.0
+Cresci-2017,test,529,1,0.0
+Cresci-2017,test,530,1,0.0
+Cresci-2017,test,531,1,0.0
+Cresci-2017,test,532,1,0.0
+Cresci-2017,test,533,1,0.0
+Cresci-2017,test,534,1,0.0
+Cresci-2017,test,535,1,0.0
+Cresci-2017,test,536,1,0.0
+Cresci-2017,test,537,1,0.0
+Cresci-2017,test,538,1,2e-06
+Cresci-2017,test,539,1,0.0
+Cresci-2017,test,540,1,0.0
+Cresci-2017,test,541,0,0.0
+Cresci-2017,test,542,1,0.0
+Cresci-2017,test,543,0,0.0
+Cresci-2017,test,544,0,0.0
+Cresci-2017,test,545,1,0.0
+Cresci-2017,test,546,1,2.4e-05
+Cresci-2017,test,547,1,0.0
+Cresci-2017,test,548,0,0.0
+Cresci-2017,test,549,0,0.0
+Cresci-2017,test,550,1,0.0
+Cresci-2017,test,551,1,0.0
+Cresci-2017,test,552,0,0.0
+Cresci-2017,test,553,1,0.0
+Cresci-2017,test,554,1,1e-06
+Cresci-2017,test,555,1,0.0
+Cresci-2017,test,556,1,0.0
+Cresci-2017,test,557,0,0.148047
+Cresci-2017,test,558,1,0.0
+Cresci-2017,test,559,0,0.0
+Cresci-2017,test,560,0,0.0
+Cresci-2017,test,561,1,0.0
+Cresci-2017,test,562,0,0.0
+Cresci-2017,test,563,1,0.0
+Cresci-2017,test,564,1,0.0
+Cresci-2017,test,565,1,0.0
+Cresci-2017,test,566,1,0.0
+Cresci-2017,test,567,1,0.0
+Cresci-2017,test,568,1,0.0
+Cresci-2017,test,569,1,0.0
+Cresci-2017,test,570,1,0.0
+Cresci-2017,test,571,0,0.0
+Cresci-2017,test,572,1,0.0
+Cresci-2017,test,573,1,0.0
+Cresci-2017,test,574,1,0.0
+Cresci-2017,test,575,0,0.0
+Cresci-2017,test,576,1,0.0
+Cresci-2017,test,577,1,0.0
+Cresci-2017,test,578,1,0.0
+Cresci-2017,test,579,1,0.0
+Cresci-2017,test,580,1,0.0
+Cresci-2017,test,581,1,0.0
+Cresci-2017,test,582,1,0.0
+Cresci-2017,test,583,1,0.0
+Cresci-2017,test,584,1,0.001325
+Cresci-2017,test,585,1,3e-06
+Cresci-2017,test,586,1,0.999512
+Cresci-2017,test,587,1,0.0
+Cresci-2017,test,588,1,0.0
+Cresci-2017,test,589,0,0.0
+Cresci-2017,test,590,0,0.0
+Cresci-2017,test,591,0,0.0
+Cresci-2017,test,592,0,0.0
+Cresci-2017,test,593,1,0.0
+Cresci-2017,test,594,1,0.0
+Cresci-2017,test,595,1,0.0
+Cresci-2017,test,596,1,0.0
+Cresci-2017,test,597,1,0.0
+Cresci-2017,test,598,1,0.0
+Cresci-2017,test,599,0,0.0
+Cresci-2017,test,600,1,0.0
+Cresci-2017,test,601,1,0.0
+Cresci-2017,test,602,0,0.0
+Cresci-2017,test,603,1,0.0
+Cresci-2017,test,604,1,0.0
+Cresci-2017,test,605,1,0.0
+Cresci-2017,test,606,1,0.0
+Cresci-2017,test,607,1,0.009708
+Cresci-2017,test,608,1,0.0
+Cresci-2017,test,609,1,0.0
+Cresci-2017,test,610,1,0.0
+Cresci-2017,test,611,0,0.0
+Cresci-2017,test,612,1,0.0
+Cresci-2017,test,613,0,0.0
+Cresci-2017,test,614,1,0.0
+Cresci-2017,test,615,1,0.0
+Cresci-2017,test,616,1,0.0
+Cresci-2017,test,617,1,0.0
+Cresci-2017,test,618,1,0.0
+Cresci-2017,test,619,1,0.0
+Cresci-2017,test,620,1,2e-06
+Cresci-2017,test,621,1,0.0
+Cresci-2017,test,622,1,0.0
+Cresci-2017,test,623,1,0.2227
+Cresci-2017,test,624,0,0.0
+Cresci-2017,test,625,1,0.0
+Cresci-2017,test,626,0,0.0
+Cresci-2017,test,627,0,0.0
+Cresci-2017,test,628,1,0.0
+Cresci-2017,test,629,1,0.0
+Cresci-2017,test,630,1,1e-06
+Cresci-2017,test,631,1,0.0
+Cresci-2017,test,632,0,0.0
+Cresci-2017,test,633,1,0.0
+Cresci-2017,test,634,1,0.0
+Cresci-2017,test,635,1,0.0
+Cresci-2017,test,636,0,0.0
+Cresci-2017,test,637,1,0.0
+Cresci-2017,test,638,0,0.0
+Cresci-2017,test,639,0,0.0
+Cresci-2017,test,640,0,0.0
+Cresci-2017,test,641,1,0.0
+Cresci-2017,test,642,0,0.0
+Cresci-2017,test,643,1,0.0
+Cresci-2017,test,644,1,0.0
+Cresci-2017,test,645,1,0.0
+Cresci-2017,test,646,1,0.0
+Cresci-2017,test,647,1,0.0
+Cresci-2017,test,648,1,0.0
+Cresci-2017,test,649,1,0.0
+Cresci-2017,test,650,1,1.1e-05
+Cresci-2017,test,651,1,0.0
+Cresci-2017,test,652,1,0.0
+Cresci-2017,test,653,1,0.0
+Cresci-2017,test,654,0,0.0
+Cresci-2017,test,655,0,0.0
+Cresci-2017,test,656,1,0.0
+Cresci-2017,test,657,0,0.0
+Cresci-2017,test,658,0,0.0
+Cresci-2017,test,659,1,0.968856
+Cresci-2017,test,660,0,0.0
+Cresci-2017,test,661,1,0.0
+Cresci-2017,test,662,1,0.007121
+Cresci-2017,test,663,1,0.0
+Cresci-2017,test,664,1,0.0
+Cresci-2017,test,665,1,1e-06
+Cresci-2017,test,666,0,0.0
+Cresci-2017,test,667,1,0.0
+Cresci-2017,test,668,1,0.0
+Cresci-2017,test,669,1,0.0
+Cresci-2017,test,670,1,0.0
+Cresci-2017,test,671,1,0.0
+Cresci-2017,test,672,1,0.0
+Cresci-2017,test,673,0,0.0
+Cresci-2017,test,674,1,0.0
+Cresci-2017,test,675,1,0.0
+Cresci-2017,test,676,1,0.0
+Cresci-2017,test,677,0,0.0
+Cresci-2017,test,678,1,0.0
+Cresci-2017,test,679,1,0.0
+Cresci-2017,test,680,1,0.0
+Cresci-2017,test,681,1,0.0
+Cresci-2017,test,682,1,0.0
+Cresci-2017,test,683,1,0.0
+Cresci-2017,test,684,1,0.0
+Cresci-2017,test,685,0,0.0
+Cresci-2017,test,686,1,0.0
+Cresci-2017,test,687,0,0.0
+Cresci-2017,test,688,0,0.0
+Cresci-2017,test,689,1,0.0
+Cresci-2017,test,690,0,0.0
+Cresci-2017,test,691,0,0.0
+Cresci-2017,test,692,1,0.0
+Cresci-2017,test,693,1,0.0
+Cresci-2017,test,694,0,0.0
+Cresci-2017,test,695,1,0.0
+Cresci-2017,test,696,0,0.0
+Cresci-2017,test,697,1,0.0
+Cresci-2017,test,698,0,0.0
+Cresci-2017,test,699,1,0.0
+Cresci-2017,test,700,0,0.0
+Cresci-2017,test,701,1,1.6e-05
+Cresci-2017,test,702,0,0.0
+Cresci-2017,test,703,0,0.0
+Cresci-2017,test,704,1,0.0
+Cresci-2017,test,705,1,0.0
+Cresci-2017,test,706,0,0.0
+Cresci-2017,test,707,1,0.0
+Cresci-2017,test,708,1,0.0
+Cresci-2017,test,709,0,0.0
+Cresci-2017,test,710,1,0.0
+Cresci-2017,test,711,0,0.0
+Cresci-2017,test,712,1,0.0
+Cresci-2017,test,713,1,0.0
+Cresci-2017,test,714,1,0.0
+Cresci-2017,test,715,0,0.0
+Cresci-2017,test,716,1,0.0
+Cresci-2017,test,717,1,0.0
+Cresci-2017,test,718,1,0.0
+Cresci-2017,test,719,0,0.0
+Cresci-2017,test,720,1,0.0
+Cresci-2017,test,721,1,0.0
+Cresci-2017,test,722,1,0.0
+Cresci-2017,test,723,1,0.0
+Cresci-2017,test,724,1,0.0
+Cresci-2017,test,725,0,0.0
+Cresci-2017,test,726,0,0.0
+Cresci-2017,test,727,1,0.0
+Cresci-2017,test,728,1,0.0
+Cresci-2017,test,729,0,0.0
+Cresci-2017,test,730,1,0.0
+Cresci-2017,test,731,1,0.0
+Cresci-2017,test,732,1,0.0
+Cresci-2017,test,733,0,0.0
+Cresci-2017,test,734,0,0.0
+Cresci-2017,test,735,1,0.0
+Cresci-2017,test,736,1,0.0
+Cresci-2017,test,737,1,0.021615
+Cresci-2017,test,738,1,0.0
+Cresci-2017,test,739,0,0.0
+Cresci-2017,test,740,0,0.0
+Cresci-2017,test,741,1,0.0
+Cresci-2017,test,742,1,0.0
+Cresci-2017,test,743,1,0.0
+Cresci-2017,test,744,1,0.0
+Cresci-2017,test,745,1,5e-06
+Cresci-2017,test,746,0,0.0
+Cresci-2017,test,747,1,0.0
+Cresci-2017,test,748,0,0.0
+Cresci-2017,test,749,0,0.0
+Cresci-2017,test,750,1,0.0
+Cresci-2017,test,751,0,0.0
+Cresci-2017,test,752,1,0.0
+Cresci-2017,test,753,1,0.0
+Cresci-2017,test,754,1,0.0
+Cresci-2017,test,755,1,0.0
+Cresci-2017,test,756,1,0.0
+Cresci-2017,test,757,1,0.0
+Cresci-2017,test,758,1,0.0
+Cresci-2017,test,759,1,0.0
+Cresci-2017,test,760,0,0.0
+Cresci-2017,test,761,0,0.0
+Cresci-2017,test,762,0,0.0
+Cresci-2017,test,763,1,0.0
+Cresci-2017,test,764,1,0.0
+Cresci-2017,test,765,1,0.0
+Cresci-2017,test,766,0,0.0
+Cresci-2017,test,767,1,0.0
+Cresci-2017,test,768,1,0.0
+Cresci-2017,test,769,1,0.0
+Cresci-2017,test,770,0,0.0
+Cresci-2017,test,771,1,0.0
+Cresci-2017,test,772,1,0.0
+Cresci-2017,test,773,0,0.0
+Cresci-2017,test,774,0,0.0
+Cresci-2017,test,775,1,0.0
+Cresci-2017,test,776,1,0.0
+Cresci-2017,test,777,0,0.0
+Cresci-2017,test,778,1,0.0
+Cresci-2017,test,779,1,0.0
+Cresci-2017,test,780,1,0.0
+Cresci-2017,test,781,0,0.0
+Cresci-2017,test,782,1,0.0
+Cresci-2017,test,783,1,0.0
+Cresci-2017,test,784,1,0.0
+Cresci-2017,test,785,1,0.0
+Cresci-2017,test,786,1,0.0
+Cresci-2017,test,787,0,0.0
+Cresci-2017,test,788,1,0.0
+Cresci-2017,test,789,1,0.0
+Cresci-2017,test,790,1,0.0
+Cresci-2017,test,791,1,0.0
+Cresci-2017,test,792,1,0.000804
+Cresci-2017,test,793,0,0.0
+Cresci-2017,test,794,1,0.0
+Cresci-2017,test,795,1,0.0
+Cresci-2017,test,796,1,0.0
+Cresci-2017,test,797,1,0.0
+Cresci-2017,test,798,1,0.0
+Cresci-2017,test,799,0,0.0
+Cresci-2017,test,800,1,0.0
+Cresci-2017,test,801,0,0.0
+Cresci-2017,test,802,1,0.0
+Cresci-2017,test,803,1,0.0
+Cresci-2017,test,804,1,9.3e-05
+Cresci-2017,test,805,1,0.0
+Cresci-2017,test,806,1,0.0
+Cresci-2017,test,807,1,0.0
+Cresci-2017,test,808,1,0.0
+Cresci-2017,test,809,1,0.0
+Cresci-2017,test,810,1,0.0
+Cresci-2017,test,811,0,0.0
+Cresci-2017,test,812,1,0.0
+Cresci-2017,test,813,1,0.0
+Cresci-2017,test,814,0,0.0
+Cresci-2017,test,815,1,0.0
+Cresci-2017,test,816,1,0.0
+Cresci-2017,test,817,0,0.0
+Cresci-2017,test,818,1,0.0
+Cresci-2017,test,819,1,0.0
+Cresci-2017,test,820,1,0.0
+Cresci-2017,test,821,1,0.0
+Cresci-2017,test,822,0,0.0
+Cresci-2017,test,823,0,0.0
+Cresci-2017,test,824,1,0.0
+Cresci-2017,test,825,1,0.0
+Cresci-2017,test,826,0,0.0
+Cresci-2017,test,827,1,0.0
+Cresci-2017,test,828,1,0.0
+Cresci-2017,test,829,1,0.0
+Cresci-2017,test,830,0,0.0
+Cresci-2017,test,831,1,0.0
+Cresci-2017,test,832,1,0.0
+Cresci-2017,test,833,1,2e-06
+Cresci-2017,test,834,1,0.0
+Cresci-2017,test,835,1,0.0
+Cresci-2017,test,836,1,0.0
+Cresci-2017,test,837,0,0.0
+Cresci-2017,test,838,0,0.0
+Cresci-2017,test,839,1,0.0
+Cresci-2017,test,840,0,0.0
+Cresci-2017,test,841,1,0.0
+Cresci-2017,test,842,1,0.0
+Cresci-2017,test,843,1,0.0
+Cresci-2017,test,844,1,0.0
+Cresci-2017,test,845,1,0.0
+Cresci-2017,test,846,1,4.5e-05
+Cresci-2017,test,847,1,0.0
+Cresci-2017,test,848,1,0.0
+Cresci-2017,test,849,1,0.0
+Cresci-2017,test,850,0,0.0
+Cresci-2017,test,851,0,0.0
+Cresci-2017,test,852,0,0.0
+Cresci-2017,test,853,0,0.0
+Cresci-2017,test,854,1,0.0
+Cresci-2017,test,855,1,0.999374
+Cresci-2017,test,856,1,0.0
+Cresci-2017,test,857,0,0.0
+Cresci-2017,test,858,1,0.0
+Cresci-2017,test,859,1,0.0
+Cresci-2017,test,860,1,0.0
+Cresci-2017,test,861,1,0.0
+Cresci-2017,test,862,1,0.0
+Cresci-2017,test,863,1,3.5e-05
+Cresci-2017,test,864,1,0.0
+Cresci-2017,test,865,1,0.0
+Cresci-2017,test,866,0,0.0
+Cresci-2017,test,867,1,0.0
+Cresci-2017,test,868,1,0.0
+Cresci-2017,test,869,1,0.0
+Cresci-2017,test,870,1,0.002183
+Cresci-2017,test,871,1,0.0
+Cresci-2017,test,872,1,0.0
+Cresci-2017,test,873,1,0.0
+Cresci-2017,test,874,1,0.0
+Cresci-2017,test,875,1,2e-06
+Cresci-2017,test,876,1,0.0
+Cresci-2017,test,877,1,0.0
+Cresci-2017,test,878,1,6e-06
+Cresci-2017,test,879,1,0.0
+Cresci-2017,test,880,0,0.0
+Cresci-2017,test,881,1,0.0
+Cresci-2017,test,882,0,0.0
+Cresci-2017,test,883,1,4e-06
+Cresci-2017,test,884,1,0.0
+Cresci-2017,test,885,1,0.0
+Cresci-2017,test,886,1,1e-06
+Cresci-2017,test,887,1,0.0
+Cresci-2017,test,888,1,0.0
+Cresci-2017,test,889,1,0.0
+Cresci-2017,test,890,1,0.0
+Cresci-2017,test,891,1,0.0
+Cresci-2017,test,892,1,0.0
+Cresci-2017,test,893,1,0.0
+Cresci-2017,test,894,0,0.0
+Cresci-2017,test,895,1,0.0
+Cresci-2017,test,896,1,2e-06
+Cresci-2017,test,897,1,0.0
+Cresci-2017,test,898,1,0.0
+Cresci-2017,test,899,1,0.0
+Cresci-2017,test,900,0,0.0
+Cresci-2017,test,901,0,0.0
+Cresci-2017,test,902,0,0.0
+Cresci-2017,test,903,1,0.0
+Cresci-2017,test,904,0,0.0
+Cresci-2017,test,905,1,0.0
+Cresci-2017,test,906,1,0.0
+Cresci-2017,test,907,1,0.0
+Cresci-2017,test,908,0,0.0
+Cresci-2017,test,909,1,0.0
+Cresci-2017,test,910,1,0.0
+Cresci-2017,test,911,1,0.0
+Cresci-2017,test,912,1,0.0
+Cresci-2017,test,913,1,0.0
+Cresci-2017,test,914,1,0.0
+Cresci-2017,test,915,1,0.0
+Cresci-2017,test,916,0,0.0
+Cresci-2017,test,917,0,0.0
+Cresci-2017,test,918,1,0.0
+Cresci-2017,test,919,1,0.5
+Cresci-2017,test,920,1,0.0
+Cresci-2017,test,921,1,0.0
+Cresci-2017,test,922,1,0.0
+Cresci-2017,test,923,1,0.0
+Cresci-2017,test,924,1,0.0
+Cresci-2017,test,925,0,0.0
+Cresci-2017,test,926,0,0.0
+Cresci-2017,test,927,1,0.0
+Cresci-2017,test,928,1,0.0
+Cresci-2017,test,929,1,0.0
+Cresci-2017,test,930,0,0.0
+Cresci-2017,test,931,1,0.0
+Cresci-2017,test,932,1,0.0
+Cresci-2017,test,933,1,0.0
+Cresci-2017,test,934,1,0.0
+Cresci-2017,test,935,1,0.0
+Cresci-2017,test,936,1,0.0
+Cresci-2017,test,937,0,0.0
+Cresci-2017,test,938,1,0.0
+Cresci-2017,test,939,1,0.0
+Cresci-2017,test,940,0,0.0
+Cresci-2017,test,941,0,0.0
+Cresci-2017,test,942,1,0.0
+Cresci-2017,test,943,1,0.0
+Cresci-2017,test,944,0,0.0
+Cresci-2017,test,945,1,0.0
+Cresci-2017,test,946,1,0.0
+Cresci-2017,test,947,1,8e-06
+Cresci-2017,test,948,1,0.0
+Cresci-2017,test,949,1,0.0
+Cresci-2017,test,950,0,0.0
+Cresci-2017,test,951,1,0.000278
+Cresci-2017,test,952,1,0.0
+Cresci-2017,test,953,1,0.0
+Cresci-2017,test,954,1,0.0
+Cresci-2017,test,955,0,0.0
+Cresci-2017,test,956,1,0.0
+Cresci-2017,test,957,1,0.0
+Cresci-2017,test,958,1,0.0
+Cresci-2017,test,959,0,0.0
+Cresci-2017,test,960,1,0.0
+Cresci-2017,test,961,1,0.0
+Cresci-2017,test,962,1,0.0
+Cresci-2017,test,963,0,0.0
+Cresci-2017,test,964,1,1.6e-05
+Cresci-2017,test,965,1,0.985043
+Cresci-2017,test,966,1,0.001284
+Cresci-2017,test,967,1,0.0
+Cresci-2017,test,968,1,0.0
+Cresci-2017,test,969,1,0.0
+Cresci-2017,test,970,1,0.0
+Cresci-2017,test,971,1,0.0
+Cresci-2017,test,972,1,0.0
+Cresci-2017,test,973,1,0.0
+Cresci-2017,test,974,0,0.0
+Cresci-2017,test,975,1,0.0
+Cresci-2017,test,976,1,0.0
+Cresci-2017,test,977,1,0.0
+Cresci-2017,test,978,1,0.008062
+Cresci-2017,test,979,1,0.0
+Cresci-2017,test,980,1,0.0
+Cresci-2017,test,981,1,0.0
+Cresci-2017,test,982,1,0.0
+Cresci-2017,test,983,1,0.0
+Cresci-2017,test,984,1,0.0
+Cresci-2017,test,985,0,0.0
+Cresci-2017,test,986,1,0.0
+Cresci-2017,test,987,1,0.0
+Cresci-2017,test,988,1,0.0
+Cresci-2017,test,989,1,0.0
+Cresci-2017,test,990,0,0.0
+Cresci-2017,test,991,0,0.0
+Cresci-2017,test,992,1,0.0
+Cresci-2017,test,993,1,8.8e-05
+Cresci-2017,test,994,1,0.0
+Cresci-2017,test,995,1,1e-06
+Cresci-2017,test,996,0,0.0
+Cresci-2017,test,997,1,0.0
+Cresci-2017,test,998,1,0.0
+Cresci-2017,test,999,0,0.0
+Cresci-2017,test,1000,1,5e-06
+Cresci-2017,test,1001,1,0.0
+Cresci-2017,test,1002,0,0.0
+Cresci-2017,test,1003,0,0.0
+Cresci-2017,test,1004,0,0.0
+Cresci-2017,test,1005,1,0.0
+Cresci-2017,test,1006,1,0.0
+Cresci-2017,test,1007,1,0.0
+Cresci-2017,test,1008,1,0.0
+Cresci-2017,test,1009,1,0.0
+Cresci-2017,test,1010,1,0.0
+Cresci-2017,test,1011,1,0.0
+Cresci-2017,test,1012,0,0.0
+Cresci-2017,test,1013,0,0.0
+Cresci-2017,test,1014,1,0.0
+Cresci-2017,test,1015,1,0.0
+Cresci-2017,test,1016,1,0.0
+Cresci-2017,test,1017,1,0.0
+Cresci-2017,test,1018,0,0.0
+Cresci-2017,test,1019,1,0.0
+Cresci-2017,test,1020,1,0.0
+Cresci-2017,test,1021,1,0.0
+Cresci-2017,test,1022,1,0.0
+Cresci-2017,test,1023,1,2.8e-05
+Cresci-2017,test,1024,1,0.0
+Cresci-2017,test,1025,1,0.0
+Cresci-2017,test,1026,1,0.0
+Cresci-2017,test,1027,1,0.0
+Cresci-2017,test,1028,1,0.0
+Cresci-2017,test,1029,1,0.0
+Cresci-2017,test,1030,0,0.0
+Cresci-2017,test,1031,0,0.0
+Cresci-2017,test,1032,0,1e-06
+Cresci-2017,test,1033,1,0.0
+Cresci-2017,test,1034,1,0.0
+Cresci-2017,test,1035,1,0.0
+Cresci-2017,test,1036,1,0.0
+Cresci-2017,test,1037,1,0.0
+Cresci-2017,test,1038,1,0.0
+Cresci-2017,test,1039,1,0.0
+Cresci-2017,test,1040,1,0.0
+Cresci-2017,test,1041,0,0.0
+Cresci-2017,test,1042,1,0.0
+Cresci-2017,test,1043,1,0.0
+Cresci-2017,test,1044,1,0.000149
+Cresci-2017,test,1045,1,0.0
+Cresci-2017,test,1046,1,0.0
+Cresci-2017,test,1047,1,0.0
+Cresci-2017,test,1048,1,0.0
+Cresci-2017,test,1049,0,0.0
+Cresci-2017,test,1050,1,0.0
+Cresci-2017,test,1051,1,0.0
+Cresci-2017,test,1052,1,0.0
+Cresci-2017,test,1053,1,0.0
+Cresci-2017,test,1054,1,0.0
+Cresci-2017,test,1055,1,0.0
+Cresci-2017,test,1056,1,0.546738
+Cresci-2017,test,1057,1,0.0
+Cresci-2017,test,1058,1,0.0
+Cresci-2017,test,1059,1,0.0
+Cresci-2017,test,1060,0,0.0
+Cresci-2017,test,1061,1,0.0
+Cresci-2017,test,1062,1,0.0
+Cresci-2017,test,1063,1,0.0
+Cresci-2017,test,1064,1,0.0
+Cresci-2017,test,1065,1,0.0
+Cresci-2017,test,1066,1,0.0
+Cresci-2017,test,1067,1,0.0
+Cresci-2017,test,1068,1,0.0
+Cresci-2017,test,1069,1,0.0
+Cresci-2017,test,1070,0,0.0
+Cresci-2017,test,1071,1,0.0
+Cresci-2017,test,1072,1,0.0
+Cresci-2017,test,1073,1,0.0
+Cresci-2017,test,1074,1,0.0
+Cresci-2017,test,1075,1,0.0
+Cresci-2017,test,1076,1,1e-06
+Cresci-2017,test,1077,1,0.0
+Cresci-2017,test,1078,1,0.453262
+Cresci-2017,test,1079,1,0.0
+Cresci-2017,test,1080,1,0.0
+Cresci-2017,test,1081,0,0.0
+Cresci-2017,test,1082,1,0.0
+Cresci-2017,test,1083,1,0.0
+Cresci-2017,test,1084,1,0.0
+Cresci-2017,test,1085,0,0.0
+Cresci-2017,test,1086,1,0.009708
+Cresci-2017,test,1087,1,3.2e-05
+Cresci-2017,test,1088,1,0.0
+Cresci-2017,test,1089,0,0.0
+Cresci-2017,test,1090,1,0.0
+Cresci-2017,test,1091,1,1e-06
+Cresci-2017,test,1092,0,0.0
+Cresci-2017,test,1093,1,0.0
+Cresci-2017,test,1094,1,0.0
+Cresci-2017,test,1095,1,0.0
+Cresci-2017,test,1096,1,0.0
+Cresci-2017,test,1097,1,0.0
+Cresci-2017,test,1098,1,0.0
+Cresci-2017,test,1099,0,0.0
+Cresci-2017,test,1100,1,0.0
+Cresci-2017,test,1101,1,0.0
+Cresci-2017,test,1102,1,0.0
+Cresci-2017,test,1103,1,0.0
+Cresci-2017,test,1104,1,0.0
+Cresci-2017,test,1105,0,0.0
+Cresci-2017,test,1106,0,0.0
+Cresci-2017,test,1107,1,0.0
+Cresci-2017,test,1108,0,0.0
+Cresci-2017,test,1109,0,0.0
+Cresci-2017,test,1110,1,0.0
+Cresci-2017,test,1111,0,0.0
+Cresci-2017,test,1112,1,0.0
+Cresci-2017,test,1113,0,0.0
+Cresci-2017,test,1114,1,0.0
+Cresci-2017,test,1115,0,0.0
+Cresci-2017,test,1116,1,0.0
+Cresci-2017,test,1117,0,0.0
+Cresci-2017,test,1118,1,7e-06
+Cresci-2017,test,1119,1,0.0
+Cresci-2017,test,1120,1,0.0
+Cresci-2017,test,1121,0,0.0
+Cresci-2017,test,1122,1,1.8e-05
+Cresci-2017,test,1123,0,0.0
+Cresci-2017,test,1124,0,0.0
+Cresci-2017,test,1125,1,0.0
+Cresci-2017,test,1126,1,0.0
+Cresci-2017,test,1127,1,0.0
+Cresci-2017,test,1128,1,0.0
+Cresci-2017,test,1129,0,0.0
+Cresci-2017,test,1130,1,0.0
+Cresci-2017,test,1131,1,0.0
+Cresci-2017,test,1132,1,0.0
+Cresci-2017,test,1133,1,0.0
+Cresci-2017,test,1134,0,0.0
+Cresci-2017,test,1135,1,0.0
+Cresci-2017,test,1136,1,0.0
+Cresci-2017,test,1137,0,0.0
+Cresci-2017,test,1138,1,0.0
+Cresci-2017,test,1139,1,0.0
+Cresci-2017,test,1140,1,0.0
+Cresci-2017,test,1141,1,0.0
+Cresci-2017,test,1142,0,0.0
+Cresci-2017,test,1143,1,0.0
+Cresci-2017,test,1144,1,0.0
+Cresci-2017,test,1145,1,0.0
+Cresci-2017,test,1146,1,0.0
+Cresci-2017,test,1147,1,0.0
+Cresci-2017,test,1148,0,0.0
+Cresci-2017,test,1149,1,0.0
+Cresci-2017,test,1150,1,0.0
+Cresci-2017,test,1151,1,0.0
+Cresci-2017,test,1152,1,0.0
+Cresci-2017,test,1153,1,0.0
+Cresci-2017,test,1154,1,0.0
+Cresci-2017,test,1155,1,0.0
+Cresci-2017,test,1156,1,0.0
+Cresci-2017,test,1157,1,0.0
+Cresci-2017,test,1158,0,0.0
+Cresci-2017,test,1159,0,0.0
+Cresci-2017,test,1160,1,0.0
+Cresci-2017,test,1161,0,0.0
+Cresci-2017,test,1162,1,0.0
+Cresci-2017,test,1163,1,0.0
+Cresci-2017,test,1164,1,0.0
+Cresci-2017,test,1165,1,0.0
+Cresci-2017,test,1166,0,0.0
+Cresci-2017,test,1167,0,0.0
+Cresci-2017,test,1168,0,0.0
+Cresci-2017,test,1169,1,0.0
+Cresci-2017,test,1170,1,0.0
+Cresci-2017,test,1171,1,3.8e-05
+Cresci-2017,test,1172,1,0.0
+Cresci-2017,test,1173,1,0.0
+Cresci-2017,test,1174,0,0.0
+Cresci-2017,test,1175,1,0.0
+Cresci-2017,test,1176,0,0.0
+Cresci-2017,test,1177,0,0.0
+Cresci-2017,test,1178,0,0.0
+Cresci-2017,test,1179,1,0.0
+Cresci-2017,test,1180,1,0.0
+Cresci-2017,test,1181,0,0.0
+Cresci-2017,test,1182,1,0.0
+Cresci-2017,test,1183,1,0.0
+Cresci-2017,test,1184,1,0.0
+Cresci-2017,test,1185,0,0.0
+Cresci-2017,test,1186,0,0.0
+Cresci-2017,test,1187,0,0.0
+Cresci-2017,test,1188,0,0.0
+Cresci-2017,test,1189,1,0.0
+Cresci-2017,test,1190,1,0.0
+Cresci-2017,test,1191,1,0.0
+Cresci-2017,test,1192,1,0.0
+Cresci-2017,test,1193,0,0.0
+Cresci-2017,test,1194,0,0.0
+Cresci-2017,test,1195,1,0.0
+Cresci-2017,test,1196,1,0.0
+Cresci-2017,test,1197,0,0.0
+Cresci-2017,test,1198,0,0.0
+Cresci-2017,test,1199,1,0.0
+Cresci-2017,test,1200,1,0.007577
+Cresci-2017,test,1201,1,0.003824
+Cresci-2017,test,1202,0,0.0
+Cresci-2017,test,1203,1,0.0
+Cresci-2017,test,1204,1,0.0
+Cresci-2017,test,1205,1,0.0
+Cresci-2017,test,1206,1,0.0
+Cresci-2017,test,1207,1,0.0
+Cresci-2017,test,1208,1,0.0
+Cresci-2017,test,1209,0,0.0
+Cresci-2017,test,1210,1,1.6e-05
+Cresci-2017,test,1211,1,0.0
+Cresci-2017,test,1212,0,0.0
+Cresci-2017,test,1213,1,0.0
+Cresci-2017,test,1214,1,0.0
+Cresci-2017,test,1215,1,0.0
+Cresci-2017,test,1216,1,0.0
+Cresci-2017,test,1217,1,9e-06
+Cresci-2017,test,1218,1,0.0
+Cresci-2017,test,1219,1,0.0
+Cresci-2017,test,1220,1,0.0
+Cresci-2017,test,1221,1,0.0
+Cresci-2017,test,1222,1,0.0
+Cresci-2017,test,1223,1,0.0
+Cresci-2017,test,1224,1,6.2e-05
+Cresci-2017,test,1225,1,0.0
+Cresci-2017,test,1226,1,0.0
+Cresci-2017,test,1227,1,0.0
+Cresci-2017,test,1228,1,0.0
+Cresci-2017,test,1229,1,0.0
+Cresci-2017,test,1230,1,0.0
+Cresci-2017,test,1231,0,0.0
+Cresci-2017,test,1232,1,0.0
+Cresci-2017,test,1233,0,0.0
+Cresci-2017,test,1234,0,0.0
+Cresci-2017,test,1235,1,0.0
+Cresci-2017,test,1236,1,0.0
+Cresci-2017,test,1237,1,0.0
+Cresci-2017,test,1238,1,1e-06
+Cresci-2017,test,1239,1,0.0
+Cresci-2017,test,1240,0,0.0
+Cresci-2017,test,1241,1,0.0
+Cresci-2017,test,1242,1,0.0
+Cresci-2017,test,1243,0,0.0
+Cresci-2017,test,1244,1,0.0
+Cresci-2017,test,1245,1,0.0
+Cresci-2017,test,1246,1,0.0
+Cresci-2017,test,1247,0,0.0
+Cresci-2017,test,1248,1,0.0
+Cresci-2017,test,1249,1,0.0
+Cresci-2017,test,1250,0,0.0
+Cresci-2017,test,1251,1,0.0
+Cresci-2017,test,1252,1,0.0
+Cresci-2017,test,1253,1,0.0
+Cresci-2017,test,1254,1,0.0
+Cresci-2017,test,1255,0,0.0
+Cresci-2017,test,1256,0,0.0
+Cresci-2017,test,1257,1,6.2e-05
+Cresci-2017,test,1258,0,0.0
+Cresci-2017,test,1259,1,0.0
+Cresci-2017,test,1260,0,0.0
+Cresci-2017,test,1261,0,0.0
+Cresci-2017,test,1262,0,0.0
+Cresci-2017,test,1263,0,0.0
+Cresci-2017,test,1264,1,0.0
+Cresci-2017,test,1265,1,0.0
+Cresci-2017,test,1266,1,0.0
+Cresci-2017,test,1267,1,0.0
+Cresci-2017,test,1268,0,0.0
+Cresci-2017,test,1269,1,0.0
+Cresci-2017,test,1270,1,0.0
+Cresci-2017,test,1271,1,0.0
+Cresci-2017,test,1272,0,0.0
+Cresci-2017,test,1273,0,0.0
+Cresci-2017,test,1274,1,0.0
+Cresci-2017,test,1275,1,0.0
+Cresci-2017,test,1276,1,0.0
+Cresci-2017,test,1277,1,0.0
+Cresci-2017,test,1278,1,0.0
+Cresci-2017,test,1279,1,0.0
+Cresci-2017,test,1280,0,0.0
+Cresci-2017,test,1281,1,0.0
+Cresci-2017,test,1282,1,0.0
+Cresci-2017,test,1283,1,0.0
+Cresci-2017,test,1284,1,0.453262
+Cresci-2017,test,1285,1,0.0
+Cresci-2017,test,1286,1,0.0
+Cresci-2017,test,1287,1,0.0
+Cresci-2017,test,1288,0,0.0
+Cresci-2017,test,1289,1,0.0
+Cresci-2017,test,1290,1,0.0
+Cresci-2017,test,1291,0,0.0
+Cresci-2017,test,1292,0,0.0
+Cresci-2017,test,1293,1,0.0
+Cresci-2017,test,1294,1,0.0
+Cresci-2017,test,1295,1,0.0
+Cresci-2017,test,1296,1,0.0
+Cresci-2017,test,1297,1,0.0
+Cresci-2017,test,1298,1,0.0
+Cresci-2017,test,1299,0,0.0
+Cresci-2017,test,1300,0,0.0
+Cresci-2017,test,1301,1,0.0
+Cresci-2017,test,1302,1,0.0
+Cresci-2017,test,1303,1,0.0
+Cresci-2017,test,1304,1,0.0
+Cresci-2017,test,1305,1,0.0
+Cresci-2017,test,1306,0,0.0
+Cresci-2017,test,1307,1,0.0
+Cresci-2017,test,1308,1,0.0
+Cresci-2017,test,1309,1,0.0
+Cresci-2017,test,1310,1,0.0
+Cresci-2017,test,1311,1,0.0
+Cresci-2017,test,1312,1,0.0
+Cresci-2017,test,1313,1,0.0
+Cresci-2017,test,1314,1,0.0
+Cresci-2017,test,1315,1,2e-06
+Cresci-2017,test,1316,1,0.0
+Cresci-2017,test,1317,0,0.0
+Cresci-2017,test,1318,1,0.0
+Cresci-2017,test,1319,1,0.0
+Cresci-2017,test,1320,1,0.0
+Cresci-2017,test,1321,1,0.0
+Cresci-2017,test,1322,1,0.0
+Cresci-2017,test,1323,1,0.0
+Cresci-2017,test,1324,1,0.0
+Cresci-2017,test,1325,1,0.0
+Cresci-2017,test,1326,1,0.0
+Cresci-2017,test,1327,1,0.0
+Cresci-2017,test,1328,1,0.0
+Cresci-2017,test,1329,1,0.0
+Cresci-2017,test,1330,1,0.0
+Cresci-2017,test,1331,1,0.0
+Cresci-2017,test,1332,0,0.0
+Cresci-2017,test,1333,1,0.0
+Cresci-2017,test,1334,0,0.0
+Cresci-2017,test,1335,1,0.0
+Cresci-2017,test,1336,1,0.0
+Cresci-2017,test,1337,0,0.0
+Cresci-2017,test,1338,0,0.0
+Cresci-2017,test,1339,1,0.0
+Cresci-2017,test,1340,1,0.0
+Cresci-2017,test,1341,1,0.0
+Cresci-2017,test,1342,1,0.0
+Cresci-2017,test,1343,0,0.0
+Cresci-2017,test,1344,0,0.0
+Cresci-2017,test,1345,0,0.0
+Cresci-2017,test,1346,1,0.0
+Cresci-2017,test,1347,1,0.0
+Cresci-2017,test,1348,0,0.0
+Cresci-2017,test,1349,0,0.0
+Cresci-2017,test,1350,1,0.0
+Cresci-2017,test,1351,1,0.0
+Cresci-2017,test,1352,1,0.0
+Cresci-2017,test,1353,1,0.0
+Cresci-2017,test,1354,0,0.0
+Cresci-2017,test,1355,1,0.0
+Cresci-2017,test,1356,1,0.0
+Cresci-2017,test,1357,0,0.0
+Cresci-2017,test,1358,0,0.0
+Cresci-2017,test,1359,0,0.017986
+Cresci-2017,test,1360,1,0.0
+Cresci-2017,test,1361,1,0.0
+Cresci-2017,test,1362,0,0.0
+Cresci-2017,test,1363,1,0.0
+Cresci-2017,test,1364,1,0.0
+Cresci-2017,test,1365,1,0.0
+Cresci-2017,test,1366,0,0.0
+Cresci-2017,test,1367,1,0.0
+Cresci-2017,test,1368,1,0.0
+Cresci-2017,test,1369,1,0.0
+Cresci-2017,test,1370,1,0.607663
+Cresci-2017,test,1371,1,0.0
+Cresci-2017,test,1372,1,0.0
+Cresci-2017,test,1373,1,0.0
+Cresci-2017,test,1374,0,0.0
+Cresci-2017,test,1375,1,0.0
+Cresci-2017,test,1376,1,0.0
+Cresci-2017,test,1377,1,0.0
+Cresci-2017,test,1378,1,0.0
+Cresci-2017,test,1379,0,0.0
+Cresci-2017,test,1380,0,0.0
+Cresci-2017,test,1381,1,0.0
+Cresci-2017,test,1382,1,0.0
+Cresci-2017,test,1383,0,0.0
+Cresci-2017,test,1384,1,0.0
+Cresci-2017,test,1385,1,0.0
+Cresci-2017,test,1386,0,0.0
+Cresci-2017,test,1387,1,0.0
+Cresci-2017,test,1388,1,0.0
+Cresci-2017,test,1389,1,0.0
+Cresci-2017,test,1390,1,0.003824
+Cresci-2017,test,1391,1,0.0
+Cresci-2017,test,1392,0,0.0
+Cresci-2017,test,1393,1,0.212069
+Cresci-2017,test,1394,0,0.0
+Cresci-2017,test,1395,0,0.0
+Cresci-2017,test,1396,1,0.0
+Cresci-2017,test,1397,1,0.0
+Cresci-2017,test,1398,1,0.0
+Cresci-2017,test,1399,1,0.0
+Cresci-2017,test,1400,1,0.0
+Cresci-2017,test,1401,1,0.0
+Cresci-2017,test,1402,1,0.0
+Cresci-2017,test,1403,1,0.0
+Cresci-2017,test,1404,1,1e-06
+Cresci-2017,test,1405,1,0.0
+Cresci-2017,test,1406,1,0.0
+Cresci-2017,test,1407,1,0.0
+Cresci-2017,test,1408,0,0.0
+Cresci-2017,test,1409,1,0.0
+Cresci-2017,test,1410,1,0.0
+Cresci-2017,test,1411,1,0.0
+Cresci-2017,test,1412,1,0.0
+Cresci-2017,test,1413,0,0.0
+Cresci-2017,val_sample,0,1,0.0
+Cresci-2017,val_sample,1,1,0.0
+Cresci-2017,val_sample,2,1,0.0
+Cresci-2017,val_sample,3,1,0.0
+Cresci-2017,val_sample,4,0,0.0
+Cresci-2017,val_sample,5,1,1.2e-05
+Cresci-2017,val_sample,6,1,0.0
+Cresci-2017,val_sample,7,0,0.0
+Cresci-2017,val_sample,8,1,0.0
+Cresci-2017,val_sample,9,1,0.0
+Cresci-2017,val_sample,10,1,0.0
+Cresci-2017,val_sample,11,1,0.989672
+Cresci-2017,val_sample,12,1,0.0
+Cresci-2017,val_sample,13,1,0.0
+Cresci-2017,val_sample,14,1,0.0
+Cresci-2017,val_sample,15,1,1e-06
+Cresci-2017,val_sample,16,1,0.0
+Cresci-2017,val_sample,17,1,0.0
+Cresci-2017,val_sample,18,1,0.0
+Cresci-2017,val_sample,19,1,0.0
+Cresci-2017,val_sample,20,0,0.0
+Cresci-2017,val_sample,21,1,0.0
+Cresci-2017,val_sample,22,1,0.0
+Cresci-2017,val_sample,23,1,0.0
+Cresci-2017,val_sample,24,1,0.0
+Cresci-2017,val_sample,25,1,0.0
+Cresci-2017,val_sample,26,1,0.0
+Cresci-2017,val_sample,27,1,0.0
+Cresci-2017,val_sample,28,1,0.0
+Cresci-2017,val_sample,29,1,0.999851
+Cresci-2017,val_sample,30,1,0.0
+Cresci-2017,val_sample,31,1,0.0
+Cresci-2017,val_sample,32,0,0.0
+Cresci-2017,val_sample,33,1,0.0
+Cresci-2017,val_sample,34,1,0.0
+Cresci-2017,val_sample,35,0,0.0
+Cresci-2017,val_sample,36,1,0.0
+Cresci-2017,val_sample,37,1,0.0
+Cresci-2017,val_sample,38,1,0.0
+Cresci-2017,val_sample,39,1,1e-06
+Cresci-2017,val_sample,40,1,0.0
+Cresci-2017,val_sample,41,1,0.0
+Cresci-2017,val_sample,42,1,0.0
+Cresci-2017,val_sample,43,0,0.0
+Cresci-2017,val_sample,44,1,0.0
+Cresci-2017,val_sample,45,1,0.0
+Cresci-2017,val_sample,46,1,0.0
+Cresci-2017,val_sample,47,1,0.0
+Cresci-2017,val_sample,48,0,0.0
+Cresci-2017,val_sample,49,1,0.0
+Cresci-2017,val_sample,50,0,0.0
+Cresci-2017,val_sample,51,1,0.0
+Cresci-2017,val_sample,52,1,0.0
+Cresci-2017,val_sample,53,1,0.0
+Cresci-2017,val_sample,54,1,0.0
+Cresci-2017,val_sample,55,1,0.0
+Cresci-2017,val_sample,56,0,0.0
+Cresci-2017,val_sample,57,0,0.0
+Cresci-2017,val_sample,58,0,0.0
+Cresci-2017,val_sample,59,1,0.0
+Cresci-2017,val_sample,60,1,0.0
+Cresci-2017,val_sample,61,0,0.0
+Cresci-2017,val_sample,62,1,0.0
+Cresci-2017,val_sample,63,1,0.0
+Cresci-2017,val_sample,64,1,0.0
+Cresci-2017,val_sample,65,1,0.0
+Cresci-2017,val_sample,66,1,0.0
+Cresci-2017,val_sample,67,1,0.0
+Cresci-2017,val_sample,68,1,0.0
+Cresci-2017,val_sample,69,1,0.0
+Cresci-2017,val_sample,70,1,0.0
+Cresci-2017,val_sample,71,1,0.0
+Cresci-2017,val_sample,72,1,0.0
+Cresci-2017,val_sample,73,0,0.0
+Cresci-2017,val_sample,74,1,0.0
+Cresci-2017,val_sample,75,0,0.0
+Cresci-2017,val_sample,76,1,0.0
+Cresci-2017,val_sample,77,0,0.0
+Cresci-2017,val_sample,78,1,0.0
+Cresci-2017,val_sample,79,1,0.0
+Cresci-2017,val_sample,80,0,0.0
+Cresci-2017,val_sample,81,1,0.0
+Cresci-2017,val_sample,82,1,0.0
+Cresci-2017,val_sample,83,1,0.0
+Cresci-2017,val_sample,84,0,0.0
+Cresci-2017,val_sample,85,1,0.0
+Cresci-2017,val_sample,86,0,0.0
+Cresci-2017,val_sample,87,0,0.0
+Cresci-2017,val_sample,88,1,0.0
+Cresci-2017,val_sample,89,1,0.0
+Cresci-2017,val_sample,90,1,0.0
+Cresci-2017,val_sample,91,1,0.173288
+Cresci-2017,val_sample,92,0,0.0
+Cresci-2017,val_sample,93,0,0.0
+Cresci-2017,val_sample,94,1,0.0
+Cresci-2017,val_sample,95,1,0.0
+Cresci-2017,val_sample,96,1,0.0
+Cresci-2017,val_sample,97,1,0.0
+Cresci-2017,val_sample,98,1,0.0
+Cresci-2017,val_sample,99,0,0.0
+Cresci-2017,val_sample,100,1,0.0
+Cresci-2017,val_sample,101,1,0.0
+Cresci-2017,val_sample,102,1,0.0
+Cresci-2017,val_sample,103,0,0.0
+Cresci-2017,val_sample,104,1,0.0
+Cresci-2017,val_sample,105,1,0.0
+Cresci-2017,val_sample,106,1,0.0
+Cresci-2017,val_sample,107,1,0.0
+Cresci-2017,val_sample,108,1,0.0
+Cresci-2017,val_sample,109,1,0.0
+Cresci-2017,val_sample,110,0,0.0
+Cresci-2017,val_sample,111,1,0.0
+Cresci-2017,val_sample,112,0,0.0
+Cresci-2017,val_sample,113,1,0.0
+Cresci-2017,val_sample,114,1,0.00506
+Cresci-2017,val_sample,115,1,0.0
+Cresci-2017,val_sample,116,0,0.0
+Cresci-2017,val_sample,117,1,1.2e-05
+Cresci-2017,val_sample,118,1,0.0
+Cresci-2017,val_sample,119,0,0.0
+Cresci-2017,val_sample,120,1,0.0
+Cresci-2017,val_sample,121,1,0.000488
+Cresci-2017,val_sample,122,0,0.0
+Cresci-2017,val_sample,123,1,0.0
+Cresci-2017,val_sample,124,1,0.0
+Cresci-2017,val_sample,125,1,0.0
+Cresci-2017,val_sample,126,1,0.0
+Cresci-2017,val_sample,127,1,0.002981
+Cresci-2017,val_sample,128,1,0.0
+Cresci-2017,val_sample,129,1,0.0
+Cresci-2017,val_sample,130,1,0.0
+Cresci-2017,val_sample,131,1,0.0
+Cresci-2017,val_sample,132,1,0.0
+Cresci-2017,val_sample,133,1,0.0
+Cresci-2017,val_sample,134,1,0.0
+Cresci-2017,val_sample,135,0,0.0
+Cresci-2017,val_sample,136,1,0.0
+Cresci-2017,val_sample,137,1,0.0
+Cresci-2017,val_sample,138,1,0.0
+Cresci-2017,val_sample,139,1,2e-06
+Cresci-2017,val_sample,140,0,0.0
+Cresci-2017,val_sample,141,1,0.0
+Cresci-2017,val_sample,142,1,0.0
+Cresci-2017,val_sample,143,1,0.0
+Cresci-2017,val_sample,144,0,0.0
+Cresci-2017,val_sample,145,0,0.0
+Cresci-2017,val_sample,146,1,0.0
+Cresci-2017,val_sample,147,1,0.0
+Cresci-2017,val_sample,148,1,0.0
+Cresci-2017,val_sample,149,0,0.0
+Cresci-2017,val_sample,150,0,0.0
+Cresci-2017,val_sample,151,1,0.0
+Cresci-2017,val_sample,152,1,0.0
+Cresci-2017,val_sample,153,1,0.0
+Cresci-2017,val_sample,154,1,0.0
+Cresci-2017,val_sample,155,1,0.0
+Cresci-2017,val_sample,156,1,0.0
+Cresci-2017,val_sample,157,1,0.0
+Cresci-2017,val_sample,158,1,0.0
+Cresci-2017,val_sample,159,0,0.0
+Cresci-2017,val_sample,160,1,0.0
+Cresci-2017,val_sample,161,0,0.0
+Cresci-2017,val_sample,162,1,0.0
+Cresci-2017,val_sample,163,1,0.0
+Cresci-2017,val_sample,164,1,0.0
+Cresci-2017,val_sample,165,1,0.0
+Cresci-2017,val_sample,166,1,0.0
+Cresci-2017,val_sample,167,1,0.0
+Cresci-2017,val_sample,168,0,0.0
+Cresci-2017,val_sample,169,0,0.0
+Cresci-2017,val_sample,170,0,0.0
+Cresci-2017,val_sample,171,1,0.0
+Cresci-2017,val_sample,172,1,0.0
+Cresci-2017,val_sample,173,1,0.0
+Cresci-2017,val_sample,174,1,0.0
+Cresci-2017,val_sample,175,1,0.0
+Cresci-2017,val_sample,176,1,0.0
+Cresci-2017,val_sample,177,1,0.0
+Cresci-2017,val_sample,178,1,0.0
+Cresci-2017,val_sample,179,1,0.0
+Cresci-2017,val_sample,180,1,0.0
+Cresci-2017,val_sample,181,1,2e-05
+Cresci-2017,val_sample,182,1,0.0
+Cresci-2017,val_sample,183,0,0.0
+Cresci-2017,val_sample,184,1,0.0
+Cresci-2017,val_sample,185,0,0.0
+Cresci-2017,val_sample,186,1,0.0
+Cresci-2017,val_sample,187,1,0.0
+Cresci-2017,val_sample,188,1,0.0
+Cresci-2017,val_sample,189,1,0.0
+Cresci-2017,val_sample,190,1,0.0
+Cresci-2017,val_sample,191,1,0.0
+Cresci-2017,val_sample,192,0,0.0
+Cresci-2017,val_sample,193,1,0.0
+Cresci-2017,val_sample,194,1,0.0
+Cresci-2017,val_sample,195,0,0.0
+Cresci-2017,val_sample,196,1,0.0
+Cresci-2017,val_sample,197,1,0.0
+Cresci-2017,val_sample,198,1,0.0
+Cresci-2017,val_sample,199,1,0.0
+Cresci-2017,val_sample,200,1,0.0
+Cresci-2017,val_sample,201,0,0.0
+Cresci-2017,val_sample,202,1,0.0
+Cresci-2017,val_sample,203,0,0.0
+Cresci-2017,val_sample,204,1,0.0
+Cresci-2017,val_sample,205,0,0.0
+Cresci-2017,val_sample,206,0,0.0
+Cresci-2017,val_sample,207,0,0.0
+Cresci-2017,val_sample,208,1,0.0
+Cresci-2017,val_sample,209,0,0.0
+Cresci-2017,val_sample,210,1,0.0
+Cresci-2017,val_sample,211,1,0.0
+Cresci-2017,val_sample,212,1,0.997199
+Cresci-2017,val_sample,213,1,0.0
+Cresci-2017,val_sample,214,1,0.0
+Cresci-2017,val_sample,215,1,0.0
+Cresci-2017,val_sample,216,1,0.0
+Cresci-2017,val_sample,217,0,0.0
+Cresci-2017,val_sample,218,0,0.0
+Cresci-2017,val_sample,219,1,0.0
+Cresci-2017,val_sample,220,1,0.0
+Cresci-2017,val_sample,221,1,0.0
+Cresci-2017,val_sample,222,0,0.0
+Cresci-2017,val_sample,223,0,0.0
+Cresci-2017,val_sample,224,1,0.0
+Cresci-2017,val_sample,225,1,0.0
+Cresci-2017,val_sample,226,1,0.0
+Cresci-2017,val_sample,227,1,0.0
+Cresci-2017,val_sample,228,0,0.0
+Cresci-2017,val_sample,229,1,0.0
+Cresci-2017,val_sample,230,1,0.0
+Cresci-2017,val_sample,231,1,0.0
+Cresci-2017,val_sample,232,1,0.0
+Cresci-2017,val_sample,233,0,0.0
+Cresci-2017,val_sample,234,0,0.0
+Cresci-2017,val_sample,235,1,0.0
+Cresci-2017,val_sample,236,1,0.0
+Cresci-2017,val_sample,237,1,0.0
+Cresci-2017,val_sample,238,1,0.99903
+Cresci-2017,val_sample,239,1,0.0
+Cresci-2017,val_sample,240,1,0.0
+Cresci-2017,val_sample,241,1,0.0
+Cresci-2017,val_sample,242,1,0.0
+Cresci-2017,val_sample,243,1,0.0
+Cresci-2017,val_sample,244,0,0.0
+Cresci-2017,val_sample,245,0,0.0
+Cresci-2017,val_sample,246,1,0.0
+Cresci-2017,val_sample,247,1,0.0
+Cresci-2017,val_sample,248,1,0.0
+Cresci-2017,val_sample,249,1,7.5e-05
+Cresci-2017,val_sample,250,1,0.0
+Cresci-2017,val_sample,251,0,0.0
+Cresci-2017,val_sample,252,1,0.0
+Cresci-2017,val_sample,253,1,0.0
+Cresci-2017,val_sample,254,1,0.0
+Cresci-2017,val_sample,255,1,0.029312
+Cresci-2017,val_sample,256,0,0.0
+Cresci-2017,val_sample,257,1,0.0
+Cresci-2017,val_sample,258,1,0.0
+Cresci-2017,val_sample,259,0,0.0
+Cresci-2017,val_sample,260,1,0.0
+Cresci-2017,val_sample,261,1,0.0
+Cresci-2017,val_sample,262,1,0.0
+Cresci-2017,val_sample,263,1,0.0
+Cresci-2017,val_sample,264,1,0.0
+Cresci-2017,val_sample,265,0,0.0
+Cresci-2017,val_sample,266,1,0.0
+Cresci-2017,val_sample,267,1,0.0
+Cresci-2017,val_sample,268,1,0.0
+Cresci-2017,val_sample,269,1,0.0
+Cresci-2017,val_sample,270,0,0.0
+Cresci-2017,val_sample,271,1,0.0
+Cresci-2017,val_sample,272,1,0.0
+Cresci-2017,val_sample,273,1,0.0
+Cresci-2017,val_sample,274,1,0.0
+Cresci-2017,val_sample,275,1,0.0
+Cresci-2017,val_sample,276,1,0.000488
+Cresci-2017,val_sample,277,1,0.031144
+Cresci-2017,val_sample,278,1,0.0
+Cresci-2017,val_sample,279,1,0.0
+Cresci-2017,val_sample,280,1,0.0
+Cresci-2017,val_sample,281,1,0.0
+Cresci-2017,val_sample,282,0,0.0
+Cresci-2017,val_sample,283,1,0.0
+Cresci-2017,val_sample,284,1,0.0
+Cresci-2017,val_sample,285,1,0.0
+Cresci-2017,val_sample,286,0,0.0
+Cresci-2017,val_sample,287,0,0.0
+Cresci-2017,val_sample,288,1,0.0
+Cresci-2017,val_sample,289,1,0.392337
+Cresci-2017,val_sample,290,1,0.0
+Cresci-2017,val_sample,291,1,0.0
+Cresci-2017,val_sample,292,0,0.0
+Cresci-2017,val_sample,293,0,0.0
+Cresci-2017,val_sample,294,1,0.0
+Cresci-2017,val_sample,295,1,0.0
+Cresci-2017,val_sample,296,1,0.0
+Cresci-2017,val_sample,297,1,0.0
+Cresci-2017,val_sample,298,0,0.0
+Cresci-2017,val_sample,299,0,0.0
+Cresci-2017,val_sample,300,1,0.0
+Cresci-2017,val_sample,301,1,0.0
+Cresci-2017,val_sample,302,1,0.0
+Cresci-2017,val_sample,303,1,0.0
+Cresci-2017,val_sample,304,1,7e-06
+Cresci-2017,val_sample,305,1,0.0
+Cresci-2017,val_sample,306,1,0.0
+Cresci-2017,val_sample,307,1,0.0
+Cresci-2017,val_sample,308,1,0.0
+Cresci-2017,val_sample,309,0,0.0
+Cresci-2017,val_sample,310,1,0.0
+Cresci-2017,val_sample,311,1,0.0
+Cresci-2017,val_sample,312,1,0.0
+Cresci-2017,val_sample,313,0,0.0
+Cresci-2017,val_sample,314,1,0.0
+Cresci-2017,val_sample,315,0,0.0
+Cresci-2017,val_sample,316,0,0.0
+Cresci-2017,val_sample,317,1,0.0
+Cresci-2017,val_sample,318,1,0.0
+Cresci-2017,val_sample,319,1,0.0
+Cresci-2017,val_sample,320,1,0.0
+Cresci-2017,val_sample,321,1,0.0
+Cresci-2017,val_sample,322,1,0.0
+Cresci-2017,val_sample,323,1,0.0
+Cresci-2017,val_sample,324,1,0.0
+Cresci-2017,val_sample,325,1,0.0
+Cresci-2017,val_sample,326,1,0.0
+Cresci-2017,val_sample,327,1,0.0
+Cresci-2017,val_sample,328,1,7e-06
+Cresci-2017,val_sample,329,1,0.0
+Cresci-2017,val_sample,330,0,0.0
+Cresci-2017,val_sample,331,1,0.0
+Cresci-2017,val_sample,332,0,0.0
+Cresci-2017,val_sample,333,0,0.0
+Cresci-2017,val_sample,334,1,0.0
+Cresci-2017,val_sample,335,1,0.0
+Cresci-2017,val_sample,336,1,0.0
+Cresci-2017,val_sample,337,0,0.0
+Cresci-2017,val_sample,338,0,0.0
+Cresci-2017,val_sample,339,1,0.0
+Cresci-2017,val_sample,340,0,1.5e-05
+Cresci-2017,val_sample,341,0,0.0
+Cresci-2017,val_sample,342,1,0.0
+Cresci-2017,val_sample,343,0,0.0
+Cresci-2017,val_sample,344,0,0.0
+Cresci-2017,val_sample,345,1,0.007577
+Cresci-2017,val_sample,346,1,0.0
+Cresci-2017,val_sample,347,1,0.0
+Cresci-2017,val_sample,348,1,0.0
+Cresci-2017,val_sample,349,0,0.0
+Cresci-2017,val_sample,350,1,0.0
+Cresci-2017,val_sample,351,0,0.0
+Cresci-2017,val_sample,352,0,0.0
+Cresci-2017,val_sample,353,0,0.0
+Cresci-2017,val_sample,354,1,0.0
+Cresci-2017,val_sample,355,1,0.0
+Cresci-2017,val_sample,356,1,0.0
+Cresci-2017,val_sample,357,1,0.0
+Cresci-2017,val_sample,358,1,0.0
+Cresci-2017,val_sample,359,1,0.0
+Cresci-2017,val_sample,360,1,0.015906
+Cresci-2017,val_sample,361,1,0.0
+Cresci-2017,val_sample,362,1,0.0
+Cresci-2017,val_sample,363,1,0.0
+Cresci-2017,val_sample,364,1,0.0
+Cresci-2017,val_sample,365,1,0.0
+Cresci-2017,val_sample,366,1,0.0
+Cresci-2017,val_sample,367,1,0.0
+Cresci-2017,val_sample,368,1,9.6e-05
+Cresci-2017,val_sample,369,1,0.0
+Cresci-2017,val_sample,370,0,0.0
+Cresci-2017,val_sample,371,0,0.0
+Cresci-2017,val_sample,372,1,0.0
+Cresci-2017,val_sample,373,1,0.0
+Cresci-2017,val_sample,374,1,0.0
+Cresci-2017,val_sample,375,1,0.0
+Cresci-2017,val_sample,376,1,0.0
+Cresci-2017,val_sample,377,1,0.0
+Cresci-2017,val_sample,378,1,0.0
+Cresci-2017,val_sample,379,1,0.0
+Cresci-2017,val_sample,380,1,0.0
+Cresci-2017,val_sample,381,1,0.0
+Cresci-2017,val_sample,382,0,0.0
+Cresci-2017,val_sample,383,1,0.0
+Cresci-2017,val_sample,384,1,0.0
+Cresci-2017,val_sample,385,1,0.0
+Cresci-2017,val_sample,386,1,0.0
+Cresci-2017,val_sample,387,1,0.0
+Cresci-2017,val_sample,388,1,0.0
+Cresci-2017,val_sample,389,0,0.0
+Cresci-2017,val_sample,390,1,0.0
+Cresci-2017,val_sample,391,0,0.0
+Cresci-2017,val_sample,392,0,0.0
+Cresci-2017,val_sample,393,1,0.0
+Cresci-2017,val_sample,394,1,0.0
+Cresci-2017,val_sample,395,1,0.0
+Cresci-2017,val_sample,396,1,0.0
+Cresci-2017,val_sample,397,1,0.0
+Cresci-2017,val_sample,398,1,0.0
+Cresci-2017,val_sample,399,1,0.0
+Cresci-2017,val_sample,400,1,0.0
+Cresci-2017,val_sample,401,0,0.0
+Cresci-2017,val_sample,402,1,0.0
+Cresci-2017,val_sample,403,0,0.0
+Cresci-2017,val_sample,404,0,0.0
+Cresci-2017,val_sample,405,1,0.0
+Cresci-2017,val_sample,406,1,0.0
+Cresci-2017,val_sample,407,0,0.0
+Cresci-2017,val_sample,408,1,0.0
+Cresci-2017,val_sample,409,1,0.0
+Cresci-2017,val_sample,410,0,0.0
+Cresci-2017,val_sample,411,1,0.0
+Cresci-2017,val_sample,412,1,0.0
+Cresci-2017,val_sample,413,1,0.0
+Cresci-2017,val_sample,414,1,0.0
+Cresci-2017,val_sample,415,1,0.0
+Cresci-2017,val_sample,416,1,1e-06
+Cresci-2017,val_sample,417,0,0.0
+Cresci-2017,val_sample,418,1,0.0
+Cresci-2017,val_sample,419,0,0.0
+Cresci-2017,val_sample,420,0,0.0
+Cresci-2017,val_sample,421,1,0.0
+Cresci-2017,val_sample,422,1,0.0
+Cresci-2017,val_sample,423,1,0.0
+Cresci-2017,val_sample,424,1,0.0
+Cresci-2017,val_sample,425,1,0.0
+Cresci-2017,val_sample,426,1,0.0
+Cresci-2017,val_sample,427,1,0.0
+Cresci-2017,val_sample,428,1,0.0
+Cresci-2017,val_sample,429,1,0.0
+Cresci-2017,val_sample,430,0,0.0
+Cresci-2017,val_sample,431,1,0.056652
+Cresci-2017,val_sample,432,1,0.0
+Cresci-2017,val_sample,433,0,0.0
+Cresci-2017,val_sample,434,1,0.0
+Cresci-2017,val_sample,435,1,0.0
+Cresci-2017,val_sample,436,0,0.0
+Cresci-2017,val_sample,437,1,0.0
+Cresci-2017,val_sample,438,1,0.0
+Cresci-2017,val_sample,439,1,0.0
+Cresci-2017,val_sample,440,1,0.909907
+Cresci-2017,val_sample,441,1,0.0
+Cresci-2017,val_sample,442,0,0.0
+Cresci-2017,val_sample,443,1,0.0
+Cresci-2017,val_sample,444,0,0.0
+Cresci-2017,val_sample,445,1,0.0
+Cresci-2017,val_sample,446,0,0.0
+Cresci-2017,val_sample,447,0,0.0
+Cresci-2017,val_sample,448,1,0.0
+Cresci-2017,val_sample,449,1,0.0
+Cresci-2017,val_sample,450,0,3e-06
+Cresci-2017,val_sample,451,1,0.0
+Cresci-2017,val_sample,452,1,0.0
+Cresci-2017,val_sample,453,0,0.0
+Cresci-2017,val_sample,454,0,0.0
+Cresci-2017,val_sample,455,1,0.0
+Cresci-2017,val_sample,456,1,0.0
+Cresci-2017,val_sample,457,1,0.0
+Cresci-2017,val_sample,458,1,0.0
+Cresci-2017,val_sample,459,0,0.0
+Cresci-2017,val_sample,460,1,0.0
+Cresci-2017,val_sample,461,1,0.0
+Cresci-2017,val_sample,462,1,0.0
+Cresci-2017,val_sample,463,1,0.0
+Cresci-2017,val_sample,464,1,0.0
+Cresci-2017,val_sample,465,1,0.0
+Cresci-2017,val_sample,466,1,0.0
+Cresci-2017,val_sample,467,1,0.0
+Cresci-2017,val_sample,468,1,0.0
+Cresci-2017,val_sample,469,1,0.0
+Cresci-2017,val_sample,470,0,0.0
+Cresci-2017,val_sample,471,1,0.0
+Cresci-2017,val_sample,472,1,0.0
+Cresci-2017,val_sample,473,0,0.0
+Cresci-2017,val_sample,474,1,0.999967
+Cresci-2017,val_sample,475,1,0.0
+Cresci-2017,val_sample,476,1,0.0
+Cresci-2017,val_sample,477,1,1e-06
+Cresci-2017,val_sample,478,1,0.0
+Cresci-2017,val_sample,479,1,0.0
+Cresci-2017,val_sample,480,0,0.0
+Cresci-2017,val_sample,481,1,0.0
+Cresci-2017,val_sample,482,1,0.0
+Cresci-2017,val_sample,483,1,0.0
+Cresci-2017,val_sample,484,1,0.0
+Cresci-2017,val_sample,485,1,0.0
+Cresci-2017,val_sample,486,1,0.0
+Cresci-2017,val_sample,487,1,0.0
+Cresci-2017,val_sample,488,1,0.0
+Cresci-2017,val_sample,489,1,0.0
+Cresci-2017,val_sample,490,0,0.0
+Cresci-2017,val_sample,491,1,0.0
+Cresci-2017,val_sample,492,1,0.0
+Cresci-2017,val_sample,493,1,0.0
+Cresci-2017,val_sample,494,0,0.0
+Cresci-2017,val_sample,495,0,0.0
+Cresci-2017,val_sample,496,1,4e-05
+Cresci-2017,val_sample,497,0,0.0
+Cresci-2017,val_sample,498,1,0.0
+Cresci-2017,val_sample,499,0,0.0
+TwiBot-20,test,0,1,0.0
+TwiBot-20,test,1,0,0.0
+TwiBot-20,test,2,0,0.0
+TwiBot-20,test,3,1,0.0
+TwiBot-20,test,4,0,0.0
+TwiBot-20,test,5,0,0.0
+TwiBot-20,test,6,0,0.0
+TwiBot-20,test,7,0,0.0
+TwiBot-20,test,8,0,0.0
+TwiBot-20,test,9,1,0.0
+TwiBot-20,test,10,0,0.0
+TwiBot-20,test,11,0,0.0
+TwiBot-20,test,12,0,0.0
+TwiBot-20,test,13,1,0.0
+TwiBot-20,test,14,1,0.0
+TwiBot-20,test,15,0,0.0
+TwiBot-20,test,16,0,0.0
+TwiBot-20,test,17,1,0.0
+TwiBot-20,test,18,1,0.0
+TwiBot-20,test,19,1,0.0
+TwiBot-20,test,20,1,0.0
+TwiBot-20,test,21,0,0.0
+TwiBot-20,test,22,0,0.0
+TwiBot-20,test,23,0,0.0
+TwiBot-20,test,24,1,0.0
+TwiBot-20,test,25,0,0.0
+TwiBot-20,test,26,0,0.0
+TwiBot-20,test,27,0,0.0
+TwiBot-20,test,28,1,0.0
+TwiBot-20,test,29,0,0.0
+TwiBot-20,test,30,0,0.0
+TwiBot-20,test,31,0,0.0
+TwiBot-20,test,32,0,0.0
+TwiBot-20,test,33,0,0.0
+TwiBot-20,test,34,0,0.0
+TwiBot-20,test,35,0,0.0
+TwiBot-20,test,36,0,0.0
+TwiBot-20,test,37,0,0.0
+TwiBot-20,test,38,0,0.0
+TwiBot-20,test,39,0,0.0
+TwiBot-20,test,40,0,0.0
+TwiBot-20,test,41,0,0.0
+TwiBot-20,test,42,0,0.0
+TwiBot-20,test,43,0,0.0
+TwiBot-20,test,44,0,0.0
+TwiBot-20,test,45,0,0.0
+TwiBot-20,test,46,1,0.0
+TwiBot-20,test,47,0,0.0
+TwiBot-20,test,48,0,0.0
+TwiBot-20,test,49,1,0.0
+TwiBot-20,test,50,0,0.0
+TwiBot-20,test,51,0,0.0
+TwiBot-20,test,52,0,0.0
+TwiBot-20,test,53,0,0.0
+TwiBot-20,test,54,0,0.0
+TwiBot-20,test,55,1,0.0
+TwiBot-20,test,56,1,0.0
+TwiBot-20,test,57,0,0.0
+TwiBot-20,test,58,0,0.0
+TwiBot-20,test,59,1,0.0
+TwiBot-20,test,60,1,0.0
+TwiBot-20,test,61,0,0.0
+TwiBot-20,test,62,0,0.0
+TwiBot-20,test,63,1,0.0
+TwiBot-20,test,64,1,0.0
+TwiBot-20,test,65,0,0.0
+TwiBot-20,test,66,0,0.0
+TwiBot-20,test,67,0,0.0
+TwiBot-20,test,68,1,0.0
+TwiBot-20,test,69,0,0.0
+TwiBot-20,test,70,1,0.0
+TwiBot-20,test,71,0,0.0
+TwiBot-20,test,72,0,0.0
+TwiBot-20,test,73,0,0.0
+TwiBot-20,test,74,1,0.0
+TwiBot-20,test,75,1,0.0
+TwiBot-20,test,76,0,0.0
+TwiBot-20,test,77,0,0.0
+TwiBot-20,test,78,1,0.0
+TwiBot-20,test,79,0,0.0
+TwiBot-20,test,80,1,0.0
+TwiBot-20,test,81,1,0.0
+TwiBot-20,test,82,0,0.0
+TwiBot-20,test,83,0,0.0
+TwiBot-20,test,84,0,0.0
+TwiBot-20,test,85,1,0.0
+TwiBot-20,test,86,1,0.0
+TwiBot-20,test,87,1,0.0
+TwiBot-20,test,88,1,0.0
+TwiBot-20,test,89,0,0.0
+TwiBot-20,test,90,0,0.0
+TwiBot-20,test,91,0,0.0
+TwiBot-20,test,92,1,0.0
+TwiBot-20,test,93,0,0.0
+TwiBot-20,test,94,0,0.0
+TwiBot-20,test,95,0,0.0
+TwiBot-20,test,96,1,0.0
+TwiBot-20,test,97,0,0.0
+TwiBot-20,test,98,0,0.0
+TwiBot-20,test,99,0,0.0
+TwiBot-20,test,100,1,0.0
+TwiBot-20,test,101,0,0.0
+TwiBot-20,test,102,0,0.0
+TwiBot-20,test,103,0,0.0
+TwiBot-20,test,104,0,0.0
+TwiBot-20,test,105,1,0.999997
+TwiBot-20,test,106,1,0.0
+TwiBot-20,test,107,1,0.0
+TwiBot-20,test,108,0,0.0
+TwiBot-20,test,109,0,0.0
+TwiBot-20,test,110,1,0.0
+TwiBot-20,test,111,0,0.0
+TwiBot-20,test,112,1,0.0
+TwiBot-20,test,113,0,0.0
+TwiBot-20,test,114,1,0.0
+TwiBot-20,test,115,1,0.0
+TwiBot-20,test,116,0,0.0
+TwiBot-20,test,117,0,0.0
+TwiBot-20,test,118,1,0.0
+TwiBot-20,test,119,0,0.0
+TwiBot-20,test,120,0,0.0
+TwiBot-20,test,121,1,0.0
+TwiBot-20,test,122,1,0.0
+TwiBot-20,test,123,1,0.0
+TwiBot-20,test,124,0,0.0
+TwiBot-20,test,125,1,0.0
+TwiBot-20,test,126,0,0.0
+TwiBot-20,test,127,0,0.0
+TwiBot-20,test,128,1,0.0
+TwiBot-20,test,129,1,0.0
+TwiBot-20,test,130,1,0.0
+TwiBot-20,test,131,0,0.0
+TwiBot-20,test,132,1,0.0
+TwiBot-20,test,133,0,0.0
+TwiBot-20,test,134,0,0.0
+TwiBot-20,test,135,0,0.0
+TwiBot-20,test,136,0,0.0
+TwiBot-20,test,137,0,0.0
+TwiBot-20,test,138,1,0.0
+TwiBot-20,test,139,0,0.0
+TwiBot-20,test,140,0,0.0
+TwiBot-20,test,141,1,0.0
+TwiBot-20,test,142,0,0.0
+TwiBot-20,test,143,1,0.0
+TwiBot-20,test,144,0,0.0
+TwiBot-20,test,145,1,0.0
+TwiBot-20,test,146,0,0.0
+TwiBot-20,test,147,1,0.0
+TwiBot-20,test,148,1,0.0
+TwiBot-20,test,149,0,0.0
+TwiBot-20,test,150,1,0.0
+TwiBot-20,test,151,0,0.0
+TwiBot-20,test,152,0,0.0
+TwiBot-20,test,153,0,0.0
+TwiBot-20,test,154,1,0.0
+TwiBot-20,test,155,0,0.0
+TwiBot-20,test,156,1,0.0
+TwiBot-20,test,157,1,0.0
+TwiBot-20,test,158,1,1e-06
+TwiBot-20,test,159,0,0.0
+TwiBot-20,test,160,1,0.0
+TwiBot-20,test,161,0,0.0
+TwiBot-20,test,162,1,0.0
+TwiBot-20,test,163,1,0.0
+TwiBot-20,test,164,0,0.0
+TwiBot-20,test,165,0,0.0
+TwiBot-20,test,166,0,0.0
+TwiBot-20,test,167,1,0.0
+TwiBot-20,test,168,0,0.0
+TwiBot-20,test,169,1,0.0
+TwiBot-20,test,170,1,0.0
+TwiBot-20,test,171,0,0.0
+TwiBot-20,test,172,0,0.0
+TwiBot-20,test,173,0,0.0
+TwiBot-20,test,174,1,0.0
+TwiBot-20,test,175,0,0.0
+TwiBot-20,test,176,0,0.0
+TwiBot-20,test,177,0,0.0
+TwiBot-20,test,178,1,0.0
+TwiBot-20,test,179,1,0.0
+TwiBot-20,test,180,1,0.0
+TwiBot-20,test,181,1,0.0
+TwiBot-20,test,182,0,0.0
+TwiBot-20,test,183,0,0.0
+TwiBot-20,test,184,1,0.0
+TwiBot-20,test,185,0,0.0
+TwiBot-20,test,186,0,0.0
+TwiBot-20,test,187,0,0.0
+TwiBot-20,test,188,0,0.0
+TwiBot-20,test,189,0,0.0
+TwiBot-20,test,190,0,0.0
+TwiBot-20,test,191,1,0.0
+TwiBot-20,test,192,1,0.0
+TwiBot-20,test,193,1,0.0
+TwiBot-20,test,194,0,0.0
+TwiBot-20,test,195,0,0.0
+TwiBot-20,test,196,0,0.0
+TwiBot-20,test,197,0,0.0
+TwiBot-20,test,198,1,0.0
+TwiBot-20,test,199,0,0.0
+TwiBot-20,test,200,1,0.0
+TwiBot-20,test,201,0,0.0
+TwiBot-20,test,202,0,0.0
+TwiBot-20,test,203,1,0.0
+TwiBot-20,test,204,0,0.0
+TwiBot-20,test,205,0,0.0
+TwiBot-20,test,206,0,0.0
+TwiBot-20,test,207,1,0.0
+TwiBot-20,test,208,1,0.0
+TwiBot-20,test,209,0,0.0
+TwiBot-20,test,210,0,0.0
+TwiBot-20,test,211,0,0.0
+TwiBot-20,test,212,1,0.0
+TwiBot-20,test,213,1,0.0
+TwiBot-20,test,214,1,0.0
+TwiBot-20,test,215,0,0.0
+TwiBot-20,test,216,1,0.0
+TwiBot-20,test,217,0,0.0
+TwiBot-20,test,218,0,0.0
+TwiBot-20,test,219,0,0.0
+TwiBot-20,test,220,0,0.0
+TwiBot-20,test,221,1,5.1e-05
+TwiBot-20,test,222,1,0.0
+TwiBot-20,test,223,0,0.0
+TwiBot-20,test,224,0,0.0
+TwiBot-20,test,225,0,0.0
+TwiBot-20,test,226,0,0.0
+TwiBot-20,test,227,0,0.0
+TwiBot-20,test,228,1,0.0
+TwiBot-20,test,229,0,0.0
+TwiBot-20,test,230,0,0.0
+TwiBot-20,test,231,1,0.0
+TwiBot-20,test,232,1,0.0
+TwiBot-20,test,233,0,0.0
+TwiBot-20,test,234,1,0.0
+TwiBot-20,test,235,0,0.0
+TwiBot-20,test,236,0,0.0
+TwiBot-20,test,237,0,0.0
+TwiBot-20,test,238,1,0.0
+TwiBot-20,test,239,0,0.0
+TwiBot-20,test,240,0,0.0
+TwiBot-20,test,241,0,0.0
+TwiBot-20,test,242,0,0.0
+TwiBot-20,test,243,0,0.0
+TwiBot-20,test,244,0,0.0
+TwiBot-20,test,245,0,0.0
+TwiBot-20,test,246,0,0.0
+TwiBot-20,test,247,0,0.0
+TwiBot-20,test,248,1,0.0
+TwiBot-20,test,249,1,0.0
+TwiBot-20,test,250,0,0.0
+TwiBot-20,test,251,0,0.0
+TwiBot-20,test,252,0,0.0
+TwiBot-20,test,253,1,2e-06
+TwiBot-20,test,254,0,0.0
+TwiBot-20,test,255,1,0.0
+TwiBot-20,test,256,0,0.0
+TwiBot-20,test,257,1,0.0
+TwiBot-20,test,258,0,0.0
+TwiBot-20,test,259,0,0.0
+TwiBot-20,test,260,1,0.0
+TwiBot-20,test,261,1,0.0
+TwiBot-20,test,262,0,0.0
+TwiBot-20,test,263,0,0.0
+TwiBot-20,test,264,0,0.0
+TwiBot-20,test,265,1,0.0
+TwiBot-20,test,266,1,0.0
+TwiBot-20,test,267,0,0.0
+TwiBot-20,test,268,0,0.0
+TwiBot-20,test,269,0,0.0
+TwiBot-20,test,270,1,0.0
+TwiBot-20,test,271,1,0.5
+TwiBot-20,test,272,0,0.0
+TwiBot-20,test,273,0,0.0
+TwiBot-20,test,274,0,0.0
+TwiBot-20,test,275,0,0.0
+TwiBot-20,test,276,0,0.0
+TwiBot-20,test,277,1,0.0
+TwiBot-20,test,278,1,0.0
+TwiBot-20,test,279,1,0.0
+TwiBot-20,test,280,1,0.0
+TwiBot-20,test,281,0,0.0
+TwiBot-20,test,282,1,0.0
+TwiBot-20,test,283,0,0.0
+TwiBot-20,test,284,1,0.0
+TwiBot-20,test,285,1,0.0
+TwiBot-20,test,286,1,0.0
+TwiBot-20,test,287,1,0.00014
+TwiBot-20,test,288,0,0.0
+TwiBot-20,test,289,0,0.0
+TwiBot-20,test,290,1,0.0
+TwiBot-20,test,291,0,0.0
+TwiBot-20,test,292,1,0.022977
+TwiBot-20,test,293,1,0.0
+TwiBot-20,test,294,0,0.0
+TwiBot-20,test,295,1,0.0
+TwiBot-20,test,296,1,0.0
+TwiBot-20,test,297,1,0.0
+TwiBot-20,test,298,1,0.0
+TwiBot-20,test,299,1,0.0
+TwiBot-20,test,300,0,0.0
+TwiBot-20,test,301,1,0.0
+TwiBot-20,test,302,0,0.0
+TwiBot-20,test,303,1,0.0
+TwiBot-20,test,304,1,0.0
+TwiBot-20,test,305,0,0.0
+TwiBot-20,test,306,0,0.0
+TwiBot-20,test,307,0,0.0
+TwiBot-20,test,308,0,0.0
+TwiBot-20,test,309,0,0.0
+TwiBot-20,test,310,1,0.0
+TwiBot-20,test,311,0,0.0
+TwiBot-20,test,312,1,0.0
+TwiBot-20,test,313,1,0.0
+TwiBot-20,test,314,1,0.0
+TwiBot-20,test,315,0,0.0
+TwiBot-20,test,316,0,0.0
+TwiBot-20,test,317,0,0.0
+TwiBot-20,test,318,0,0.0
+TwiBot-20,test,319,1,0.0
+TwiBot-20,test,320,0,0.0
+TwiBot-20,test,321,0,0.0
+TwiBot-20,test,322,0,0.0
+TwiBot-20,test,323,1,0.0
+TwiBot-20,test,324,1,0.0
+TwiBot-20,test,325,0,0.0
+TwiBot-20,test,326,0,0.0
+TwiBot-20,test,327,1,1e-06
+TwiBot-20,test,328,1,0.0
+TwiBot-20,test,329,1,0.0
+TwiBot-20,test,330,0,0.0
+TwiBot-20,test,331,0,0.0
+TwiBot-20,test,332,1,0.0
+TwiBot-20,test,333,0,0.0
+TwiBot-20,test,334,1,0.0
+TwiBot-20,test,335,0,0.0
+TwiBot-20,test,336,1,0.0
+TwiBot-20,test,337,0,0.0
+TwiBot-20,test,338,1,0.0
+TwiBot-20,test,339,0,0.0
+TwiBot-20,test,340,1,0.0
+TwiBot-20,test,341,1,0.0
+TwiBot-20,test,342,1,0.0
+TwiBot-20,test,343,1,0.0
+TwiBot-20,test,344,0,0.0
+TwiBot-20,test,345,0,0.0
+TwiBot-20,test,346,0,0.0
+TwiBot-20,test,347,0,0.0
+TwiBot-20,test,348,0,0.0
+TwiBot-20,test,349,0,0.0
+TwiBot-20,test,350,1,0.0
+TwiBot-20,test,351,1,0.0
+TwiBot-20,test,352,1,0.0
+TwiBot-20,test,353,0,0.0
+TwiBot-20,test,354,0,0.0
+TwiBot-20,test,355,0,0.0
+TwiBot-20,test,356,0,0.0
+TwiBot-20,test,357,1,0.0
+TwiBot-20,test,358,1,0.0
+TwiBot-20,test,359,0,0.0
+TwiBot-20,test,360,0,0.0
+TwiBot-20,test,361,0,0.0
+TwiBot-20,test,362,0,0.0
+TwiBot-20,test,363,0,0.0
+TwiBot-20,test,364,1,0.0
+TwiBot-20,test,365,0,0.0
+TwiBot-20,test,366,1,0.0
+TwiBot-20,test,367,0,0.0
+TwiBot-20,test,368,0,0.0
+TwiBot-20,test,369,0,0.0
+TwiBot-20,test,370,0,0.0
+TwiBot-20,test,371,0,0.0
+TwiBot-20,test,372,0,0.0
+TwiBot-20,test,373,1,0.0
+TwiBot-20,test,374,0,0.0
+TwiBot-20,test,375,0,0.0
+TwiBot-20,test,376,1,0.0
+TwiBot-20,test,377,0,0.0
+TwiBot-20,test,378,0,0.0
+TwiBot-20,test,379,0,0.0
+TwiBot-20,test,380,1,0.0
+TwiBot-20,test,381,0,0.0
+TwiBot-20,test,382,0,0.0
+TwiBot-20,test,383,0,0.0
+TwiBot-20,test,384,1,0.0
+TwiBot-20,test,385,1,0.0
+TwiBot-20,test,386,0,0.0
+TwiBot-20,test,387,1,0.0
+TwiBot-20,test,388,1,0.0
+TwiBot-20,test,389,1,0.0
+TwiBot-20,test,390,0,0.0
+TwiBot-20,test,391,0,0.0
+TwiBot-20,test,392,0,0.0
+TwiBot-20,test,393,1,0.0
+TwiBot-20,test,394,1,0.0
+TwiBot-20,test,395,0,0.0
+TwiBot-20,test,396,1,0.0
+TwiBot-20,test,397,1,0.0
+TwiBot-20,test,398,1,0.0
+TwiBot-20,test,399,0,0.0
+TwiBot-20,test,400,0,0.0
+TwiBot-20,test,401,1,0.0
+TwiBot-20,test,402,1,0.0
+TwiBot-20,test,403,1,0.0
+TwiBot-20,test,404,0,0.0
+TwiBot-20,test,405,0,0.0
+TwiBot-20,test,406,1,0.0
+TwiBot-20,test,407,1,0.0
+TwiBot-20,test,408,0,0.0
+TwiBot-20,test,409,1,0.0
+TwiBot-20,test,410,1,0.0
+TwiBot-20,test,411,1,0.0
+TwiBot-20,test,412,0,0.0
+TwiBot-20,test,413,0,0.0
+TwiBot-20,test,414,1,0.0
+TwiBot-20,test,415,0,0.0
+TwiBot-20,test,416,0,0.0
+TwiBot-20,test,417,0,0.0
+TwiBot-20,test,418,1,0.0
+TwiBot-20,test,419,0,0.0
+TwiBot-20,test,420,1,0.0
+TwiBot-20,test,421,0,0.0
+TwiBot-20,test,422,0,0.0
+TwiBot-20,test,423,0,0.0
+TwiBot-20,test,424,0,0.0
+TwiBot-20,test,425,0,0.0
+TwiBot-20,test,426,0,0.0
+TwiBot-20,test,427,0,0.0
+TwiBot-20,test,428,1,0.0
+TwiBot-20,test,429,0,0.0
+TwiBot-20,test,430,0,0.0
+TwiBot-20,test,431,1,0.0
+TwiBot-20,test,432,0,0.0
+TwiBot-20,test,433,0,0.0
+TwiBot-20,test,434,0,0.0
+TwiBot-20,test,435,1,0.0
+TwiBot-20,test,436,1,0.0
+TwiBot-20,test,437,1,0.0
+TwiBot-20,test,438,1,0.0
+TwiBot-20,test,439,0,0.0
+TwiBot-20,test,440,0,0.0
+TwiBot-20,test,441,1,0.0
+TwiBot-20,test,442,0,0.0
+TwiBot-20,test,443,0,0.0
+TwiBot-20,test,444,0,0.0
+TwiBot-20,test,445,1,0.0
+TwiBot-20,test,446,1,0.0
+TwiBot-20,test,447,1,0.0
+TwiBot-20,test,448,0,0.0
+TwiBot-20,test,449,1,0.0
+TwiBot-20,test,450,1,0.0
+TwiBot-20,test,451,1,0.0
+TwiBot-20,test,452,0,0.0
+TwiBot-20,test,453,0,0.0
+TwiBot-20,test,454,0,0.0
+TwiBot-20,test,455,0,0.0
+TwiBot-20,test,456,0,0.0
+TwiBot-20,test,457,1,0.0
+TwiBot-20,test,458,1,0.0
+TwiBot-20,test,459,1,0.0
+TwiBot-20,test,460,1,0.0
+TwiBot-20,test,461,0,0.0
+TwiBot-20,test,462,1,0.0
+TwiBot-20,test,463,1,0.0
+TwiBot-20,test,464,0,0.0
+TwiBot-20,test,465,0,0.0
+TwiBot-20,test,466,1,0.0
+TwiBot-20,test,467,0,0.0
+TwiBot-20,test,468,1,0.0
+TwiBot-20,test,469,1,0.0
+TwiBot-20,test,470,0,0.0
+TwiBot-20,test,471,1,0.0
+TwiBot-20,test,472,1,0.0
+TwiBot-20,test,473,1,0.0
+TwiBot-20,test,474,0,0.0
+TwiBot-20,test,475,1,0.0
+TwiBot-20,test,476,0,0.0
+TwiBot-20,test,477,1,0.0
+TwiBot-20,test,478,0,0.0
+TwiBot-20,test,479,0,0.0
+TwiBot-20,test,480,1,0.0
+TwiBot-20,test,481,0,0.003824
+TwiBot-20,test,482,1,0.0
+TwiBot-20,test,483,0,0.0
+TwiBot-20,test,484,0,0.0
+TwiBot-20,test,485,1,0.0
+TwiBot-20,test,486,1,0.0
+TwiBot-20,test,487,0,0.0
+TwiBot-20,test,488,1,0.0
+TwiBot-20,test,489,1,0.0
+TwiBot-20,test,490,0,0.0
+TwiBot-20,test,491,1,0.0
+TwiBot-20,test,492,1,0.0
+TwiBot-20,test,493,1,0.0
+TwiBot-20,test,494,1,0.0
+TwiBot-20,test,495,0,0.0
+TwiBot-20,test,496,0,0.0
+TwiBot-20,test,497,0,0.0
+TwiBot-20,test,498,1,0.0
+TwiBot-20,test,499,0,0.011687
+TwiBot-20,test,500,1,0.0
+TwiBot-20,test,501,1,0.0
+TwiBot-20,test,502,0,0.0
+TwiBot-20,test,503,1,0.0
+TwiBot-20,test,504,0,0.0
+TwiBot-20,test,505,0,0.0
+TwiBot-20,test,506,0,0.0
+TwiBot-20,test,507,0,0.0
+TwiBot-20,test,508,0,0.0
+TwiBot-20,test,509,1,0.0
+TwiBot-20,test,510,0,0.0
+TwiBot-20,test,511,0,0.0
+TwiBot-20,test,512,0,0.0
+TwiBot-20,test,513,0,0.0
+TwiBot-20,test,514,1,0.0
+TwiBot-20,test,515,1,0.0
+TwiBot-20,test,516,1,4e-06
+TwiBot-20,test,517,0,0.0
+TwiBot-20,test,518,1,0.0
+TwiBot-20,test,519,1,0.0
+TwiBot-20,test,520,1,0.0
+TwiBot-20,test,521,0,0.0
+TwiBot-20,test,522,0,0.0
+TwiBot-20,test,523,1,0.0
+TwiBot-20,test,524,0,0.0
+TwiBot-20,test,525,1,0.0
+TwiBot-20,test,526,1,0.0
+TwiBot-20,test,527,1,0.0
+TwiBot-20,test,528,1,0.0
+TwiBot-20,test,529,1,0.0
+TwiBot-20,test,530,1,0.0
+TwiBot-20,test,531,1,0.0
+TwiBot-20,test,532,1,0.0
+TwiBot-20,test,533,0,0.0
+TwiBot-20,test,534,1,0.0
+TwiBot-20,test,535,1,0.0
+TwiBot-20,test,536,1,0.0
+TwiBot-20,test,537,1,0.0
+TwiBot-20,test,538,1,0.0
+TwiBot-20,test,539,1,0.0
+TwiBot-20,test,540,1,0.0
+TwiBot-20,test,541,1,0.0
+TwiBot-20,test,542,0,0.0
+TwiBot-20,test,543,1,0.0
+TwiBot-20,test,544,1,0.0
+TwiBot-20,test,545,1,0.0
+TwiBot-20,test,546,1,0.0
+TwiBot-20,test,547,0,0.0
+TwiBot-20,test,548,0,0.0
+TwiBot-20,test,549,1,0.0
+TwiBot-20,test,550,1,0.0
+TwiBot-20,test,551,0,0.0
+TwiBot-20,test,552,1,0.0
+TwiBot-20,test,553,1,0.0
+TwiBot-20,test,554,1,0.0
+TwiBot-20,test,555,0,0.0
+TwiBot-20,test,556,1,0.0
+TwiBot-20,test,557,0,0.0
+TwiBot-20,test,558,1,0.0
+TwiBot-20,test,559,0,0.0
+TwiBot-20,test,560,1,0.0
+TwiBot-20,test,561,0,0.0
+TwiBot-20,test,562,1,0.0
+TwiBot-20,test,563,1,0.0
+TwiBot-20,test,564,1,0.0
+TwiBot-20,test,565,0,0.0
+TwiBot-20,test,566,1,0.0
+TwiBot-20,test,567,0,0.0
+TwiBot-20,test,568,1,0.0
+TwiBot-20,test,569,1,0.0
+TwiBot-20,test,570,1,0.0
+TwiBot-20,test,571,0,0.0
+TwiBot-20,test,572,1,0.0
+TwiBot-20,test,573,1,0.0
+TwiBot-20,test,574,0,0.0
+TwiBot-20,test,575,1,0.0
+TwiBot-20,test,576,0,0.0
+TwiBot-20,test,577,1,0.0
+TwiBot-20,test,578,1,0.0
+TwiBot-20,test,579,1,0.0
+TwiBot-20,test,580,0,0.0
+TwiBot-20,test,581,1,0.0
+TwiBot-20,test,582,0,0.0
+TwiBot-20,test,583,1,0.0
+TwiBot-20,test,584,1,0.0
+TwiBot-20,test,585,0,0.0
+TwiBot-20,test,586,1,0.0
+TwiBot-20,test,587,1,0.0
+TwiBot-20,test,588,1,0.0
+TwiBot-20,test,589,0,0.0
+TwiBot-20,test,590,1,0.0
+TwiBot-20,test,591,1,0.0
+TwiBot-20,test,592,0,0.0
+TwiBot-20,test,593,0,0.0
+TwiBot-20,test,594,0,0.0
+TwiBot-20,test,595,1,0.0
+TwiBot-20,test,596,0,0.0
+TwiBot-20,test,597,0,0.0
+TwiBot-20,test,598,1,0.0
+TwiBot-20,test,599,0,0.0
+TwiBot-20,test,600,0,0.0
+TwiBot-20,test,601,1,0.0
+TwiBot-20,test,602,0,0.0
+TwiBot-20,test,603,0,0.0
+TwiBot-20,test,604,0,0.0
+TwiBot-20,test,605,0,0.0
+TwiBot-20,test,606,0,0.0
+TwiBot-20,test,607,0,0.0
+TwiBot-20,test,608,1,0.0
+TwiBot-20,test,609,1,0.0
+TwiBot-20,test,610,1,0.0
+TwiBot-20,test,611,0,0.0
+TwiBot-20,test,612,1,0.0
+TwiBot-20,test,613,1,0.0
+TwiBot-20,test,614,0,0.0
+TwiBot-20,test,615,1,0.0
+TwiBot-20,test,616,0,0.0
+TwiBot-20,test,617,0,0.0
+TwiBot-20,test,618,1,0.0
+TwiBot-20,test,619,1,0.0
+TwiBot-20,test,620,0,0.0
+TwiBot-20,test,621,1,0.0
+TwiBot-20,test,622,1,0.0
+TwiBot-20,test,623,0,0.0
+TwiBot-20,test,624,1,0.0
+TwiBot-20,test,625,1,0.0
+TwiBot-20,test,626,1,7e-06
+TwiBot-20,test,627,1,0.0
+TwiBot-20,test,628,1,0.0
+TwiBot-20,test,629,0,0.0
+TwiBot-20,test,630,0,0.0
+TwiBot-20,test,631,0,0.0
+TwiBot-20,test,632,1,0.0
+TwiBot-20,test,633,1,0.0
+TwiBot-20,test,634,1,0.0
+TwiBot-20,test,635,1,0.0
+TwiBot-20,test,636,0,0.0
+TwiBot-20,test,637,1,0.0
+TwiBot-20,test,638,0,0.0
+TwiBot-20,test,639,0,0.0
+TwiBot-20,test,640,1,0.0
+TwiBot-20,test,641,0,0.0
+TwiBot-20,test,642,0,0.0
+TwiBot-20,test,643,1,0.0
+TwiBot-20,test,644,0,0.0
+TwiBot-20,test,645,1,0.0
+TwiBot-20,test,646,1,0.0
+TwiBot-20,test,647,1,0.0
+TwiBot-20,test,648,1,0.0
+TwiBot-20,test,649,0,0.0
+TwiBot-20,test,650,0,0.0
+TwiBot-20,test,651,0,0.0
+TwiBot-20,test,652,0,0.0
+TwiBot-20,test,653,1,0.0
+TwiBot-20,test,654,1,0.0
+TwiBot-20,test,655,1,0.0
+TwiBot-20,test,656,1,0.0
+TwiBot-20,test,657,1,0.0
+TwiBot-20,test,658,1,0.0
+TwiBot-20,test,659,0,0.0
+TwiBot-20,test,660,1,0.0
+TwiBot-20,test,661,1,0.0
+TwiBot-20,test,662,1,0.0
+TwiBot-20,test,663,0,0.0
+TwiBot-20,test,664,1,0.0
+TwiBot-20,test,665,1,0.0
+TwiBot-20,test,666,0,0.0
+TwiBot-20,test,667,1,0.0
+TwiBot-20,test,668,0,0.0
+TwiBot-20,test,669,1,0.0
+TwiBot-20,test,670,1,0.0
+TwiBot-20,test,671,1,0.0
+TwiBot-20,test,672,1,0.0
+TwiBot-20,test,673,1,0.0
+TwiBot-20,test,674,1,0.0
+TwiBot-20,test,675,1,0.0
+TwiBot-20,test,676,0,0.0
+TwiBot-20,test,677,1,0.0
+TwiBot-20,test,678,0,0.0
+TwiBot-20,test,679,1,0.0
+TwiBot-20,test,680,1,0.0
+TwiBot-20,test,681,0,0.0
+TwiBot-20,test,682,1,0.0
+TwiBot-20,test,683,1,0.0
+TwiBot-20,test,684,1,0.0
+TwiBot-20,test,685,0,0.0
+TwiBot-20,test,686,1,0.0
+TwiBot-20,test,687,0,0.0
+TwiBot-20,test,688,1,0.0
+TwiBot-20,test,689,0,0.0
+TwiBot-20,test,690,1,0.0
+TwiBot-20,test,691,0,0.0
+TwiBot-20,test,692,0,0.0
+TwiBot-20,test,693,1,0.0
+TwiBot-20,test,694,1,0.0
+TwiBot-20,test,695,0,0.0
+TwiBot-20,test,696,0,0.0
+TwiBot-20,test,697,0,0.0
+TwiBot-20,test,698,1,0.0
+TwiBot-20,test,699,0,0.0
+TwiBot-20,test,700,1,0.0
+TwiBot-20,test,701,1,0.0
+TwiBot-20,test,702,1,0.422505
+TwiBot-20,test,703,1,0.0
+TwiBot-20,test,704,0,0.0
+TwiBot-20,test,705,1,0.0
+TwiBot-20,test,706,0,0.0
+TwiBot-20,test,707,0,0.0
+TwiBot-20,test,708,1,0.0
+TwiBot-20,test,709,0,0.0
+TwiBot-20,test,710,1,0.0
+TwiBot-20,test,711,1,0.0
+TwiBot-20,test,712,0,0.0
+TwiBot-20,test,713,0,0.0
+TwiBot-20,test,714,0,0.0
+TwiBot-20,test,715,0,0.0
+TwiBot-20,test,716,0,0.0
+TwiBot-20,test,717,1,0.0
+TwiBot-20,test,718,1,0.0
+TwiBot-20,test,719,0,0.0
+TwiBot-20,test,720,1,0.0
+TwiBot-20,test,721,1,0.0
+TwiBot-20,test,722,0,0.0
+TwiBot-20,test,723,0,0.0
+TwiBot-20,test,724,0,0.0
+TwiBot-20,test,725,0,0.0
+TwiBot-20,test,726,0,0.0
+TwiBot-20,test,727,1,0.0
+TwiBot-20,test,728,0,0.999412
+TwiBot-20,test,729,0,0.0
+TwiBot-20,test,730,0,0.0
+TwiBot-20,test,731,0,0.0
+TwiBot-20,test,732,0,0.0
+TwiBot-20,test,733,0,0.0
+TwiBot-20,test,734,0,0.0
+TwiBot-20,test,735,0,0.0
+TwiBot-20,test,736,0,0.0
+TwiBot-20,test,737,0,0.0
+TwiBot-20,test,738,1,0.0
+TwiBot-20,test,739,1,0.0
+TwiBot-20,test,740,1,0.0
+TwiBot-20,test,741,0,0.0
+TwiBot-20,test,742,0,0.0
+TwiBot-20,test,743,0,0.0
+TwiBot-20,test,744,0,0.0
+TwiBot-20,test,745,0,0.0
+TwiBot-20,test,746,0,0.0
+TwiBot-20,test,747,1,0.0
+TwiBot-20,test,748,1,0.0
+TwiBot-20,test,749,0,0.0
+TwiBot-20,test,750,0,0.0
+TwiBot-20,test,751,1,0.0
+TwiBot-20,test,752,0,0.0
+TwiBot-20,test,753,1,0.0
+TwiBot-20,test,754,1,0.0
+TwiBot-20,test,755,0,0.0
+TwiBot-20,test,756,1,0.0
+TwiBot-20,test,757,1,0.0
+TwiBot-20,test,758,1,0.0
+TwiBot-20,test,759,1,0.0
+TwiBot-20,test,760,1,0.0
+TwiBot-20,test,761,0,0.0
+TwiBot-20,test,762,0,0.0
+TwiBot-20,test,763,1,0.0
+TwiBot-20,test,764,0,0.0
+TwiBot-20,test,765,0,0.0
+TwiBot-20,test,766,0,0.0
+TwiBot-20,test,767,1,0.0
+TwiBot-20,test,768,1,0.0
+TwiBot-20,test,769,1,0.0
+TwiBot-20,test,770,1,0.0
+TwiBot-20,test,771,1,0.0
+TwiBot-20,test,772,1,0.0
+TwiBot-20,test,773,0,0.0
+TwiBot-20,test,774,0,0.0
+TwiBot-20,test,775,0,0.0
+TwiBot-20,test,776,0,0.0
+TwiBot-20,test,777,1,0.0
+TwiBot-20,test,778,1,0.0
+TwiBot-20,test,779,1,0.0
+TwiBot-20,test,780,0,0.0
+TwiBot-20,test,781,1,0.0
+TwiBot-20,test,782,0,0.0
+TwiBot-20,test,783,1,0.0
+TwiBot-20,test,784,0,0.0
+TwiBot-20,test,785,0,0.0
+TwiBot-20,test,786,1,0.0
+TwiBot-20,test,787,1,0.0
+TwiBot-20,test,788,1,0.0
+TwiBot-20,test,789,1,0.0
+TwiBot-20,test,790,0,0.0
+TwiBot-20,test,791,1,0.0
+TwiBot-20,test,792,1,0.0
+TwiBot-20,test,793,0,0.0
+TwiBot-20,test,794,0,0.0
+TwiBot-20,test,795,1,0.0
+TwiBot-20,test,796,1,0.0
+TwiBot-20,test,797,0,0.0
+TwiBot-20,test,798,1,0.0
+TwiBot-20,test,799,1,4e-06
+TwiBot-20,test,800,0,0.0
+TwiBot-20,test,801,1,0.0
+TwiBot-20,test,802,1,0.0
+TwiBot-20,test,803,1,0.0
+TwiBot-20,test,804,1,0.0
+TwiBot-20,test,805,1,0.0
+TwiBot-20,test,806,0,0.0
+TwiBot-20,test,807,0,0.0
+TwiBot-20,test,808,0,0.0
+TwiBot-20,test,809,1,0.0
+TwiBot-20,test,810,1,0.0
+TwiBot-20,test,811,1,0.0
+TwiBot-20,test,812,0,0.0
+TwiBot-20,test,813,1,7e-06
+TwiBot-20,test,814,1,0.0
+TwiBot-20,test,815,0,0.0
+TwiBot-20,test,816,1,0.0
+TwiBot-20,test,817,1,0.0
+TwiBot-20,test,818,1,0.0
+TwiBot-20,test,819,0,0.0
+TwiBot-20,test,820,0,0.0
+TwiBot-20,test,821,0,0.0
+TwiBot-20,test,822,0,0.0
+TwiBot-20,test,823,1,0.0
+TwiBot-20,test,824,0,0.0
+TwiBot-20,test,825,1,0.0
+TwiBot-20,test,826,1,0.0
+TwiBot-20,test,827,1,0.0
+TwiBot-20,test,828,0,0.0
+TwiBot-20,test,829,1,0.0
+TwiBot-20,test,830,1,0.0
+TwiBot-20,test,831,1,0.0
+TwiBot-20,test,832,1,0.0
+TwiBot-20,test,833,0,0.0
+TwiBot-20,test,834,1,0.0
+TwiBot-20,test,835,1,0.0
+TwiBot-20,test,836,1,0.0
+TwiBot-20,test,837,0,0.0
+TwiBot-20,test,838,0,0.0
+TwiBot-20,test,839,0,0.0
+TwiBot-20,test,840,1,0.0
+TwiBot-20,test,841,0,0.0
+TwiBot-20,test,842,0,0.0
+TwiBot-20,test,843,1,0.0
+TwiBot-20,test,844,1,0.0
+TwiBot-20,test,845,0,0.0
+TwiBot-20,test,846,1,1.6e-05
+TwiBot-20,test,847,1,0.0
+TwiBot-20,test,848,0,0.0
+TwiBot-20,test,849,1,0.0
+TwiBot-20,test,850,1,0.0
+TwiBot-20,test,851,1,0.0
+TwiBot-20,test,852,1,0.0
+TwiBot-20,test,853,0,0.0
+TwiBot-20,test,854,0,0.0
+TwiBot-20,test,855,1,0.0
+TwiBot-20,test,856,0,0.0
+TwiBot-20,test,857,0,0.0
+TwiBot-20,test,858,1,0.0
+TwiBot-20,test,859,1,0.0
+TwiBot-20,test,860,0,0.0
+TwiBot-20,test,861,1,0.0
+TwiBot-20,test,862,1,0.0
+TwiBot-20,test,863,0,0.0
+TwiBot-20,test,864,0,0.0
+TwiBot-20,test,865,0,0.0
+TwiBot-20,test,866,0,0.0
+TwiBot-20,test,867,1,0.0
+TwiBot-20,test,868,0,0.0
+TwiBot-20,test,869,1,0.0
+TwiBot-20,test,870,0,0.0
+TwiBot-20,test,871,1,0.0
+TwiBot-20,test,872,1,0.0
+TwiBot-20,test,873,1,0.0
+TwiBot-20,test,874,0,0.0
+TwiBot-20,test,875,1,0.0
+TwiBot-20,test,876,1,0.0
+TwiBot-20,test,877,1,0.0
+TwiBot-20,test,878,1,0.0
+TwiBot-20,test,879,1,0.0
+TwiBot-20,test,880,1,0.0
+TwiBot-20,test,881,0,0.0
+TwiBot-20,test,882,0,0.0
+TwiBot-20,test,883,1,0.0
+TwiBot-20,test,884,1,0.0
+TwiBot-20,test,885,1,0.000203
+TwiBot-20,test,886,0,0.0
+TwiBot-20,test,887,1,0.0
+TwiBot-20,test,888,1,0.0
+TwiBot-20,test,889,1,0.0
+TwiBot-20,test,890,0,0.0
+TwiBot-20,test,891,1,0.0
+TwiBot-20,test,892,0,0.0
+TwiBot-20,test,893,1,0.0
+TwiBot-20,test,894,1,0.0
+TwiBot-20,test,895,0,0.0
+TwiBot-20,test,896,1,0.0
+TwiBot-20,test,897,1,0.0
+TwiBot-20,test,898,0,0.0
+TwiBot-20,test,899,1,0.0
+TwiBot-20,test,900,0,0.0
+TwiBot-20,test,901,0,0.0
+TwiBot-20,test,902,1,0.0
+TwiBot-20,test,903,1,0.0
+TwiBot-20,test,904,1,0.0
+TwiBot-20,test,905,1,0.0
+TwiBot-20,test,906,1,0.0
+TwiBot-20,test,907,0,0.0
+TwiBot-20,test,908,0,0.0
+TwiBot-20,test,909,0,0.0
+TwiBot-20,test,910,0,0.0
+TwiBot-20,test,911,1,0.0
+TwiBot-20,test,912,1,0.0
+TwiBot-20,test,913,1,0.0
+TwiBot-20,test,914,1,0.0
+TwiBot-20,test,915,0,0.0
+TwiBot-20,test,916,1,0.0
+TwiBot-20,test,917,0,0.0
+TwiBot-20,test,918,1,0.0
+TwiBot-20,test,919,0,0.0
+TwiBot-20,test,920,0,0.0
+TwiBot-20,test,921,1,0.0
+TwiBot-20,test,922,1,0.0
+TwiBot-20,test,923,0,0.0
+TwiBot-20,test,924,1,0.0
+TwiBot-20,test,925,0,0.0
+TwiBot-20,test,926,1,0.0
+TwiBot-20,test,927,1,0.0
+TwiBot-20,test,928,1,4.7e-05
+TwiBot-20,test,929,1,0.0
+TwiBot-20,test,930,1,0.0
+TwiBot-20,test,931,1,0.0
+TwiBot-20,test,932,1,0.0
+TwiBot-20,test,933,0,0.0
+TwiBot-20,test,934,1,0.0
+TwiBot-20,test,935,1,0.0
+TwiBot-20,test,936,0,0.0
+TwiBot-20,test,937,1,0.0
+TwiBot-20,test,938,0,0.0
+TwiBot-20,test,939,1,0.0
+TwiBot-20,test,940,0,0.0
+TwiBot-20,test,941,1,0.0
+TwiBot-20,test,942,1,0.0
+TwiBot-20,test,943,1,0.0
+TwiBot-20,test,944,0,0.0
+TwiBot-20,test,945,0,0.0
+TwiBot-20,test,946,1,0.0
+TwiBot-20,test,947,1,0.0
+TwiBot-20,test,948,1,0.0
+TwiBot-20,test,949,1,0.0
+TwiBot-20,test,950,0,0.0
+TwiBot-20,test,951,1,0.0
+TwiBot-20,test,952,0,0.0
+TwiBot-20,test,953,0,0.0
+TwiBot-20,test,954,1,0.0
+TwiBot-20,test,955,1,0.0
+TwiBot-20,test,956,0,0.0
+TwiBot-20,test,957,0,0.0
+TwiBot-20,test,958,0,0.0
+TwiBot-20,test,959,1,0.0
+TwiBot-20,test,960,1,0.0
+TwiBot-20,test,961,1,0.0
+TwiBot-20,test,962,1,0.0
+TwiBot-20,test,963,0,0.0
+TwiBot-20,test,964,0,0.0
+TwiBot-20,test,965,1,0.0
+TwiBot-20,test,966,1,0.0
+TwiBot-20,test,967,1,0.0
+TwiBot-20,test,968,0,0.0
+TwiBot-20,test,969,0,0.0
+TwiBot-20,test,970,0,0.0
+TwiBot-20,test,971,1,0.0
+TwiBot-20,test,972,1,0.0
+TwiBot-20,test,973,1,0.0
+TwiBot-20,test,974,1,0.0
+TwiBot-20,test,975,0,0.0
+TwiBot-20,test,976,1,0.0
+TwiBot-20,test,977,1,0.0
+TwiBot-20,test,978,1,0.0
+TwiBot-20,test,979,0,0.0
+TwiBot-20,test,980,1,0.0
+TwiBot-20,test,981,1,0.0
+TwiBot-20,test,982,1,0.0
+TwiBot-20,test,983,1,0.0
+TwiBot-20,test,984,1,0.0
+TwiBot-20,test,985,1,0.0
+TwiBot-20,test,986,1,0.0
+TwiBot-20,test,987,1,0.0
+TwiBot-20,test,988,1,0.0
+TwiBot-20,test,989,1,0.0
+TwiBot-20,test,990,0,0.0
+TwiBot-20,test,991,1,0.0
+TwiBot-20,test,992,1,0.0
+TwiBot-20,test,993,1,0.0
+TwiBot-20,test,994,0,0.0
+TwiBot-20,test,995,1,0.0
+TwiBot-20,test,996,1,0.0
+TwiBot-20,test,997,1,0.0
+TwiBot-20,test,998,0,0.0
+TwiBot-20,test,999,1,0.0
+TwiBot-20,test,1000,1,0.0
+TwiBot-20,test,1001,1,0.0
+TwiBot-20,test,1002,0,0.0
+TwiBot-20,test,1003,1,0.0
+TwiBot-20,test,1004,1,0.0
+TwiBot-20,test,1005,1,0.0
+TwiBot-20,test,1006,1,0.0
+TwiBot-20,test,1007,0,0.0
+TwiBot-20,test,1008,1,0.0
+TwiBot-20,test,1009,1,0.0
+TwiBot-20,test,1010,1,0.0
+TwiBot-20,test,1011,1,0.0
+TwiBot-20,test,1012,0,0.0
+TwiBot-20,test,1013,1,0.0
+TwiBot-20,test,1014,1,0.0
+TwiBot-20,test,1015,1,0.0
+TwiBot-20,test,1016,1,0.0
+TwiBot-20,test,1017,1,0.0
+TwiBot-20,test,1018,0,0.0
+TwiBot-20,test,1019,1,0.0
+TwiBot-20,test,1020,1,0.0
+TwiBot-20,test,1021,1,0.0
+TwiBot-20,test,1022,1,0.0
+TwiBot-20,test,1023,1,0.0
+TwiBot-20,test,1024,1,0.0
+TwiBot-20,test,1025,1,0.0
+TwiBot-20,test,1026,1,0.0
+TwiBot-20,test,1027,1,0.0
+TwiBot-20,test,1028,1,0.0
+TwiBot-20,test,1029,1,0.0
+TwiBot-20,test,1030,1,0.0
+TwiBot-20,test,1031,0,0.0
+TwiBot-20,test,1032,1,0.0
+TwiBot-20,test,1033,0,0.0
+TwiBot-20,test,1034,1,0.0
+TwiBot-20,test,1035,1,0.0
+TwiBot-20,test,1036,1,0.0
+TwiBot-20,test,1037,1,0.0
+TwiBot-20,test,1038,1,0.0
+TwiBot-20,test,1039,1,1.5e-05
+TwiBot-20,test,1040,1,0.0
+TwiBot-20,test,1041,1,0.0
+TwiBot-20,test,1042,1,0.0
+TwiBot-20,test,1043,1,0.0
+TwiBot-20,test,1044,1,0.0
+TwiBot-20,test,1045,1,0.0
+TwiBot-20,test,1046,1,0.0
+TwiBot-20,test,1047,1,0.0
+TwiBot-20,test,1048,1,0.0
+TwiBot-20,test,1049,1,0.0
+TwiBot-20,test,1050,0,0.0
+TwiBot-20,test,1051,1,0.0
+TwiBot-20,test,1052,0,0.0
+TwiBot-20,test,1053,0,0.0
+TwiBot-20,test,1054,1,0.0
+TwiBot-20,test,1055,1,0.0
+TwiBot-20,test,1056,0,0.0
+TwiBot-20,test,1057,0,0.0
+TwiBot-20,test,1058,0,0.0
+TwiBot-20,test,1059,1,0.0
+TwiBot-20,test,1060,1,0.0
+TwiBot-20,test,1061,0,0.0
+TwiBot-20,test,1062,0,0.0
+TwiBot-20,test,1063,0,0.0
+TwiBot-20,test,1064,0,0.0
+TwiBot-20,test,1065,0,0.0
+TwiBot-20,test,1066,1,0.0
+TwiBot-20,test,1067,1,0.0
+TwiBot-20,test,1068,0,0.0
+TwiBot-20,test,1069,1,0.0
+TwiBot-20,test,1070,0,0.0
+TwiBot-20,test,1071,1,0.0
+TwiBot-20,test,1072,1,0.0
+TwiBot-20,test,1073,0,0.0
+TwiBot-20,test,1074,1,0.0
+TwiBot-20,test,1075,0,0.0
+TwiBot-20,test,1076,0,0.0
+TwiBot-20,test,1077,1,0.0
+TwiBot-20,test,1078,1,0.0
+TwiBot-20,test,1079,1,0.0
+TwiBot-20,test,1080,0,0.0
+TwiBot-20,test,1081,1,0.0
+TwiBot-20,test,1082,0,0.0
+TwiBot-20,test,1083,1,0.0
+TwiBot-20,test,1084,0,0.0
+TwiBot-20,test,1085,1,0.0
+TwiBot-20,test,1086,1,0.0
+TwiBot-20,test,1087,1,0.0
+TwiBot-20,test,1088,1,0.0
+TwiBot-20,test,1089,1,0.0
+TwiBot-20,test,1090,1,0.0
+TwiBot-20,test,1091,0,0.0
+TwiBot-20,test,1092,1,0.0
+TwiBot-20,test,1093,1,0.0
+TwiBot-20,test,1094,1,0.0
+TwiBot-20,test,1095,1,0.0
+TwiBot-20,test,1096,1,0.0
+TwiBot-20,test,1097,1,0.0
+TwiBot-20,test,1098,1,0.0
+TwiBot-20,test,1099,1,0.0
+TwiBot-20,test,1100,1,0.0
+TwiBot-20,test,1101,1,0.0
+TwiBot-20,test,1102,1,0.0
+TwiBot-20,test,1103,1,0.0
+TwiBot-20,test,1104,1,0.0
+TwiBot-20,test,1105,0,0.0
+TwiBot-20,test,1106,1,0.0
+TwiBot-20,test,1107,0,0.0
+TwiBot-20,test,1108,1,0.0
+TwiBot-20,test,1109,1,0.0
+TwiBot-20,test,1110,1,0.0
+TwiBot-20,test,1111,1,0.0
+TwiBot-20,test,1112,1,0.0
+TwiBot-20,test,1113,1,0.0
+TwiBot-20,test,1114,1,0.0
+TwiBot-20,test,1115,1,0.0
+TwiBot-20,test,1116,1,0.0
+TwiBot-20,test,1117,0,0.0
+TwiBot-20,test,1118,1,0.0
+TwiBot-20,test,1119,0,0.0
+TwiBot-20,test,1120,1,0.0
+TwiBot-20,test,1121,0,0.0
+TwiBot-20,test,1122,1,0.0
+TwiBot-20,test,1123,1,0.0
+TwiBot-20,test,1124,0,0.0
+TwiBot-20,test,1125,1,0.0
+TwiBot-20,test,1126,0,0.0
+TwiBot-20,test,1127,1,0.0
+TwiBot-20,test,1128,1,0.0
+TwiBot-20,test,1129,0,0.0
+TwiBot-20,test,1130,1,0.0
+TwiBot-20,test,1131,1,0.0
+TwiBot-20,test,1132,1,0.0
+TwiBot-20,test,1133,0,0.0
+TwiBot-20,test,1134,1,0.0
+TwiBot-20,test,1135,1,0.0
+TwiBot-20,test,1136,1,0.0
+TwiBot-20,test,1137,1,0.0
+TwiBot-20,test,1138,1,0.0
+TwiBot-20,test,1139,1,0.0
+TwiBot-20,test,1140,1,0.0
+TwiBot-20,test,1141,1,0.0
+TwiBot-20,test,1142,1,0.0
+TwiBot-20,test,1143,1,0.0
+TwiBot-20,test,1144,1,0.0
+TwiBot-20,test,1145,0,0.0
+TwiBot-20,test,1146,0,0.0
+TwiBot-20,test,1147,1,0.0
+TwiBot-20,test,1148,1,0.0
+TwiBot-20,test,1149,0,0.0
+TwiBot-20,test,1150,1,0.201813
+TwiBot-20,test,1151,0,0.0
+TwiBot-20,test,1152,0,0.0
+TwiBot-20,test,1153,1,0.0
+TwiBot-20,test,1154,1,0.0
+TwiBot-20,test,1155,1,0.0
+TwiBot-20,test,1156,1,0.0
+TwiBot-20,test,1157,1,0.0
+TwiBot-20,test,1158,1,0.0
+TwiBot-20,test,1159,1,0.0
+TwiBot-20,test,1160,1,0.0
+TwiBot-20,test,1161,1,0.0
+TwiBot-20,test,1162,1,0.0
+TwiBot-20,test,1163,0,0.0
+TwiBot-20,test,1164,0,0.0
+TwiBot-20,test,1165,1,0.0
+TwiBot-20,test,1166,0,0.0
+TwiBot-20,test,1167,1,0.0
+TwiBot-20,test,1168,1,0.0
+TwiBot-20,test,1169,0,0.0
+TwiBot-20,test,1170,1,0.0
+TwiBot-20,test,1171,0,0.0
+TwiBot-20,test,1172,0,0.0
+TwiBot-20,test,1173,1,0.0
+TwiBot-20,test,1174,0,0.0
+TwiBot-20,test,1175,1,0.0
+TwiBot-20,test,1176,1,0.0
+TwiBot-20,test,1177,1,0.0
+TwiBot-20,test,1178,1,0.0
+TwiBot-20,test,1179,1,0.0
+TwiBot-20,test,1180,1,0.0
+TwiBot-20,test,1181,1,0.0
+TwiBot-20,test,1182,1,0.0
+TwiBot-20,val_sample,0,1,0.0
+TwiBot-20,val_sample,1,1,0.0
+TwiBot-20,val_sample,2,1,0.0
+TwiBot-20,val_sample,3,1,0.0
+TwiBot-20,val_sample,4,1,0.0
+TwiBot-20,val_sample,5,0,0.0
+TwiBot-20,val_sample,6,1,0.0
+TwiBot-20,val_sample,7,0,0.0
+TwiBot-20,val_sample,8,1,0.0
+TwiBot-20,val_sample,9,1,0.0
+TwiBot-20,val_sample,10,1,0.0
+TwiBot-20,val_sample,11,0,0.0
+TwiBot-20,val_sample,12,0,0.0
+TwiBot-20,val_sample,13,0,0.0
+TwiBot-20,val_sample,14,1,0.0
+TwiBot-20,val_sample,15,0,0.0
+TwiBot-20,val_sample,16,1,0.0
+TwiBot-20,val_sample,17,0,0.0
+TwiBot-20,val_sample,18,1,0.0
+TwiBot-20,val_sample,19,0,0.0
+TwiBot-20,val_sample,20,0,0.0
+TwiBot-20,val_sample,21,0,0.0
+TwiBot-20,val_sample,22,1,0.0
+TwiBot-20,val_sample,23,1,0.0
+TwiBot-20,val_sample,24,1,0.0
+TwiBot-20,val_sample,25,0,0.0
+TwiBot-20,val_sample,26,1,0.0
+TwiBot-20,val_sample,27,1,0.0
+TwiBot-20,val_sample,28,1,0.0
+TwiBot-20,val_sample,29,1,0.0
+TwiBot-20,val_sample,30,0,0.0
+TwiBot-20,val_sample,31,0,0.0
+TwiBot-20,val_sample,32,0,0.0
+TwiBot-20,val_sample,33,0,0.0
+TwiBot-20,val_sample,34,0,0.0
+TwiBot-20,val_sample,35,1,0.0
+TwiBot-20,val_sample,36,1,0.0
+TwiBot-20,val_sample,37,1,0.0
+TwiBot-20,val_sample,38,1,0.0
+TwiBot-20,val_sample,39,1,0.0
+TwiBot-20,val_sample,40,0,0.0
+TwiBot-20,val_sample,41,0,0.0
+TwiBot-20,val_sample,42,1,0.0
+TwiBot-20,val_sample,43,1,0.0
+TwiBot-20,val_sample,44,0,0.0
+TwiBot-20,val_sample,45,1,0.0
+TwiBot-20,val_sample,46,1,0.0
+TwiBot-20,val_sample,47,1,0.0
+TwiBot-20,val_sample,48,1,0.0
+TwiBot-20,val_sample,49,0,0.0
+TwiBot-20,val_sample,50,0,0.0
+TwiBot-20,val_sample,51,0,0.0
+TwiBot-20,val_sample,52,1,0.0
+TwiBot-20,val_sample,53,1,0.0
+TwiBot-20,val_sample,54,1,0.0
+TwiBot-20,val_sample,55,0,0.0
+TwiBot-20,val_sample,56,1,0.0
+TwiBot-20,val_sample,57,1,0.0
+TwiBot-20,val_sample,58,1,0.0
+TwiBot-20,val_sample,59,0,0.0
+TwiBot-20,val_sample,60,0,0.0
+TwiBot-20,val_sample,61,1,0.0
+TwiBot-20,val_sample,62,1,0.0
+TwiBot-20,val_sample,63,1,0.0
+TwiBot-20,val_sample,64,1,0.0
+TwiBot-20,val_sample,65,0,0.0
+TwiBot-20,val_sample,66,1,0.0
+TwiBot-20,val_sample,67,0,0.0
+TwiBot-20,val_sample,68,1,0.0
+TwiBot-20,val_sample,69,1,0.0
+TwiBot-20,val_sample,70,0,0.0
+TwiBot-20,val_sample,71,1,0.0
+TwiBot-20,val_sample,72,1,0.0
+TwiBot-20,val_sample,73,0,0.0
+TwiBot-20,val_sample,74,1,0.0
+TwiBot-20,val_sample,75,1,0.0
+TwiBot-20,val_sample,76,0,0.0
+TwiBot-20,val_sample,77,0,0.0
+TwiBot-20,val_sample,78,0,0.0
+TwiBot-20,val_sample,79,1,0.0
+TwiBot-20,val_sample,80,1,0.0
+TwiBot-20,val_sample,81,1,0.0
+TwiBot-20,val_sample,82,1,1e-06
+TwiBot-20,val_sample,83,0,0.0
+TwiBot-20,val_sample,84,1,0.0
+TwiBot-20,val_sample,85,0,0.0
+TwiBot-20,val_sample,86,1,0.0
+TwiBot-20,val_sample,87,1,0.0
+TwiBot-20,val_sample,88,0,0.0
+TwiBot-20,val_sample,89,1,0.0
+TwiBot-20,val_sample,90,1,0.0
+TwiBot-20,val_sample,91,0,0.0
+TwiBot-20,val_sample,92,1,0.0
+TwiBot-20,val_sample,93,1,0.0
+TwiBot-20,val_sample,94,0,0.0
+TwiBot-20,val_sample,95,0,0.0
+TwiBot-20,val_sample,96,0,0.0
+TwiBot-20,val_sample,97,0,0.0
+TwiBot-20,val_sample,98,1,0.0
+TwiBot-20,val_sample,99,1,0.0
+TwiBot-20,val_sample,100,1,0.0
+TwiBot-20,val_sample,101,1,0.0
+TwiBot-20,val_sample,102,0,0.0
+TwiBot-20,val_sample,103,1,0.0
+TwiBot-20,val_sample,104,0,0.0
+TwiBot-20,val_sample,105,1,0.999949
+TwiBot-20,val_sample,106,0,0.0
+TwiBot-20,val_sample,107,1,0.0
+TwiBot-20,val_sample,108,0,0.0
+TwiBot-20,val_sample,109,0,0.0
+TwiBot-20,val_sample,110,1,0.0
+TwiBot-20,val_sample,111,0,0.0
+TwiBot-20,val_sample,112,0,0.0
+TwiBot-20,val_sample,113,1,0.0
+TwiBot-20,val_sample,114,0,0.0
+TwiBot-20,val_sample,115,0,0.0
+TwiBot-20,val_sample,116,0,0.0
+TwiBot-20,val_sample,117,1,0.0
+TwiBot-20,val_sample,118,0,0.0
+TwiBot-20,val_sample,119,0,0.0
+TwiBot-20,val_sample,120,0,0.0
+TwiBot-20,val_sample,121,0,0.0
+TwiBot-20,val_sample,122,1,0.0
+TwiBot-20,val_sample,123,0,0.0
+TwiBot-20,val_sample,124,1,0.0
+TwiBot-20,val_sample,125,0,0.0
+TwiBot-20,val_sample,126,0,0.0
+TwiBot-20,val_sample,127,1,0.0
+TwiBot-20,val_sample,128,1,0.0
+TwiBot-20,val_sample,129,0,0.0
+TwiBot-20,val_sample,130,1,0.0
+TwiBot-20,val_sample,131,1,0.0
+TwiBot-20,val_sample,132,1,0.0
+TwiBot-20,val_sample,133,0,0.0
+TwiBot-20,val_sample,134,1,0.0
+TwiBot-20,val_sample,135,1,0.0
+TwiBot-20,val_sample,136,1,0.0
+TwiBot-20,val_sample,137,1,0.0
+TwiBot-20,val_sample,138,1,0.0
+TwiBot-20,val_sample,139,0,0.0
+TwiBot-20,val_sample,140,0,0.0
+TwiBot-20,val_sample,141,1,0.0
+TwiBot-20,val_sample,142,1,0.0
+TwiBot-20,val_sample,143,0,0.0
+TwiBot-20,val_sample,144,1,0.0
+TwiBot-20,val_sample,145,1,0.0
+TwiBot-20,val_sample,146,1,0.0
+TwiBot-20,val_sample,147,1,0.00071
+TwiBot-20,val_sample,148,1,0.0
+TwiBot-20,val_sample,149,0,0.0
+TwiBot-20,val_sample,150,0,0.0
+TwiBot-20,val_sample,151,0,0.0
+TwiBot-20,val_sample,152,0,0.0
+TwiBot-20,val_sample,153,0,0.0
+TwiBot-20,val_sample,154,0,0.0
+TwiBot-20,val_sample,155,1,0.0
+TwiBot-20,val_sample,156,0,0.0
+TwiBot-20,val_sample,157,0,0.0
+TwiBot-20,val_sample,158,1,0.0
+TwiBot-20,val_sample,159,1,0.0
+TwiBot-20,val_sample,160,0,0.0
+TwiBot-20,val_sample,161,1,0.0
+TwiBot-20,val_sample,162,1,0.0
+TwiBot-20,val_sample,163,0,0.0
+TwiBot-20,val_sample,164,0,0.0
+TwiBot-20,val_sample,165,1,0.0
+TwiBot-20,val_sample,166,1,0.0
+TwiBot-20,val_sample,167,1,0.0
+TwiBot-20,val_sample,168,0,0.0
+TwiBot-20,val_sample,169,1,0.0
+TwiBot-20,val_sample,170,1,0.0
+TwiBot-20,val_sample,171,1,0.0
+TwiBot-20,val_sample,172,0,0.0
+TwiBot-20,val_sample,173,0,0.0
+TwiBot-20,val_sample,174,0,0.0
+TwiBot-20,val_sample,175,0,0.0
+TwiBot-20,val_sample,176,1,0.0
+TwiBot-20,val_sample,177,0,0.0
+TwiBot-20,val_sample,178,0,0.0
+TwiBot-20,val_sample,179,0,0.0
+TwiBot-20,val_sample,180,1,0.0
+TwiBot-20,val_sample,181,0,0.0
+TwiBot-20,val_sample,182,0,0.0
+TwiBot-20,val_sample,183,0,0.0
+TwiBot-20,val_sample,184,0,0.0
+TwiBot-20,val_sample,185,0,0.0
+TwiBot-20,val_sample,186,0,0.0
+TwiBot-20,val_sample,187,1,0.0
+TwiBot-20,val_sample,188,1,0.0
+TwiBot-20,val_sample,189,0,0.0
+TwiBot-20,val_sample,190,1,0.0
+TwiBot-20,val_sample,191,1,0.0
+TwiBot-20,val_sample,192,0,0.0
+TwiBot-20,val_sample,193,0,0.0
+TwiBot-20,val_sample,194,0,0.0
+TwiBot-20,val_sample,195,0,0.0
+TwiBot-20,val_sample,196,1,0.0
+TwiBot-20,val_sample,197,0,0.0
+TwiBot-20,val_sample,198,1,0.0
+TwiBot-20,val_sample,199,1,0.0
+TwiBot-20,val_sample,200,1,0.0
+TwiBot-20,val_sample,201,0,0.0
+TwiBot-20,val_sample,202,1,0.0
+TwiBot-20,val_sample,203,1,0.0
+TwiBot-20,val_sample,204,1,0.0
+TwiBot-20,val_sample,205,1,0.0
+TwiBot-20,val_sample,206,1,0.0
+TwiBot-20,val_sample,207,1,0.0
+TwiBot-20,val_sample,208,1,0.0
+TwiBot-20,val_sample,209,1,0.0
+TwiBot-20,val_sample,210,1,0.0
+TwiBot-20,val_sample,211,1,0.0
+TwiBot-20,val_sample,212,1,0.0
+TwiBot-20,val_sample,213,0,0.0
+TwiBot-20,val_sample,214,0,0.0
+TwiBot-20,val_sample,215,1,0.0
+TwiBot-20,val_sample,216,0,0.0
+TwiBot-20,val_sample,217,0,0.0
+TwiBot-20,val_sample,218,0,0.0
+TwiBot-20,val_sample,219,0,0.0
+TwiBot-20,val_sample,220,1,0.0
+TwiBot-20,val_sample,221,0,0.0
+TwiBot-20,val_sample,222,1,0.0
+TwiBot-20,val_sample,223,1,0.0
+TwiBot-20,val_sample,224,0,0.0
+TwiBot-20,val_sample,225,0,0.0
+TwiBot-20,val_sample,226,0,0.0
+TwiBot-20,val_sample,227,1,0.0
+TwiBot-20,val_sample,228,0,0.0
+TwiBot-20,val_sample,229,1,0.0
+TwiBot-20,val_sample,230,0,0.0
+TwiBot-20,val_sample,231,1,0.0
+TwiBot-20,val_sample,232,1,0.0
+TwiBot-20,val_sample,233,0,0.0
+TwiBot-20,val_sample,234,1,0.0
+TwiBot-20,val_sample,235,0,0.0
+TwiBot-20,val_sample,236,0,0.0
+TwiBot-20,val_sample,237,1,0.0
+TwiBot-20,val_sample,238,0,0.0
+TwiBot-20,val_sample,239,0,0.0
+TwiBot-20,val_sample,240,1,0.0
+TwiBot-20,val_sample,241,0,0.0
+TwiBot-20,val_sample,242,1,0.0
+TwiBot-20,val_sample,243,1,0.0
+TwiBot-20,val_sample,244,0,0.0
+TwiBot-20,val_sample,245,0,0.0
+TwiBot-20,val_sample,246,1,0.0
+TwiBot-20,val_sample,247,1,0.0
+TwiBot-20,val_sample,248,1,0.0
+TwiBot-20,val_sample,249,1,0.106691
+TwiBot-20,val_sample,250,0,0.0
+TwiBot-20,val_sample,251,1,0.0
+TwiBot-20,val_sample,252,0,0.0
+TwiBot-20,val_sample,253,0,0.0
+TwiBot-20,val_sample,254,1,0.0
+TwiBot-20,val_sample,255,1,0.0
+TwiBot-20,val_sample,256,1,0.0
+TwiBot-20,val_sample,257,1,0.0
+TwiBot-20,val_sample,258,1,0.0
+TwiBot-20,val_sample,259,1,0.0
+TwiBot-20,val_sample,260,0,0.0
+TwiBot-20,val_sample,261,0,0.0
+TwiBot-20,val_sample,262,1,0.0
+TwiBot-20,val_sample,263,0,0.0
+TwiBot-20,val_sample,264,0,0.0
+TwiBot-20,val_sample,265,1,0.0
+TwiBot-20,val_sample,266,0,0.0
+TwiBot-20,val_sample,267,0,0.0
+TwiBot-20,val_sample,268,1,0.0
+TwiBot-20,val_sample,269,0,0.0
+TwiBot-20,val_sample,270,1,0.0
+TwiBot-20,val_sample,271,1,0.0
+TwiBot-20,val_sample,272,0,0.0
+TwiBot-20,val_sample,273,0,0.0
+TwiBot-20,val_sample,274,1,0.0
+TwiBot-20,val_sample,275,0,0.0
+TwiBot-20,val_sample,276,1,0.0
+TwiBot-20,val_sample,277,1,0.0
+TwiBot-20,val_sample,278,0,0.0
+TwiBot-20,val_sample,279,1,0.0
+TwiBot-20,val_sample,280,0,0.0
+TwiBot-20,val_sample,281,1,0.0
+TwiBot-20,val_sample,282,0,0.0
+TwiBot-20,val_sample,283,0,0.0
+TwiBot-20,val_sample,284,0,0.0
+TwiBot-20,val_sample,285,0,0.0
+TwiBot-20,val_sample,286,0,0.0
+TwiBot-20,val_sample,287,0,0.0
+TwiBot-20,val_sample,288,0,0.0
+TwiBot-20,val_sample,289,1,0.0
+TwiBot-20,val_sample,290,1,0.0
+TwiBot-20,val_sample,291,0,0.0
+TwiBot-20,val_sample,292,1,0.0
+TwiBot-20,val_sample,293,1,0.0
+TwiBot-20,val_sample,294,0,0.0
+TwiBot-20,val_sample,295,0,0.0
+TwiBot-20,val_sample,296,1,0.0
+TwiBot-20,val_sample,297,1,0.0
+TwiBot-20,val_sample,298,0,0.0
+TwiBot-20,val_sample,299,0,0.0
+TwiBot-20,val_sample,300,1,0.0
+TwiBot-20,val_sample,301,1,0.0
+TwiBot-20,val_sample,302,1,0.0
+TwiBot-20,val_sample,303,1,0.0
+TwiBot-20,val_sample,304,1,0.0
+TwiBot-20,val_sample,305,1,0.0
+TwiBot-20,val_sample,306,0,0.0
+TwiBot-20,val_sample,307,1,0.0
+TwiBot-20,val_sample,308,0,0.0
+TwiBot-20,val_sample,309,0,0.0
+TwiBot-20,val_sample,310,0,0.0
+TwiBot-20,val_sample,311,1,0.0
+TwiBot-20,val_sample,312,0,0.0
+TwiBot-20,val_sample,313,0,0.0
+TwiBot-20,val_sample,314,1,0.0
+TwiBot-20,val_sample,315,0,0.0
+TwiBot-20,val_sample,316,1,0.0
+TwiBot-20,val_sample,317,0,0.0
+TwiBot-20,val_sample,318,1,1e-06
+TwiBot-20,val_sample,319,0,0.0
+TwiBot-20,val_sample,320,1,0.0
+TwiBot-20,val_sample,321,1,0.0
+TwiBot-20,val_sample,322,0,0.0
+TwiBot-20,val_sample,323,1,3e-06
+TwiBot-20,val_sample,324,0,0.0
+TwiBot-20,val_sample,325,1,0.0
+TwiBot-20,val_sample,326,0,0.0
+TwiBot-20,val_sample,327,0,0.0
+TwiBot-20,val_sample,328,0,0.0
+TwiBot-20,val_sample,329,0,0.0
+TwiBot-20,val_sample,330,1,0.0
+TwiBot-20,val_sample,331,1,0.0
+TwiBot-20,val_sample,332,0,0.0
+TwiBot-20,val_sample,333,0,0.0
+TwiBot-20,val_sample,334,1,0.0
+TwiBot-20,val_sample,335,1,0.0
+TwiBot-20,val_sample,336,1,0.0
+TwiBot-20,val_sample,337,0,0.0
+TwiBot-20,val_sample,338,1,0.0
+TwiBot-20,val_sample,339,1,0.0
+TwiBot-20,val_sample,340,0,0.0
+TwiBot-20,val_sample,341,0,0.0
+TwiBot-20,val_sample,342,0,0.0
+TwiBot-20,val_sample,343,1,0.0
+TwiBot-20,val_sample,344,1,0.0
+TwiBot-20,val_sample,345,0,0.0
+TwiBot-20,val_sample,346,0,0.0
+TwiBot-20,val_sample,347,1,0.0
+TwiBot-20,val_sample,348,1,0.0
+TwiBot-20,val_sample,349,0,0.0
+TwiBot-20,val_sample,350,0,0.0
+TwiBot-20,val_sample,351,1,0.0
+TwiBot-20,val_sample,352,1,0.0
+TwiBot-20,val_sample,353,1,0.0
+TwiBot-20,val_sample,354,0,0.0
+TwiBot-20,val_sample,355,1,0.0
+TwiBot-20,val_sample,356,0,0.0
+TwiBot-20,val_sample,357,0,0.0
+TwiBot-20,val_sample,358,1,0.0
+TwiBot-20,val_sample,359,1,0.0
+TwiBot-20,val_sample,360,0,0.0
+TwiBot-20,val_sample,361,1,0.0
+TwiBot-20,val_sample,362,1,0.0
+TwiBot-20,val_sample,363,0,0.0
+TwiBot-20,val_sample,364,0,0.0
+TwiBot-20,val_sample,365,1,0.0
+TwiBot-20,val_sample,366,1,0.0
+TwiBot-20,val_sample,367,1,0.0
+TwiBot-20,val_sample,368,1,0.0
+TwiBot-20,val_sample,369,0,0.0
+TwiBot-20,val_sample,370,1,0.0
+TwiBot-20,val_sample,371,1,0.0
+TwiBot-20,val_sample,372,1,0.0
+TwiBot-20,val_sample,373,0,0.0
+TwiBot-20,val_sample,374,1,0.0
+TwiBot-20,val_sample,375,0,0.0
+TwiBot-20,val_sample,376,1,0.0
+TwiBot-20,val_sample,377,0,0.0
+TwiBot-20,val_sample,378,1,0.0
+TwiBot-20,val_sample,379,1,0.0
+TwiBot-20,val_sample,380,0,0.0
+TwiBot-20,val_sample,381,0,0.0
+TwiBot-20,val_sample,382,1,0.0
+TwiBot-20,val_sample,383,1,0.0
+TwiBot-20,val_sample,384,1,0.0
+TwiBot-20,val_sample,385,0,0.0
+TwiBot-20,val_sample,386,1,0.0
+TwiBot-20,val_sample,387,0,0.0
+TwiBot-20,val_sample,388,0,0.0
+TwiBot-20,val_sample,389,0,0.0
+TwiBot-20,val_sample,390,0,0.0
+TwiBot-20,val_sample,391,0,0.0
+TwiBot-20,val_sample,392,1,0.0
+TwiBot-20,val_sample,393,1,0.0
+TwiBot-20,val_sample,394,0,0.0
+TwiBot-20,val_sample,395,0,0.0
+TwiBot-20,val_sample,396,0,0.0
+TwiBot-20,val_sample,397,0,0.0
+TwiBot-20,val_sample,398,1,0.0
+TwiBot-20,val_sample,399,1,0.0
+TwiBot-20,val_sample,400,0,0.0
+TwiBot-20,val_sample,401,1,0.0
+TwiBot-20,val_sample,402,1,0.0
+TwiBot-20,val_sample,403,1,0.0
+TwiBot-20,val_sample,404,1,0.0
+TwiBot-20,val_sample,405,1,0.0
+TwiBot-20,val_sample,406,1,0.0
+TwiBot-20,val_sample,407,0,0.0
+TwiBot-20,val_sample,408,0,0.0
+TwiBot-20,val_sample,409,1,0.0
+TwiBot-20,val_sample,410,1,0.0
+TwiBot-20,val_sample,411,1,0.0
+TwiBot-20,val_sample,412,1,0.0
+TwiBot-20,val_sample,413,0,0.0
+TwiBot-20,val_sample,414,1,0.0
+TwiBot-20,val_sample,415,1,0.0
+TwiBot-20,val_sample,416,0,0.0
+TwiBot-20,val_sample,417,0,0.0
+TwiBot-20,val_sample,418,1,0.0
+TwiBot-20,val_sample,419,1,0.0
+TwiBot-20,val_sample,420,1,0.0
+TwiBot-20,val_sample,421,0,0.0
+TwiBot-20,val_sample,422,0,0.0
+TwiBot-20,val_sample,423,0,0.0
+TwiBot-20,val_sample,424,1,0.0
+TwiBot-20,val_sample,425,1,0.0
+TwiBot-20,val_sample,426,1,0.0
+TwiBot-20,val_sample,427,0,0.0
+TwiBot-20,val_sample,428,0,0.0
+TwiBot-20,val_sample,429,1,0.0
+TwiBot-20,val_sample,430,1,0.0
+TwiBot-20,val_sample,431,1,0.0
+TwiBot-20,val_sample,432,0,0.0
+TwiBot-20,val_sample,433,1,0.0
+TwiBot-20,val_sample,434,1,0.0
+TwiBot-20,val_sample,435,0,0.0
+TwiBot-20,val_sample,436,0,0.0
+TwiBot-20,val_sample,437,1,0.0
+TwiBot-20,val_sample,438,0,0.0
+TwiBot-20,val_sample,439,0,0.0
+TwiBot-20,val_sample,440,1,0.0
+TwiBot-20,val_sample,441,1,0.0
+TwiBot-20,val_sample,442,1,0.0
+TwiBot-20,val_sample,443,0,0.0
+TwiBot-20,val_sample,444,1,0.0
+TwiBot-20,val_sample,445,0,0.0
+TwiBot-20,val_sample,446,1,0.0
+TwiBot-20,val_sample,447,1,0.0
+TwiBot-20,val_sample,448,1,0.0
+TwiBot-20,val_sample,449,1,0.0
+TwiBot-20,val_sample,450,1,0.0
+TwiBot-20,val_sample,451,1,0.0
+TwiBot-20,val_sample,452,1,0.0
+TwiBot-20,val_sample,453,0,0.0
+TwiBot-20,val_sample,454,1,0.0
+TwiBot-20,val_sample,455,0,0.0
+TwiBot-20,val_sample,456,1,0.0
+TwiBot-20,val_sample,457,1,0.0
+TwiBot-20,val_sample,458,1,0.0
+TwiBot-20,val_sample,459,0,0.0
+TwiBot-20,val_sample,460,0,0.0
+TwiBot-20,val_sample,461,1,0.0
+TwiBot-20,val_sample,462,1,0.0
+TwiBot-20,val_sample,463,1,0.0
+TwiBot-20,val_sample,464,0,0.0
+TwiBot-20,val_sample,465,0,0.0
+TwiBot-20,val_sample,466,1,0.0
+TwiBot-20,val_sample,467,1,0.0
+TwiBot-20,val_sample,468,1,0.0
+TwiBot-20,val_sample,469,0,0.0
+TwiBot-20,val_sample,470,1,0.0
+TwiBot-20,val_sample,471,0,0.0
+TwiBot-20,val_sample,472,1,0.0
+TwiBot-20,val_sample,473,1,0.0
+TwiBot-20,val_sample,474,0,0.0
+TwiBot-20,val_sample,475,0,0.0
+TwiBot-20,val_sample,476,1,0.0
+TwiBot-20,val_sample,477,1,0.0
+TwiBot-20,val_sample,478,1,0.0
+TwiBot-20,val_sample,479,1,0.0
+TwiBot-20,val_sample,480,1,0.0
+TwiBot-20,val_sample,481,1,0.0
+TwiBot-20,val_sample,482,1,0.0
+TwiBot-20,val_sample,483,1,0.0
+TwiBot-20,val_sample,484,0,0.0
+TwiBot-20,val_sample,485,1,0.0
+TwiBot-20,val_sample,486,0,0.0
+TwiBot-20,val_sample,487,0,0.0
+TwiBot-20,val_sample,488,1,0.0
+TwiBot-20,val_sample,489,0,0.0
+TwiBot-20,val_sample,490,1,0.0
+TwiBot-20,val_sample,491,0,0.0
+TwiBot-20,val_sample,492,1,0.0
+TwiBot-20,val_sample,493,0,0.0
+TwiBot-20,val_sample,494,0,0.0
+TwiBot-20,val_sample,495,1,0.0
+TwiBot-20,val_sample,496,1,0.0
+TwiBot-20,val_sample,497,1,0.0
+TwiBot-20,val_sample,498,0,0.0
+TwiBot-20,val_sample,499,0,0.0

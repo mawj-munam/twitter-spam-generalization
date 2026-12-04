@@ -1,0 +1,163 @@
+{
+ "seed": 42,
+ "splits": "stratified 80/10/10 (random_state 42) for Cresci Stock 2018, Cresci-2017 and Combined; official author split for TwiBot-20. Combined is the pooled corpus re-partitioned as one stratified 80/10/10 split.",
+ "missing_values": "per benchmark, each of the 29 features is imputed with its TRAINING-split median (0 when the feature is absent in that source)",
+ "features_classical_29": [
+  "followers",
+  "friends",
+  "statuses",
+  "account_age",
+  "followers_friends_ratio",
+  "friends_followers_ratio",
+  "statuses_per_day",
+  "followers_per_day",
+  "log_followers",
+  "log_friends",
+  "log_statuses",
+  "screen_name_length",
+  "description_length",
+  "url_count",
+  "mention_count",
+  "hashtag_count",
+  "char_count",
+  "word_count",
+  "listed_count",
+  "log_listed",
+  "favourites_count",
+  "log_favourites",
+  "verified",
+  "default_profile",
+  "default_profile_image",
+  "avg_word_len",
+  "uppercase_ratio",
+  "digit_ratio",
+  "special_char_ratio"
+ ],
+ "features_deep_23": [
+  "log_followers",
+  "log_friends",
+  "log_statuses",
+  "log_listed",
+  "log_favourites",
+  "account_age",
+  "friends_followers_ratio",
+  "statuses_per_day",
+  "log_followers_per_day",
+  "screen_name_length",
+  "description_length",
+  "url_count",
+  "mention_count",
+  "hashtag_count",
+  "char_count",
+  "word_count",
+  "avg_word_len",
+  "uppercase_ratio",
+  "digit_ratio",
+  "special_char_ratio",
+  "verified",
+  "default_profile",
+  "default_profile_image"
+ ],
+ "scaling": {
+  "classical and BERTweet": "StandardScaler fitted on the training split",
+  "BERTweet clip": "scaled values clipped to [-5, 5]",
+  "BiLSTM": "see D1_bilstm_scaler_check.csv"
+ },
+ "text_normalisation": "classical models and BiLSTM: lower-cased; URLs replaced by the token url, @mentions by the token user, # removed from hashtags, other non-alphanumeric characters removed. BERTweet: raw text. Text features (counts and ratios) are computed on the raw text.",
+ "account_age_reference_dates": {
+  "Cresci Stock 2018": "2018-06-01",
+  "Cresci-2017": "2017-04-01",
+  "TwiBot-20": "2020-09-01"
+ },
+ "tfidf": {
+  "word": {
+   "ngram_range": [
+    1,
+    2
+   ],
+   "max_features": 20000,
+   "min_df": 2,
+   "sublinear_tf": true,
+   "analyzer": "word",
+   "lowercase": true
+  },
+  "char": {
+   "analyzer": "char_wb",
+   "ngram_range": [
+    3,
+    5
+   ],
+   "max_features": 20000,
+   "min_df": 2,
+   "sublinear_tf": true
+  },
+  "fit_on": "training split only; classical input = [word TF-IDF | char TF-IDF | 29 scaled metadata columns]"
+ },
+ "classical_models": {
+  "LogReg-ElasticNet": "penalty=elasticnet, l1_ratio=0.5, solver=saga, C=1.0, max_iter=200, tol=1e-3 (checkpoints saved by earlier notebook versions used max_iter=2000)",
+  "Random Forest": "n_estimators=300, max_depth=None, min_samples_split=2",
+  "XGBoost": "n_estimators=500, learning_rate=0.05, max_depth=8, subsample=0.9, colsample_bytree=0.9, scale_pos_weight=n_neg/n_pos",
+  "Linear SVM (calibrated)": "LinearSVC(C=1.0, max_iter=2000) inside CalibratedClassifierCV(method=sigmoid, cv=3) on the training split",
+  "LightGBM (default)": "n_estimators=500, learning_rate=0.05, num_leaves=63, max_depth=-1, min_child_samples=20, subsample=0.9, colsample_bytree=0.9",
+  "LightGBM (tuned) / XGBoost (tuned)": "Optuna TPE (seed 42), 30 trials, objective = validation F1; refit on train+validation with the fitted vectorizers and scaler unchanged",
+  "Stacking Ensemble": "base = Random Forest, LightGBM (tuned), LogReg-ElasticNet; meta-learner = LogisticRegression(max_iter=2000); cv=3 out-of-fold predictions on the training split; passthrough=False"
+ },
+ "bertweet": {
+  "model": "vinai/bertweet-base",
+  "max_len": 128,
+  "batch_size": 32,
+  "optimizer": "AdamW(weight_decay=1e-5, eps=1e-7)",
+  "lr": {
+   "encoder": 2e-05,
+   "heads": 0.001
+  },
+  "schedule": "encoder frozen in epoch 1, up to 6 epochs, patience 3 on validation F1",
+  "precision": "float32",
+  "grad_clip": 1.0,
+  "class_weights": "balanced",
+  "fusion": "metadata MLP 23->384->384, classifier (768+384)->512->2, dropout 0.4"
+ },
+ "bilstm": {
+  "vocab": 30000,
+  "embedding": 200,
+  "layers": 3,
+  "hidden_per_direction": 384,
+  "attention_heads": 8,
+  "dropout": 0.4,
+  "max_len": 120,
+  "batch_size": 32,
+  "optimizer": "AdamW(lr=1e-3, weight_decay=1e-5)",
+  "schedule": "CosineAnnealingWarmRestarts(T_0=10, T_mult=2, eta_min=1e-6)",
+  "epochs": 30,
+  "patience": 7,
+  "grad_clip": 1.0,
+  "precision": "mixed precision (torch.cuda.amp)",
+  "augmentation": "random token dropout on 30% of training samples",
+  "class_weights": "balanced"
+ },
+ "class_weighting": "stored within-dataset checkpoints: see manuscript Section 3.4; transfer sweep (IJIES-B1): class_weight=balanced for all five default models",
+ "statistics": {
+  "bootstrap": "percentile, paired where two models are compared",
+  "mcnemar": "continuity-corrected; exact binomial when b+c<25",
+  "delong": "Sun & Xu (2014) mid-rank algorithm",
+  "ece": "10 equal-width bins, |fraction of positives - mean predicted probability|"
+ },
+ "transfer": {
+  "threshold": 0.5,
+  "preprocessing": "all vectorizers and scalers fitted on the SOURCE training split",
+  "target_rows": "full target corpus (train+val+test) for every model; the BiLSTM is also given on the target test split, as first submitted"
+ },
+ "library_versions_this_run": {
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.6.1",
+  "scipy": "1.16.3"
+ },
+ "shap": {
+  "explainer": "shap.TreeExplainer(model) without a background dataset (tree-path-dependent)",
+  "model": "metadata-only LightGBM (default), one per base benchmark",
+  "sample": "500 accounts drawn from the test split, random_state 42",
+  "ranking": "mean absolute SHAP value per feature",
+  "rank_table": "results/earlier_runs/shap_feature_importance_v14.csv"
+ }
+}
