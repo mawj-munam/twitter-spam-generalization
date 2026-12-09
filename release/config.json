@@ -61,7 +61,8 @@
  "scaling": {
   "classical and BERTweet": "StandardScaler fitted on the training split",
   "BERTweet clip": "scaled values clipped to [-5, 5]",
-  "BiLSTM": "see D1_bilstm_scaler_check.csv"
+  "BiLSTM within-dataset": "standardised inside each partition, see D1_bilstm_scaler_check.csv",
+  "BiLSTM transfer cells (IJIES-R1)": "StandardScaler fitted on the source training split, clipped to [-5, 5], applied unchanged to source validation/test and to every target"
  },
  "text_normalisation": "classical models and BiLSTM: lower-cased; URLs replaced by the token url, @mentions by the token user, # removed from hashtags, other non-alphanumeric characters removed. BERTweet: raw text. Text features (counts and ratios) are computed on the raw text.",
  "account_age_reference_dates": {
@@ -144,7 +145,8 @@
  },
  "transfer": {
   "threshold": 0.5,
-  "preprocessing": "all vectorizers and scalers fitted on the SOURCE training split",
+  "preprocessing": "all vectorizers, vocabularies and scalers fitted on the SOURCE training split",
+  "bilstm": "source models retrained with a 30,000-token vocabulary built from the source training text only (IJIES-R1, seed 42); the cells of the first submission (pooled vocabulary) are kept in transfer_predictions.csv.gz under their own labels",
   "target_rows": "full target corpus (train+val+test) for every model; the BiLSTM is also given on the target test split, as first submitted"
  },
  "library_versions_this_run": {
@@ -155,9 +157,40 @@
  },
  "shap": {
   "explainer": "shap.TreeExplainer(model) without a background dataset (tree-path-dependent)",
-  "model": "metadata-only LightGBM (default), one per base benchmark",
-  "sample": "500 accounts drawn from the test split, random_state 42",
+  "model": "metadata-only LightGBM (default), fitted five times per base benchmark on the final feature table (random_state 42-46); mean |SHAP| is averaged over the five fits (IJIES-R3d)",
+  "inputs": "the 29 metadata columns standardised with the training-split scaler, as the model is fitted",
+  "sample": "500 accounts, random_state 42: from the test split for the descriptive tables, from the validation split for selecting the shared features",
   "ranking": "mean absolute SHAP value per feature",
-  "rank_table": "results/earlier_runs/shap_feature_importance_v14.csv"
+  "rank_tables": [
+   "results/R3d_shap_test_mean5.csv",
+   "results/R3d_shap_val_mean5.csv",
+   "results/R3d_shap_per_fit.csv"
+  ],
+  "stored_classifier_tables": [
+   "results/R3a_shap_test_scaled.csv",
+   "results/R3a_shap_val_scaled.csv"
+  ],
+  "note": "the classifier stored for Cresci-2017 gives zero weight to listed_count and favourites_count (results/R6_cresci2017_checkpoint_check.csv); its tables (IJIES-R3a) and the shared set selected from them (IJIES-R3b) are reported as a secondary analysis",
+  "superseded": "results/earlier_runs/shap_feature_importance_v14.csv was computed on unscaled inputs (first submission) and is kept for the record only"
+ },
+ "shared_features": {
+  "rule": "features in the top 15 by mean |SHAP| on all three base benchmarks (non-zero importance), ranked on validation accounts",
+  "evaluation": "target test partition (primary) and target train + test partitions (secondary); both are disjoint from the validation accounts used for the selection",
+  "five_fit_ranking (IJIES-R3d)": [
+   "friends",
+   "account_age",
+   "followers_friends_ratio",
+   "statuses",
+   "special_char_ratio"
+  ],
+  "stored_classifiers (IJIES-R3b)": [
+   "account_age",
+   "followers",
+   "friends",
+   "followers_friends_ratio",
+   "description_length",
+   "statuses_per_day",
+   "uppercase_ratio"
+  ]
  }
 }
