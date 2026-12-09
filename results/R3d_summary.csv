@@ -1,0 +1,5 @@
+evaluated_on,arm,family,cells,mean_AUC_29,below_0_5_29,CI_below_29,CI_includes_0_5_29,CI_above_29,mean_AUC_arm,min_AUC_arm,max_AUC_arm,below_0_5_arm,CI_below_arm,CI_includes_0_5_arm,CI_above_arm,mean_dAUC,cells_improved,improved_interval_excludes_0,worse_interval_excludes_0
+target test partition,averaged-fit shared set (5 features),tree,12.0,0.550517343676497,5.0,3.0,2.0,7.0,0.6154328889371302,0.4143397602443138,0.8208470259612224,1.0,1.0,0.0,11.0,0.06491554526063333,9.0,9.0,1.0
+target test partition,averaged-fit shared set (5 features),linear,12.0,0.4500949918531276,7.0,7.0,1.0,4.0,0.6250573289687597,0.5283445006609235,0.75166502355132,0.0,0.0,1.0,11.0,0.17496233711563222,10.0,10.0,2.0
+target train+test partitions,averaged-fit shared set (5 features),tree,12.0,0.5483494005763833,5.0,5.0,0.0,7.0,0.6075425991154795,0.41244929893567994,0.7981765698492138,1.0,1.0,0.0,11.0,0.05919319853909618,9.0,9.0,3.0
+target train+test partitions,averaged-fit shared set (5 features),linear,12.0,0.44887611102411135,7.0,7.0,1.0,4.0,0.6190964226780187,0.525709417882754,0.7250589248811432,0.0,0.0,0.0,12.0,0.1702203116539073,10.0,10.0,2.0

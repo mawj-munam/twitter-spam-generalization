@@ -1,0 +1,14 @@
+folder,file,saved,inputs,listed_count,log_listed,favourites_count,log_favourites,uses_listed_or_favourites,note
+ml_29feat,Cresci-2017__LightGBM_default.pkl,2026-08-21 08:33,40029.0,0.0,0.0,0.0,0.0,False,
+ml_29feat,Cresci-2017__LightGBM_tuned.pkl,2026-08-21 08:33,40029.0,0.0,0.0,0.0,0.0,False,
+ml_29feat,Cresci-2017__Linear_SVM_calibrated.pkl,2026-08-21 08:33,,,,,,,CalibratedClassifierCV: no importances to read
+ml_29feat,Cresci-2017__LogReg-ElasticNet.pkl,2026-08-21 08:33,40029.0,0.0,0.0,0.0,0.0,False,
+ml_29feat,Cresci-2017__Random_Forest.pkl,2026-08-21 08:33,40029.0,0.0,0.0,0.0,0.0,False,
+ml_29feat,Cresci-2017__Stacking_Ensemble.pkl,2026-08-21 08:33,,,,,,,no fitted model stored
+ml_29feat,Cresci-2017__XGBoost.pkl,2026-08-21 08:33,40029.0,0.0,0.0,0.0,0.0,False,
+ml_29feat,Cresci-2017__XGBoost_tuned.pkl,2026-08-21 08:33,,,,,,,AttributeError: Can't get attribute 'XGBClassifierBalanced' on <module '__ma
+ml_metaonly,Cresci-2017__LightGBM_default.pkl,2026-08-21 08:33,29.0,0.0,0.0,0.0,0.0,False,
+ml_metaonly,Cresci-2017__Linear_SVM_calibrated.pkl,2026-08-21 08:33,,,,,,,CalibratedClassifierCV: no importances to read
+ml_metaonly,Cresci-2017__LogReg-ElasticNet.pkl,2026-08-21 08:33,29.0,0.0,0.0,0.0,0.0,False,
+ml_metaonly,Cresci-2017__Random_Forest.pkl,2026-08-21 08:33,29.0,0.0,0.0,0.0,0.0,False,
+ml_metaonly,Cresci-2017__XGBoost.pkl,2026-08-21 08:33,29.0,0.0,0.0,0.0,0.0,False,
